@@ -51,7 +51,7 @@ V['06-nicht-schlafen'] = ["schlaf","elf","tage","sekundenschlaf","rekord","komme
 V['07-erde-steht'] = ["erde","dreht","tausend","kilometer","stunde","halbes","kommentare", [
  s("Was wäre, wenn die Erde plötzlich aufhört, sich zu drehen?", "zahl", "ERDE STOPPT?", gross="0", m="ruhig"),
  s("Das Gefährlichste wäre nicht die Dunkelheit. Was es wirklich ist, gleich.", "punkt", "DAS GEFÄHRLICHSTE", pill="GLEICH"),
- s("Am Äquator dreht sich die Erde mit etwa sechzehnhundert Kilometern pro Stunde.", "zahl", "SO SCHNELL DREHT SIE", gross="0", von=0, bis=1670, nach=" KM/H"),
+ s("Am Äquator dreht sich die Erde mit fast siebzehnhundert Kilometern pro Stunde.", "zahl", "SO SCHNELL DREHT SIE", gross="0", von=0, bis=1670, nach=" KM/H"),
  s("Erstens: Die Luft würde einfach weiterströmen. Stürme, stärker als jeder Hurrikan.", "graph", "1. MEGA-STÜRME", zeige="welle", t1="WIND", x1="0", x2="1670 KM/H", m="peak"),
  s("Zweitens: Ein Tag würde ein ganzes Jahr dauern. Ein halbes Jahr hell, ein halbes Jahr dunkel.", "uhr", "2. EIN TAG = 1 JAHR", liste=["HELL","HELL","DUNKEL"]),
  s("Drittens: Die Meere würden sich zu den Polen verschieben.", "ringe", "3. MEERE WANDERN", liste=["ÄQUATOR","LAND","MEER","POL"]),
