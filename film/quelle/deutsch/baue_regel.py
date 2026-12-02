@@ -33,15 +33,15 @@ pink = {p.lower() for p in V['pink']}
 W = [{'t': w['t'], 'w': w['w'], 'p': w['w'].lower().strip(',.?:!„“') in pink} for w in worte]
 h = open(A+'/bild/seite.html', encoding='utf-8').read()
 over = '''<div id="kap" style="position:absolute;left:60px;right:60px;top:1470px;text-align:center;font:900 86px 'Inter Display',Inter,Arial;text-transform:uppercase;color:#fff;text-shadow:0 4px 18px #000;z-index:9"></div>
-<div id="tag" style="position:absolute;right:50px;top:110px;background:#ff2d6f;color:#fff;font:900 34px Inter,Arial;padding:10px 20px;border-radius:14px;z-index:9">__TAG__</div>
-<div id="cta" style="position:absolute;left:90px;right:90px;top:1640px;text-align:center;background:#fff;color:#000;font:900 40px Inter,Arial;padding:20px;border-radius:22px;z-index:9;opacity:0">Folg mir für täglich neue Psycho-Fakten</div>
+<div id="tag" style="position:absolute;right:50px;top:110px;background:__AKZ__;color:__TAGF__;font:900 34px Inter,Arial;padding:10px 20px;border-radius:14px;z-index:9">__TAG__</div>
+<div id="cta" style="position:absolute;left:90px;right:90px;top:1640px;text-align:center;background:#fff;color:#000;font:900 40px Inter,Arial;padding:20px;border-radius:22px;z-index:9;opacity:0">__CTA__</div>
 <script>(function(){const W=__W__, D=__D__, alt=window.render, cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), st=document.getElementById('stage');
 ['kap','tag','cta'].forEach(i=>st.appendChild(document.getElementById(i))); document.getElementById('ut').style.display='none';
 window.render=function(t){ alt(t); let k=-1; for(let i=0;i<W.length;i++) if(t>=W[i].t-0.02) k=i; const c=document.getElementById('kap');
  document.getElementById('cta').style.opacity=cl((t-(D-2.6))/0.3);
  if(k<0||t>W[W.length-1].t+1.2){c.innerHTML='';return;} const w=W[k], pop=cl((t-w.t)/0.09);
- c.innerHTML='<span style="'+(w.p?'color:#ff2d6f;font-style:italic':'')+'">'+w.w.replace(/[,.?:!„“]/g,'')+'</span>'; c.style.transform='scale('+(0.82+0.18*pop).toFixed(3)+')'; };
-window.render(0);})();</script>'''.replace('__W__', json.dumps(W, ensure_ascii=False)).replace('__TAG__', V.get('tag', '')).replace('__D__', f'{dauer:.2f}')
+ c.innerHTML='<span style="'+(w.p?'color:__AKZ__;font-style:italic':'')+'">'+w.w.replace(/[,.?:!„“]/g,'')+'</span>'; c.style.transform='scale('+(0.82+0.18*pop).toFixed(3)+')'; };
+window.render(0);})();</script>'''.replace('__W__', json.dumps(W, ensure_ascii=False)).replace('__TAG__', V.get('tag', '')).replace('__CTA__', V.get('cta','Folg mir für täglich neue Psycho-Fakten')).replace('__AKZ__', V.get('akzent','#ff2d6f')).replace('__TAGF__', V.get('tagfarbe','#fff')).replace('__D__', f'{dauer:.2f}')
 open(A+'/bild/seite.html', 'w', encoding='utf-8').write(h.replace('</body>', over+'</body>'))
 subprocess.run(f"ffmpeg -v error -y -i {A}/stimme.wav -i {A}/bild/ton.wav -filter_complex \"[0:a]apad[v];[1:a]volume=-15dB[m];[v][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{dauer:.2f},afade=t=out:st={dauer-0.8:.2f}:d=0.8,loudnorm=I=-14:TP=-1.0\" -ar 48000 -ac 2 {A}/bild/ton.wav.tmp.wav && mv {A}/bild/ton.wav.tmp.wav {A}/bild/ton.wav", shell=True, check=True)
 print(f"{len(V['saetze'])} Saetze, {dauer:.1f} s")

@@ -1,0 +1,66 @@
+{
+ "tag": "WAS WÄRE, WENN #2",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 92,
+ "pink": [
+  "internet",
+  "stunden",
+  "bargeld",
+  "navi",
+  "nachrichten",
+  "krasseste",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn das Internet vierundzwanzig Stunden lang komplett ausfällt?",
+   "typ": "handy",
+   "h": "INTERNET AUS?",
+   "gross": "0",
+   "t1": "VERBINDUNG",
+   "m": "ruhig"
+  },
+  {
+   "text": "Drei Dinge würden sofort passieren. Und das dritte ist das krasseste.",
+   "typ": "punkt",
+   "h": "3 DINGE",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Kartenzahlung würde an vielen Kassen nicht mehr gehen. Nur noch Bargeld.",
+   "typ": "zahl",
+   "h": "1. NUR BARGELD",
+   "gross": "€"
+  },
+  {
+   "text": "Zweitens: Kein Navi, keine Nachrichten, kein Streaming.",
+   "typ": "kreis",
+   "h": "2. ALLES STILL",
+   "t1": "OFFLINE",
+   "eng": true
+  },
+  {
+   "text": "Drittens: Firmen, Banken und Logistik würden fast stillstehen. Ein Tag würde Milliarden kosten.",
+   "typ": "akku",
+   "h": "3. STILLSTAND",
+   "von": 100,
+   "bis": 5,
+   "m": "peak"
+  },
+  {
+   "text": "Und das Krasseste: Viele würden merken, wie oft sie eigentlich aufs Handy schauen.",
+   "typ": "spiegel",
+   "h": "DU OHNE HANDY?"
+  },
+  {
+   "text": "Was würdest du an diesem Tag machen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN TAG OFFLINE?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

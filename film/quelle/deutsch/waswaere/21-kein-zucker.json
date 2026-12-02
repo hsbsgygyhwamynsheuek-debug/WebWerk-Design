@@ -1,0 +1,67 @@
+{
+ "tag": "WAS WÄRE, WENN #21",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 90,
+ "pink": [
+  "zucker",
+  "monat",
+  "energie",
+  "schlaf",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du einen Monat lang keinen zugesetzten Zucker isst?",
+   "typ": "kreis",
+   "h": "1 MONAT OHNE ZUCKER?",
+   "t1": "ZUCKER",
+   "eng": true,
+   "m": "ruhig"
+  },
+  {
+   "text": "Die ersten Tage sind hart. Was danach passiert, gleich.",
+   "typ": "punkt",
+   "h": "DANACH",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Erstens: Viele haben in den ersten Tagen Heißhunger auf Süßes.",
+   "typ": "akku",
+   "h": "1. HEISSHUNGER",
+   "von": 100,
+   "bis": 30
+  },
+  {
+   "text": "Zweitens: Danach berichten viele von gleichmäßigerer Energie über den Tag.",
+   "typ": "graph",
+   "h": "2. STABILE ENERGIE",
+   "zeige": "treppe",
+   "t2": "ENERGIE",
+   "x1": "WOCHE 1",
+   "x2": "WOCHE 4"
+  },
+  {
+   "text": "Drittens: Wenn du Süßes wieder probierst, schmeckt es oft viel süßer als vorher.",
+   "typ": "zahl",
+   "h": "3. SÜSSER ALS GEDACHT",
+   "gross": "!",
+   "m": "peak"
+  },
+  {
+   "text": "Du musst nicht für immer verzichten. Aber ein Monat zeigt dir viel.",
+   "typ": "ende",
+   "h": "EIN MONAT REICHT"
+  },
+  {
+   "text": "Könntest du das? Schreib es in die Kommentare.",
+   "typ": "zweiwege",
+   "h": "SCHAFFST DU ES?",
+   "t1": "NEIN",
+   "t2": "JA",
+   "m": "end"
+  }
+ ]
+}
