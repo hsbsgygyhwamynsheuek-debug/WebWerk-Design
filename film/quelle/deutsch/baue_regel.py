@@ -40,7 +40,7 @@ over = '''<div id="kap" style="position:absolute;left:60px;right:60px;top:1470px
 window.render=function(t){ alt(t); let k=-1; for(let i=0;i<W.length;i++) if(t>=W[i].t-0.02) k=i; const c=document.getElementById('kap');
  document.getElementById('cta').style.opacity=cl((t-(D-2.6))/0.3);
  if(k<0||t>W[W.length-1].t+1.2){c.innerHTML='';return;} const w=W[k], pop=cl((t-w.t)/0.09);
- c.innerHTML='<span style="'+(w.p?'color:__AKZ__;font-style:italic':'')+'">'+w.w.replace(/[,.?:!„“]/g,'')+'</span>'; c.style.transform='scale('+(0.82+0.18*pop).toFixed(3)+')'; };
+ c.innerHTML='<span style="'+(w.p?'color:__AKZ__;font-style:italic':'')+'">'+w.w.replace(/[,.?:!„“]/g,'')+'</span>'; c.style.transform='scale('+(0.82+0.18*pop).toFixed(3)+')'; const L=w.w.replace(/[,.?:!„“]/g,'').length; c.style.fontSize=Math.min(86,Math.floor(960/(L*0.7)))+'px'; };
 window.render(0);})();</script>'''.replace('__W__', json.dumps(W, ensure_ascii=False)).replace('__TAG__', V.get('tag', '')).replace('__CTA__', V.get('cta','Folg mir für täglich neue Psycho-Fakten')).replace('__AKZ__', V.get('akzent','#ff2d6f')).replace('__TAGF__', V.get('tagfarbe','#fff')).replace('__D__', f'{dauer:.2f}')
 open(A+'/bild/seite.html', 'w', encoding='utf-8').write(h.replace('</body>', over+'</body>'))
 subprocess.run(f"ffmpeg -v error -y -i {A}/stimme.wav -i {A}/bild/ton.wav -filter_complex \"[0:a]apad[v];[1:a]volume=-15dB[m];[v][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{dauer:.2f},afade=t=out:st={dauer-0.8:.2f}:d=0.8,loudnorm=I=-14:TP=-1.0\" -ar 48000 -ac 2 {A}/bild/ton.wav.tmp.wav && mv {A}/bild/ton.wav.tmp.wav {A}/bild/ton.wav", shell=True, check=True)
