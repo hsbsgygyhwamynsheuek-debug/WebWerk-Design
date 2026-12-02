@@ -1,0 +1,64 @@
+{
+ "tag": "WAS WÄRE, WENN #27",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 92,
+ "pink": [
+  "mars",
+  "minus",
+  "kohlendioxid",
+  "blau",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du plötzlich auf dem Mars stehst?",
+   "typ": "allein",
+   "h": "AUF DEM MARS?",
+   "m": "ruhig"
+  },
+  {
+   "text": "Der Sonnenuntergang dort ist das Verrückteste. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DER SONNENUNTERGANG",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Die Luft besteht zu etwa fünfundneunzig Prozent aus Kohlendioxid. Atmen unmöglich.",
+   "typ": "zahl",
+   "h": "1. KEINE ATEMLUFT",
+   "gross": "0",
+   "von": 0,
+   "bis": 95,
+   "nach": " % CO₂"
+  },
+  {
+   "text": "Zweitens: Im Durchschnitt ist es dort etwa minus sechzig Grad kalt.",
+   "typ": "zahl",
+   "h": "2. EISKALT",
+   "gross": "−60 °C"
+  },
+  {
+   "text": "Drittens: Du wärst viel leichter. Die Schwerkraft ist nur etwa achtunddreißig Prozent der Erde.",
+   "typ": "zahl",
+   "h": "3. LEICHTER",
+   "gross": "38 %"
+  },
+  {
+   "text": "Und das Verrückteste: Auf dem Mars ist der Sonnenuntergang blau.",
+   "typ": "zahl",
+   "h": "BLAUER SONNENUNTERGANG",
+   "gross": "🔵",
+   "m": "peak"
+  },
+  {
+   "text": "Würdest du zum Mars fliegen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "MARS ODER NICHT?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

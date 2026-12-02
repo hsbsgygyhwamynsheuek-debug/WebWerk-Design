@@ -1,0 +1,71 @@
+{
+ "tag": "WAS WÄRE, WENN #12",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 92,
+ "pink": [
+  "golfstrom",
+  "europa",
+  "kälter",
+  "winter",
+  "kommentare",
+  "forscher"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn der Golfstrom stoppt?",
+   "typ": "graph",
+   "h": "GOLFSTROM STOPPT?",
+   "zeige": "welle",
+   "t1": "STRÖMUNG",
+   "x1": "JETZT",
+   "x2": "?",
+   "m": "ruhig"
+  },
+  {
+   "text": "Für Deutschland hätte das eine Folge, an die kaum jemand denkt. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DEUTSCHLAND",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Die Meeresströmung bringt warmes Wasser aus der Karibik bis nach Europa.",
+   "typ": "zweiwege",
+   "h": "WARMES WASSER",
+   "t1": "KARIBIK",
+   "t2": "EUROPA"
+  },
+  {
+   "text": "Erstens: Europa würde deutlich kälter werden, vor allem im Winter.",
+   "typ": "zahl",
+   "h": "1. KÄLTER",
+   "gross": "−°C"
+  },
+  {
+   "text": "Zweitens: Wetter und Regen würden sich weltweit verschieben.",
+   "typ": "ringe",
+   "h": "2. WETTER KIPPT",
+   "liste": [
+    "HEUTE",
+    "STURM",
+    "DÜRRE",
+    "NEU"
+   ]
+  },
+  {
+   "text": "Und drittens, für Deutschland: Landwirtschaft und Ernten müssten sich komplett umstellen.",
+   "typ": "berg",
+   "h": "3. ERNTEN",
+   "m": "peak"
+  },
+  {
+   "text": "Forscher beobachten, dass die Strömung schwächer wird. Wie siehst du das? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE MEINUNG?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

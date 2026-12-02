@@ -1,0 +1,65 @@
+{
+ "tag": "WAS WÄRE, WENN #23",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 94,
+ "pink": [
+  "schritte",
+  "japan",
+  "kilometer",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du jeden Tag zehntausend Schritte gehst?",
+   "typ": "zahl",
+   "h": "10.000 SCHRITTE?",
+   "gross": "10.000",
+   "m": "ruhig"
+  },
+  {
+   "text": "Woher die Zahl eigentlich kommt, wird dich überraschen. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DIE HERKUNFT",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Zehntausend Schritte sind ungefähr sieben bis acht Kilometer.",
+   "typ": "zahl",
+   "h": "SO WEIT",
+   "gross": "≈ 7,5 KM"
+  },
+  {
+   "text": "Erstens: Bewegung hilft deinem Herz und deiner Laune.",
+   "typ": "akku",
+   "h": "1. MEHR ENERGIE",
+   "von": 30,
+   "bis": 100
+  },
+  {
+   "text": "Zweitens: Studien zeigen, dass schon sechs- bis achttausend Schritte viel bringen.",
+   "typ": "graph",
+   "h": "2. AUCH WENIGER HILFT",
+   "zeige": "treppe",
+   "t2": "NUTZEN",
+   "x1": "0",
+   "x2": "10.000"
+  },
+  {
+   "text": "Drittens, die Herkunft: Die Zahl stammt aus einer japanischen Werbung für Schrittzähler von neunzehnhundertfünfundsechzig.",
+   "typ": "zahl",
+   "h": "3. WERBUNG 1965",
+   "gross": "1965",
+   "m": "peak"
+  },
+  {
+   "text": "Wie viele Schritte machst du am Tag? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE SCHRITTE?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

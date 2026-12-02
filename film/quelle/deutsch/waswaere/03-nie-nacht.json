@@ -1,0 +1,67 @@
+{
+ "tag": "WAS WÄRE, WENN #3",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 94,
+ "pink": [
+  "nacht",
+  "schlaf",
+  "melatonin",
+  "pflanzen",
+  "tiere",
+  "heißer",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn es nie wieder Nacht wird?",
+   "typ": "allein",
+   "h": "NIE WIEDER NACHT?",
+   "m": "ruhig"
+  },
+  {
+   "text": "Klingt erst mal cool. Aber Punkt drei würde alles verändern.",
+   "typ": "punkt",
+   "h": "PUNKT 3",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Dein Körper bildet das Schlafhormon Melatonin vor allem im Dunkeln. Schlaf würde viel schwerer.",
+   "typ": "uhr",
+   "h": "1. KEIN SCHLAF",
+   "liste": [
+    "22 UHR",
+    "2 UHR",
+    "5 UHR"
+   ]
+  },
+  {
+   "text": "Zweitens: Viele Tiere jagen, wandern oder blühen im Tag-Nacht-Rhythmus. Der wäre weg.",
+   "typ": "gruppe",
+   "h": "2. TIERE VERWIRRT",
+   "modus": "zaehlen"
+  },
+  {
+   "text": "Drittens: Ohne kühle Nächte würde es auf der Erde immer heißer.",
+   "typ": "zahl",
+   "h": "3. HITZE",
+   "gross": "+°C",
+   "m": "peak"
+  },
+  {
+   "text": "Die Nacht ist also keine verschwendete Zeit. Sie hält uns am Leben.",
+   "typ": "ende",
+   "h": "DIE NACHT SCHÜTZT DICH"
+  },
+  {
+   "text": "Bist du eher Tag- oder Nachtmensch? Schreib es in die Kommentare.",
+   "typ": "zweiwege",
+   "h": "TAG ODER NACHT?",
+   "t1": "NACHT",
+   "t2": "TAG",
+   "m": "end"
+  }
+ ]
+}

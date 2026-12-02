@@ -1,0 +1,73 @@
+{
+ "tag": "TAG 3/30",
+ "tonart": "moll",
+ "pink": [
+  "montags",
+  "heute",
+  "neuanfang",
+  "fresh-start-effekt",
+  "jeder"
+ ],
+ "saetze": [
+  {
+   "text": "Warum fängst du eigentlich immer montags an?",
+   "typ": "zahl",
+   "h": "IMMER MONTAGS?",
+   "m": "ruhig",
+   "gross": "MO"
+  },
+  {
+   "text": "Dahinter steckt ein echter Effekt. Und wie du ihn heute nutzt, zeig ich dir am Ende.",
+   "typ": "punkt",
+   "h": "HEUTE NUTZEN",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Forscher haben Millionen Google-Suchen ausgewertet.",
+   "typ": "gruppe",
+   "h": "GOOGLE-DATEN",
+   "modus": "zaehlen"
+  },
+  {
+   "text": "Suchen nach Diät steigen am Wochenanfang und zum Jahresbeginn deutlich an.",
+   "typ": "graph",
+   "h": "WOCHEN- & JAHRESSTART",
+   "zeige": "welle",
+   "t1": "SUCHEN",
+   "x1": "JAN",
+   "x2": "DEZ"
+  },
+  {
+   "text": "Unser Gehirn liebt einen Neuanfang.",
+   "typ": "tuer",
+   "h": "NEUANFANG",
+   "m": "peak"
+  },
+  {
+   "text": "Das nennt man den Fresh-Start-Effekt.",
+   "typ": "zahl",
+   "h": "FRESH START",
+   "gross": "NEU"
+  },
+  {
+   "text": "Aber hier ist der Trick: Du brauchst keinen Montag.",
+   "typ": "kreis",
+   "h": "KEIN MONTAG NÖTIG",
+   "t1": "MONTAG"
+  },
+  {
+   "text": "Jeder Tag kann dein Neuanfang sein. Auch heute.",
+   "typ": "zahl",
+   "h": "HEUTE",
+   "m": "end",
+   "gross": "JETZT"
+  },
+  {
+   "text": "Was fängst du heute an? Schreib es in die Kommentare.",
+   "typ": "handy",
+   "h": "DEIN START?",
+   "gross": "?",
+   "t1": "KOMMENTARE"
+  }
+ ]
+}

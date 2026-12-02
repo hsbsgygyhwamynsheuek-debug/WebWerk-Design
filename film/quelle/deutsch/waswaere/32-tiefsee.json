@@ -1,0 +1,64 @@
+{
+ "tag": "WAS WÄRE, WENN #32",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 92,
+ "pink": [
+  "tiefsee",
+  "meter",
+  "druck",
+  "dunkel",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du bis zum tiefsten Punkt des Meeres tauchst?",
+   "typ": "zahl",
+   "h": "TIEFSTER PUNKT?",
+   "gross": "↓",
+   "m": "ruhig"
+  },
+  {
+   "text": "Was dich da unten erwartet, ist kaum vorstellbar. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DA UNTEN",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Der Marianengraben ist fast elftausend Meter tief.",
+   "typ": "zahl",
+   "h": "MARIANENGRABEN",
+   "gross": "0",
+   "von": 0,
+   "bis": 10900,
+   "nach": " M"
+  },
+  {
+   "text": "Erstens: Schon ab etwa tausend Metern ist es komplett dunkel.",
+   "typ": "allein",
+   "h": "1. STOCKDUNKEL"
+  },
+  {
+   "text": "Zweitens: Der Druck ist über tausendmal so hoch wie an der Oberfläche.",
+   "typ": "zahl",
+   "h": "2. DRUCK",
+   "gross": "×1.000",
+   "m": "peak"
+  },
+  {
+   "text": "Drittens: Trotzdem leben dort unten Tiere, die selbst leuchten können.",
+   "typ": "zahl",
+   "h": "3. LEUCHTENDE TIERE",
+   "gross": "✨"
+  },
+  {
+   "text": "Würdest du in die Tiefsee tauchen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "WÜRDEST DU?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

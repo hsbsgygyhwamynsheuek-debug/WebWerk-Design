@@ -1,0 +1,61 @@
+{
+ "tag": "WAS WÄRE, WENN #35",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 88,
+ "pink": [
+  "sauerstoff",
+  "hälfte",
+  "kilometer",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn die Luft plötzlich nur noch halb so viel Sauerstoff hätte?",
+   "typ": "akku",
+   "h": "HALB SO VIEL LUFT?",
+   "von": 100,
+   "bis": 50,
+   "m": "ruhig"
+  },
+  {
+   "text": "Bergsteiger kennen das Gefühl. Was es mit dir macht, gleich.",
+   "typ": "punkt",
+   "h": "DAS GEFÜHL",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Erstens: Das wäre ungefähr so wie in fünfeinhalb Kilometern Höhe.",
+   "typ": "berg",
+   "h": "1. WIE AUF 5.500 M"
+  },
+  {
+   "text": "Zweitens: Schon Treppensteigen würde dich völlig außer Atem bringen.",
+   "typ": "akku",
+   "h": "2. AUSSER ATEM",
+   "von": 100,
+   "bis": 20
+  },
+  {
+   "text": "Drittens: Viele würden Kopfschmerzen bekommen, und Feuer würde schlechter brennen.",
+   "typ": "zahl",
+   "h": "3. KOPFSCHMERZEN",
+   "gross": "!",
+   "m": "peak"
+  },
+  {
+   "text": "Jeder Atemzug ist also ein kleines Wunder.",
+   "typ": "ende",
+   "h": "ATME TIEF"
+  },
+  {
+   "text": "Wusstest du das? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "WUSSTEST DU DAS?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

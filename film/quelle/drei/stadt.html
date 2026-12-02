@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Stadt</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}#w{position:relative;width:1080px;height:1920px}canvas{display:block}
+#w:before{content:'';position:absolute;left:0;right:0;top:0;height:520px;background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,0));z-index:1}#hook,#tag,#ep{z-index:2}
+#hook{position:absolute;top:200px;left:60px;right:60px;text-align:center;font:900 62px "Inter Display",Inter,Arial;color:#fff;line-height:1.12;text-shadow:0 4px 24px rgba(0,0,0,.95)}
+#hook span{color:#ffb86b}
+#tag{position:absolute;left:60px;bottom:250px;background:rgba(0,0,0,.6);border:2px solid rgba(255,255,255,.25);border-radius:18px;padding:16px 26px;font:700 34px Inter,Arial;color:#fff}
+#tag b{color:#d97757}#ep{position:absolute;right:60px;bottom:250px;font:800 34px Inter,Arial;color:rgba(255,255,255,.75);padding:16px 0}</style></head><body>
+<div id="w"><canvas id="c" width="1080" height="1920"></canvas>
+<div id="hook">Ich hab Claude gesagt:<br><span>„Bau mir eine Stadt bei Nacht“</span></div>
+<div id="tag"><b>Claude</b> · 1 HTML-Datei · Three.js</div><div id="ep">#2</div></div>
+<script src="three.min.js"></script><script>
+/* Prozedurale Nachtstadt: Hochhaeuser mit Fenstertexturen, fahrende Autos, Nebel, Mond. Harte Schnitte im Takt (120 BPM). */
+const D=14; window.FILM_DAUER=D;
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+r.setPixelRatio(1); r.setSize(1080,1920,false); r.outputEncoding=THREE.sRGBEncoding; r.toneMapping=THREE.ACESFilmicToneMapping; r.toneMappingExposure=1.15;
+const sz=new THREE.Scene(); sz.background=new THREE.Color(0x070a14); sz.fog=new THREE.FogExp2(0x0a0f1e,0.0055);
+const cam=new THREE.PerspectiveCamera(55,1080/1920,0.5,600);
+let seed=11; const rnd=()=>{seed=(seed*1664525+1013904223)>>>0; return seed/4294967296;};
+sz.add(new THREE.HemisphereLight(0x5570aa,0x0a0a10,0.5)); const mondL=new THREE.DirectionalLight(0xbfd0ff,0.6); mondL.position.set(-60,120,-80); sz.add(mondL);
+/* Fenster-Texturen (einige Varianten) */
+function fensterTex(v){ const c=document.createElement('canvas'); c.width=64; c.height=128; const g=c.getContext('2d'); g.fillStyle='#0b0e16'; g.fillRect(0,0,64,128);
+  for(let y=4;y<128;y+=8) for(let x=4;x<64;x+=8){ const an=rnd()<(0.35+v*0.1); g.fillStyle=an?(rnd()<.8?'#ffd28a':'#9fd0ff'):'#141a26'; g.fillRect(x,y,5,5); }
+  const t=new THREE.CanvasTexture(c); t.encoding=THREE.sRGBEncoding; t.wrapS=t.wrapT=THREE.RepeatWrapping; t.magFilter=THREE.NearestFilter; return t; }
+const texe=[0,1,2,3].map(fensterTex);
+const boden=new THREE.Mesh(new THREE.PlaneGeometry(800,800),new THREE.MeshStandardMaterial({color:0x0c0f16,roughness:.9})); boden.rotation.x=-Math.PI/2; sz.add(boden);
+/* Hochhaeuser im Raster, Strassen dazwischen */
+const BL=14, ST=6, N=9;
+for(let gx=-N;gx<=N;gx++) for(let gz=-N;gz<=N;gz++){
+  const cx=gx*(BL+ST), cz=gz*(BL+ST), zent=Math.max(0,1-Math.hypot(gx,gz)/N);
+  for(let k=0;k<2;k++){ const w=4+rnd()*4, d=4+rnd()*4, h=6+Math.pow(rnd(),2)*30+zent*70*rnd();
+    const tex=texe[Math.floor(rnd()*4)].clone(); tex.needsUpdate=true; tex.repeat.set(Math.max(1,w/4),Math.max(1,h/8));
+    const m=new THREE.MeshStandardMaterial({map:tex,emissive:0xffffff,emissiveMap:tex,emissiveIntensity:1.1,roughness:.7,color:0x222833});
+    const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m); b.position.set(cx+(k?3.5:-3.5)+(rnd()-.5)*2,h/2,cz+(rnd()-.5)*5); sz.add(b);
+    if(h>55){ const l=new THREE.Mesh(new THREE.SphereGeometry(.5,8,8),new THREE.MeshBasicMaterial({color:0xff3040})); l.position.set(b.position.x,h+1,b.position.z); sz.add(l); } } }
+/* Strassen-Leuchtlinien */
+const linMat=new THREE.MeshBasicMaterial({color:0x2a3550});
+for(let i=-N;i<=N;i++){ const a=new THREE.Mesh(new THREE.PlaneGeometry(800,.3),linMat); a.rotation.x=-Math.PI/2; a.position.set(0,.05,i*(BL+ST)+BL/2+ST/2); sz.add(a);
+  const b=a.clone(); b.rotation.z=Math.PI/2; b.position.set(i*(BL+ST)+BL/2+ST/2,.05,0); sz.add(b); }
+/* Autos: Lichtpunkte auf den Strassen (weiss vorne, rot hinten) */
+const AUTOS=900, ap=new Float32Array(AUTOS*3), ac=new Float32Array(AUTOS*3), au=[];
+for(let i=0;i<AUTOS;i++){ const ach=rnd()<.5, spur=Math.floor(rnd()*(2*N+1))-N, dir=rnd()<.5?1:-1; au.push({ach,spur,dir,o:rnd()*800,v:14+rnd()*14});
+  const c=dir>0?[1,.95,.8]:[1,.15,.12]; ac.set(c,i*3); }
+const ag=new THREE.BufferGeometry(); ag.setAttribute('position',new THREE.BufferAttribute(ap,3)); ag.setAttribute('color',new THREE.BufferAttribute(ac,3));
+const gc=document.createElement('canvas'); gc.width=gc.height=32; const gg=gc.getContext('2d'); const rg=gg.createRadialGradient(16,16,0,16,16,16); rg.addColorStop(0,'#fff'); rg.addColorStop(1,'rgba(255,255,255,0)'); gg.fillStyle=rg; gg.fillRect(0,0,32,32);
+sz.add(new THREE.Points(ag,new THREE.PointsMaterial({size:2.8,map:new THREE.CanvasTexture(gc),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending})));
+/* Mond */
+const mc=document.createElement('canvas'); mc.width=mc.height=128; const mg=mc.getContext('2d'); const mr=mg.createRadialGradient(64,64,10,64,64,64); mr.addColorStop(0,'rgba(255,250,235,1)'); mr.addColorStop(.35,'rgba(255,245,220,.9)'); mr.addColorStop(.42,'rgba(200,210,255,.25)'); mr.addColorStop(1,'rgba(200,210,255,0)'); mg.fillStyle=mr; mg.fillRect(0,0,128,128);
+const mond=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(mc),fog:false,transparent:true,depthWrite:false})); mond.position.set(-120,170,-260); mond.scale.set(70,70,1); sz.add(mond);
+/* 9 Einstellungen, harter Schnitt alle 1.5 s (= 3 Schlaege bei 120 BPM) */
+const SH=[
+ t=>[[ -40+t*8, 60, 120-t*6],[0,10,0]],
+ t=>[[ 0, 4, 160-t*28],[0,6,0]],
+ t=>[[ Math.sin(t*.5)*110, 90, Math.cos(t*.5)*110],[0,20,0]],
+ t=>[[ 8, 1.8, 40-t*22],[8,3,-40]],
+ t=>[[ 0, 150-t*22, 1],[0,0,0]],
+ t=>[[ 30+t*10, 40, 30],[-20,45,-30]],
+ t=>[[ -70, 12+t*14, -10],[40,40,-10]],
+ t=>[[ Math.sin(1+t*.4)*60, 30, Math.cos(1+t*.4)*60],[0,35,0]],
+ t=>[[ 0, 90+t*18, 150+t*20],[0,0,-30]]];
+const SL=D/SH.length;
+window.render=function(t){
+  au.forEach((a,i)=>{ const s=((a.o+a.v*t*a.dir)%800+800)%800-400, lane=a.spur*(BL+ST)+BL/2+ST/2+(a.dir>0?1:-1);
+    if(a.ach){ ap[i*3]=s; ap[i*3+1]=.6; ap[i*3+2]=lane; } else { ap[i*3]=lane; ap[i*3+1]=.6; ap[i*3+2]=s; } });
+  ag.attributes.position.needsUpdate=true;
+  const k=Math.min(SH.length-1,Math.floor(t/SL)), lt=t-k*SL, [p,l]=SH[k](lt);
+  cam.position.set(p[0],p[1],p[2]); cam.lookAt(l[0],l[1],l[2]);
+  document.getElementById('hook').style.opacity = t<9 ? 1 : Math.max(0,1-(t-9)/0.4);
+  r.render(sz,cam);
+};
+window.render(0); window.bereit=true;
+</script></body></html>
