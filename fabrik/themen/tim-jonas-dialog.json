@@ -27,7 +27,7 @@
     0.3,
     0.55
    ],
-   "zoom": 1.35,
+   "zoom": 1.6,
    "text": "Boah, hundert Euro Taschengeld! Die sind heute Abend weg.",
    "ex": 0.7
   },
@@ -40,7 +40,7 @@
     0.7,
     0.55
    ],
-   "zoom": 1.35,
+   "zoom": 1.6,
    "text": "Ich leg meine an. Jeden Monat. Und dann fass ich sie nicht mehr an.",
    "ex": 0.5
   },
@@ -68,7 +68,8 @@
    ],
    "zoom": 1.12,
    "text": "Hundert Euro in einen ETF. Jeden Monat. Dreißig Jahre lang.",
-   "ex": 0.5
+   "ex": 0.5,
+   "sprich": "Hundert Euro in einen E T F. Jeden Monat. Dreißig Jahre lang."
   },
   {
    "karte": "30 JAHRE SPÄTER",
@@ -147,5 +148,6 @@
  "tonhoehe": {
   "tim": 1.05,
   "jonas": 0.95
- }
+ },
+ "tempo": 1.07
 }

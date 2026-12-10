@@ -34,7 +34,7 @@ def schreibe(pfad, a, sr=SR, kanaele=1):
 
 
 norm = lambda s: re.sub(r'[^a-zäöüß0-9 ]', '', s.lower().replace('-', ' '))
-ZAHLWORT = {'100': 'hundert', '30': 'dreißig', '36000': 'sechsunddreißigtausend', '117000': 'hundertsiebzehntausend', '7': 'sieben'}
+ZAHLWORT = {'100': 'hundert', '30': 'dreißig', '36000': 'sechsunddreißigtausend', '117000': 'hundertsiebzehntausend', '7': 'sieben', 'etf': 'e t f'}
 
 
 def vergleich(text, gehoert):
@@ -54,7 +54,7 @@ for z in zeilen:
         seg, _ = whisper.transcribe(y, language='de', word_timestamps=True, beam_size=5)
         worte = [w for s in seg for w in s.words]
         gehoert = ' '.join(w.word.strip() for w in worte)
-        r = vergleich(z['text'], gehoert)
+        r = vergleich(z.get('sprich', z['text']), gehoert)
         # lange Pausen mitten im Satz kosten Punkte (klingt abgehackt)
         luecke = max([b.start - a.end for a, b in zip(worte, worte[1:])] or [0])
         punkte = r - max(0, luecke - 0.7) * 0.3
@@ -71,11 +71,12 @@ for z in zeilen:
     # Aeltere Figuren: Stimme etwas tiefer und ruhiger (gleiche Person, 30 Jahre spaeter)
     # Tonhoehe je Figur (macht die zwei Stimmen klar unterscheidbar), Aeltere: tiefer und etwas langsamer
     ton = V.get('tonhoehe', {}).get(z['wer'], 1.0) * (0.93 if z.get('alt') else 1.0)
-    tief = f"rubberband=pitch={ton:.3f}:tempo={0.97 if z.get('alt') else 1}," if abs(ton - 1) > 0.005 or z.get('alt') else ''
+    tempo = V.get('tempo', 1.0) * (0.97 if z.get('alt') else 1.0)
+    tief = f"rubberband=pitch={ton:.3f}:tempo={tempo:.3f}:pitchq=quality," if abs(ton - 1) > 0.005 or abs(tempo - 1) > 0.005 else ''
     sh(f"ffmpeg -v error -y -i {A}/r{z['id']}.wav -af '{tief}highpass=f=75,equalizer=f=250:t=q:w=1:g=-2,"
        f"equalizer=f=3500:t=q:w=1.2:g=2,acompressor=threshold=-22dB:ratio=3:attack=4:release=110:makeup=2' "
        f"-ar {SR} -ac 1 {A}/v{z['id']}.wav")
-    dehnung = (1 / 0.97) if z.get('alt') else 1
+    dehnung = 1 / tempo
     # Wortzeiten auf die Woerter des Drehbuchs abbilden
     sw = z['text'].split(); hw = [norm(w.word) for w in worte]
     st = [None] * len(sw)
