@@ -12,7 +12,7 @@ sh = lambda c: subprocess.run(c, shell=True, check=True)
 teile = []; zeit = 0.25; worte = []; starts = []
 for k, s in enumerate(V['saetze']):
     open(A + '/s.txt', 'w').write(s['text'])
-    sh(f"{F}/stimme/venv/bin/piper --model {F}/stimme/modelle/de_DE-thorsten-medium.onnx --length_scale {V.get('tempo', 0.84)} --output_file {A}/s{k}.wav < {A}/s.txt 2>/dev/null")
+    sh(f"{F}/stimme/venv/bin/piper --model {F}/stimme/modelle/de_DE-thorsten-high.onnx --length_scale {V.get('tempo', 0.84)} --output_file {A}/s{k}.wav < {A}/s.txt 2>/dev/null")
     sh(f"ffmpeg -v error -y -i {A}/s{k}.wav -af 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse' -ar {SR} -ac 1 {A}/t{k}.wav")
     with wave.open(f'{A}/t{k}.wav') as f: a = np.frombuffer(f.readframes(f.getnframes()), '<i2').astype(float) / 32768
     d = len(a) / SR; w = s['text'].split(); gw = np.array([len(re.sub(r'\W', '', x)) + 2 for x in w], float); gw /= gw.sum(); acc = 0
