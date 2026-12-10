@@ -3,14 +3,14 @@
  "saetze": [
   {
    "szene": "hook",
-   "text": "Bitcoin minus 3 Komma 6 Prozent. Das ist heute an der Börse los.",
+   "text": "Bitcoin minus 3 Komma 8 Prozent. Das ist heute an der Börse los.",
    "wert": "BTC-EUR",
-   "sprich": "Bitcoin minus 3 Komma 6 Prozent. Das ist heute an der Börse los."
+   "sprich": "Bitcoin minus 3 Komma 8 Prozent. Das ist heute an der Börse los."
   },
   {
    "szene": "liste",
-   "text": "Meta plus 3 Prozent, Rheinmetall plus 2 Komma 7 Prozent.",
-   "sprich": "Meta plus 3 Prozent, Rheinmetall plus 2 Komma 7 Prozent."
+   "text": "Rheinmetall plus 2 Komma 7 Prozent, Meta plus 2 Komma 6 Prozent.",
+   "sprich": "Rheinmetall plus 2 Komma 7 Prozent, Meta plus 2 Komma 6 Prozent."
   },
   {
    "szene": "hebel1",

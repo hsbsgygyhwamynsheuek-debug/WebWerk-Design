@@ -5,15 +5,18 @@ import json, os, re, subprocess, wave, numpy as np, datetime
 H = os.path.dirname(os.path.abspath(__file__)); A = f'{H}/heute'; SR = 48000
 F = '/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film'
 sh = lambda c: subprocess.run(c, shell=True, check=True)
-D0 = json.load(open(f'{A}/daten.json')); SK = json.load(open(f'{A}/skript.json'))
+import sys
+D0 = json.load(open(f'{A}/daten.json')); SK = json.load(open(sys.argv[1] if len(sys.argv) > 1 else f'{A}/skript.json'))
+NAME = sys.argv[2] if len(sys.argv) > 2 else D0['datum'] + '-boerse'
+A = f'{H}/heute/{NAME}'; os.makedirs(A, exist_ok=True)
 zeit = 0.3; teile = []; worte = []; S = []
 for k, s in enumerate(SK['saetze']):
     open(f'{A}/s.txt', 'w').write(s.get('sprich', s['text']))
-    sh(f"{F}/stimme/venv/bin/piper --model {F}/stimme/modelle/de_DE-thorsten-medium.onnx --length_scale 0.86 --output_file {A}/s{k}.wav < {A}/s.txt 2>/dev/null")
+    sh(f"{F}/stimme/venv/bin/piper --model {F}/stimme/modelle/de_DE-thorsten-high.onnx --length_scale 0.9 --output_file {A}/s{k}.wav < {A}/s.txt 2>/dev/null")
     sh(f"ffmpeg -v error -y -i {A}/s{k}.wav -af 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse' -ar {SR} -ac 1 {A}/t{k}.wav")
     with wave.open(f'{A}/t{k}.wav') as f: a = np.frombuffer(f.readframes(f.getnframes()), '<i2').astype(float) / 32768
     d = len(a) / SR; w = s['text'].split(); g = np.array([len(re.sub(r'\W', '', x)) + 2 for x in w], float); g /= g.sum(); acc = 0
-    S.append(dict(t=round(zeit, 3), szene=s['szene']))
+    S.append(dict(t=round(zeit, 3), szene=s['szene'], k=s.get('k')))
     for x, gg in zip(w, g): worte.append(dict(t=round(zeit + acc * d, 3), w=x)); acc += gg
     teile += [a, np.zeros(int(0.22 * SR))]; zeit += d + 0.22
 D = round(zeit + 1.0, 2)
@@ -31,12 +34,12 @@ for i in range(int(D / (8 * b)) + 1):
 m *= np.clip((D - ts) / 0.8, 0, 1); m /= np.abs(m).max()
 with wave.open(f'{A}/musik.wav', 'wb') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((m * 0.9 * 32767).astype('<i2').tobytes())
 sh(f"ffmpeg -v error -y -i {A}/stimme.wav -i {A}/musik.wav -filter_complex \"[0:a]apad[v];[1:a]volume=-20dB[m];[v][m]amix=inputs=2:duration=longest:normalize=0,atrim=0:{D},loudnorm=I=-14:TP=-1\" -ar {SR} -ac 2 {A}/ton.wav")
-hook = next(k for k in D0['kurse'] if k['symbol'] == SK['saetze'][0].get('wert')) if SK['saetze'][0].get('wert') else D0['groesste_bewegung'][0]
+hook = next((k for k in D0['kurse'] if k['symbol'] == SK['saetze'][0].get('wert')), D0['groesste_bewegung'][0])
 dt = datetime.date.fromisoformat(D0['datum'])
 Z = dict(D=D, S=S, W=worte, kurse=D0['kurse'], top=D0['groesste_bewegung'][1:3] if len(D0['groesste_bewegung']) > 2 else D0['groesste_bewegung'],
-         hook=hook, datum=dt.strftime('%d.%m.%Y') + ' · Stand ' + D0.get('stand', ''))
+         hook=hook, ohne_kurse=SK.get('ohne_kurse', False), kopf=SK.get('kopf', 'BÖRSE HEUTE'), datum='' if SK.get('ohne_kurse') else dt.strftime('%d.%m.%Y') + ' · Stand ' + D0.get('stand', ''))
 open(f'{A}/seite.html', 'w').write(open(f'{H}/vorlage.html').read().replace('__Z__', json.dumps(Z, ensure_ascii=False)))
 sh(f"cd {F}/eps && node dreh.js {A} render >/dev/null")
-os.makedirs(f'{H}/fertig', exist_ok=True); out = f"{H}/fertig/{D0['datum']}-boerse.mp4"
+os.makedirs(f'{H}/fertig', exist_ok=True); out = f"{H}/fertig/{NAME}.mp4"
 sh(f"ffmpeg -v error -y -i {A}/stumm.mp4 -i {A}/ton.wav -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart {out}")
 print('FERTIG', out, D, 's')

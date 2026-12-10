@@ -31,6 +31,7 @@ html,body{margin:0;background:#000;overflow:hidden}
   <div class="klein" style="top:800px;color:#8a94b0">DEIN GELD</div><div class="gross gruen" id="h3" style="top:880px;font-size:200px"></div></div>
 <div class="sz" id="s-hebel4"><div class="klein" style="top:480px;color:#8a94b0">AKTIE</div><div class="gross rot" style="top:560px">−10 %</div>
   <div class="klein" style="top:800px;color:#8a94b0">DEIN GELD</div><div class="gross rot" id="h4" style="top:880px;font-size:200px"></div></div>
+<div class="sz" id="s-karte"><div class="klein" id="ko" style="top:520px;color:#8a94b0"></div><div class="gross" id="kg" style="top:640px;font-size:170px"></div><div class="klein" id="ku" style="top:880px;color:#8a94b0;font-size:46px"></div></div>
 <div class="sz" id="s-ende"><div class="gross" style="top:640px;font-size:110px">JEDEN TAG<br><span style="color:#ffd23f">NEU</span></div></div>
 <div id="kap"></div><div id="ticker"><div id="band"></div></div><div id="hinweis">Keine Anlageberatung · Kurse ohne Gewähr · mit KI erstellt</div>
 </div>
@@ -38,11 +39,11 @@ html,body{margin:0;background:#000;overflow:hidden}
 const Z=__Z__; window.FILM_DAUER=Z.D;
 const $=i=>document.getElementById(i), kl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eO=x=>1-Math.pow(1-x,3);
 const pr=p=>(p>0?'+':'−')+Math.abs(p).toFixed(1).replace('.',',')+' %', cl=p=>p>0?'gruen':'rot';
-$('datum').textContent=Z.datum;
+$('datum').textContent=Z.datum; if(Z.ohne_kurse){$('ticker').style.display='none';} $('kopf').textContent=Z.kopf||'BÖRSE HEUTE';
 /* Laufband: alle Werte */
 $('band').innerHTML=Z.kurse.map(k=>`<span style="margin-right:56px">${k.name.toUpperCase()} <span class="${cl(k.prozent)}">${pr(k.prozent)}</span></span>`).join('').repeat(2);
 /* Hook */
-const H=Z.hook; $('hook-g').innerHTML=`${H.name.toUpperCase()}<br><span class="${cl(H.prozent)}">${pr(H.prozent)}</span>`;
+const H=Z.hook||{name:'',prozent:0,verlauf:[1,1]}; $('hook-g').innerHTML=`${H.name.toUpperCase()}<br><span class="${cl(H.prozent)}">${pr(H.prozent)}</span>`;
 const v=H.verlauf.length>1?H.verlauf:[1,1]; const mn=Math.min(...v), mx=Math.max(...v);
 const pts=v.map((y,i)=>[i*900/(v.length-1), 360-(y-mn)/((mx-mn)||1)*340]);
 $('chart').innerHTML=`<path id="pf" d="M${pts.map(p=>p.join(' ')).join(' L')}" fill="none" stroke="${H.prozent>0?'#2ee6a0':'#ff4d5e'}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>`;
@@ -60,6 +61,9 @@ window.render=function(t){
   if(S[k].szene==='hebel2'){ $('b-ein').style.width=(80*eO(kl(lt/0.5)))+'px'; $('b-hebel').style.width=(800*eO(kl((lt-0.6)/0.9)))+'px'; $('t-hebel').style.opacity=kl((lt-1.2)/0.3); }
   if(S[k].szene==='hebel3') $('h3').textContent='+'+Math.round(50*eO(kl((lt-0.4)/1.2)))+' %';
   if(S[k].szene==='hebel4'){ const q=eO(kl((lt-0.4)/1.2)); $('h4').textContent='−'+Math.round(100*q)+' %'; $('w').style.background=q>=1?'#2a0a10':''; } else $('w').style.background='';
+  if(S[k].szene==='karte'){ const K=S[k].k; $('ko').textContent=K.oben||''; $('ku').textContent=K.unten||''; const g=$('kg'); g.style.color=K.farbe||'#fff';
+    if(K.zaehl){ const z=K.zaehl, q=eO(kl((lt-0.2)/1.3)); g.textContent=(z.vor||'')+Math.round(z.von+(z.bis-z.von)*q).toLocaleString('de-DE')+(z.nach||''); } else g.textContent=K.gross||'';
+    g.style.fontSize=Math.min(170,Math.floor(1500/g.textContent.length))+'px'; }
   $('band').style.transform=`translateX(${-t*140}px)`;
   let j=-1; for(let i=0;i<W.length;i++) if(t>=W[i].t-0.02) j=i; const c=$('kap');
   if(j<0||t>W[W.length-1].t+0.9) c.textContent=''; else { const s=W[j].w.replace(/[,.?:!]/g,''); c.textContent=s; c.style.fontSize=Math.min(84,Math.floor(960/(s.length*0.7)))+'px'; c.style.color=/prozent|hebel|weg|gewinn/i.test(s)?'#ffd23f':'#fff'; }
