@@ -14,4 +14,5 @@ Gleiches Taschengeld. 30 Jahre später… Bist du Tim oder Jonas? 👇
 - Bilder: Figma AI (eigene Generierung)
 - Stimme Jonas: Chatterbox (MIT), Referenz Thorsten-Voice TV-24kHz-Neutral (CC BY 4.0, Thorsten Müller)
 - Stimme Tim: Chatterbox (MIT), Referenz Piper MLS-Stimme (Multilingual LibriSpeech, CC BY 4.0)
+- Mundbewegung: SadTalker (Apache 2.0), lokal berechnet
 - Musik und Geräusche: selbst erzeugt
