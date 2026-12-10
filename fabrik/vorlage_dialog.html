@@ -72,7 +72,7 @@ window.render=function(t){
   else { const gr=G[g]; let cur=gr.w[0]; gr.w.forEach(j=>{ if(t>=W[j].t-0.03) cur=j; });
     const txt=gr.w.map(j=>W[j].w.replace(/[,.?:!„“]/g,'')).join(' ');
     c.innerHTML=gr.w.map(j=>`<span style="color:${j===cur?(W[j].p?Z.akz:S[W[j].s].farbe):'#fff'};transform:scale(${j===cur?1.06:1})">${W[j].w.replace(/[,.:„“]/g,'')}</span>`).join('');
-    c.style.fontSize=Math.min(100,Math.floor(1900/(txt.length+4)))+'px';
+    c.style.fontSize=Math.min(100,Math.floor(1450/(txt.length+1)))+'px';
     c.style.transform=`scale(${(0.86+0.14*eB(kl((t-gr.t)/0.14))).toFixed(3)})`; }
   $('cta').style.opacity=kl((t-(Z.D-2.6))/0.3);
 };

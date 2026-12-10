@@ -14,8 +14,8 @@
   "hundertsiebzehntausend",
   "sechsunddreißigtausend",
   "Zinseszins",
-  "ETF",
-  "Jonas"
+  "Jonas",
+  "Indexfonds"
  ],
  "zeilen": [
   {
@@ -27,7 +27,7 @@
     0.3,
     0.55
    ],
-   "zoom": 1.6,
+   "zoom": 1.75,
    "text": "Boah, hundert Euro Taschengeld! Die sind heute Abend weg.",
    "ex": 0.7
   },
@@ -40,7 +40,7 @@
     0.7,
     0.55
    ],
-   "zoom": 1.6,
+   "zoom": 1.75,
    "text": "Ich leg meine an. Jeden Monat. Und dann fass ich sie nicht mehr an.",
    "ex": 0.5
   },
@@ -67,9 +67,9 @@
     0.45
    ],
    "zoom": 1.12,
-   "text": "Hundert Euro in einen ETF. Jeden Monat. Dreißig Jahre lang.",
+   "text": "Hundert Euro in einen Indexfonds. Jeden Monat. Dreißig Jahre lang.",
    "ex": 0.5,
-   "sprich": "Hundert Euro in einen E T F. Jeden Monat. Dreißig Jahre lang."
+   "klein": "z. B. ein ETF auf den Weltaktienmarkt"
   },
   {
    "karte": "30 JAHRE SPÄTER",
