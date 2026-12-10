@@ -2,7 +2,9 @@
 <style>
 html,body{margin:0;background:#000;overflow:hidden}
 #w{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:"Inter Display",Inter,Arial,sans-serif}
-.b{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;opacity:0;will-change:transform}
+.bw{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;will-change:transform}
+.b{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover}
+.m{position:absolute;opacity:0;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,transparent 100%)}
 #oben{position:absolute;inset:0 0 auto 0;height:620px;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,0))}
 #unten{position:absolute;inset:auto 0 0 0;height:900px;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.85))}
 #hook{position:absolute;left:60px;right:60px;top:170px;text-align:center;color:#fff;font-weight:900;font-size:84px;line-height:1.06;
@@ -32,12 +34,15 @@ document.documentElement.style.setProperty('--akz',Z.akz);
 $('hook').innerHTML=Z.hook; $('cta').textContent=Z.cta; $('fuss').textContent=Z.fuss;
 const alt={0:'Zwei Jugendliche auf einer Parkbank mit Geldscheinen',1:'Tim mit Einkaufstüten in einer Einkaufsstraße',2:'Jonas am Schreibtisch mit Handy und Kurs-Chart',
   3:'Tim als Erwachsener mit leerem Geldbeutel',4:'Jonas als Erwachsener auf einer Terrasse neben einem Berg Münzen',5:'Ein Schneeball aus Goldmünzen rollt einen Berg hinab'};
-const bild={}; S.forEach(s=>{ if(s.bild!==undefined && !bild[s.bild]){ const i=new Image(); i.className='b'; i.src='b'+s.bild+'.jpg'; i.alt=alt[s.bild]||''; $('bilder').appendChild(i); bild[s.bild]=i; }});
+const bild={}; S.forEach(s=>{ if(s.bild!==undefined && !bild[s.bild]){ const i=new Image(); i.className='b'; i.src='b'+s.bild+'.jpg'; i.alt=alt[s.bild]||''; const d=document.createElement('div'); d.className='bw'; d.appendChild(i); $('bilder').appendChild(d); bild[s.bild]=d; d.img=i; }});
+/* Sprechende Gesichter: Einzelbilder ueber dem Standbild, weich ausgeblendeter Rand */
+const mund={}; S.forEach((s,k)=>{ if(s.mund){ const m=new Image(); m.className='m'; m.alt=''; const M=s.mund;
+  Object.assign(m.style,{left:M.x+'px',top:M.y+'px',width:M.s+'px',height:M.s+'px'}); bild[s.bild].appendChild(m); mund[k]=m; }});
 /* Untertitel in kurze Gruppen (max. 3 Woerter / 15 Zeichen) innerhalb eines Satzes */
 const G=[]; W.forEach((w,i)=>{ const g=G[G.length-1]; const len=g?g.w.reduce((a,j)=>a+W[j].w.length+1,0):0;
   if(!g||g.s!==w.s||g.w.length>=3||len+w.w.length>15) G.push({s:w.s,w:[i],t:w.t}); else g.w.push(i); });
 const fmt=n=>Math.round(n).toLocaleString('de-DE');
-window.render=function(t){
+window.render=async function(t){
   let k=0; for(let i=0;i<S.length;i++) if(t>=S[i].t) k=i;
   const s=S[k], t1=k+1<S.length?S[k+1].t:Z.D, lt=t-s.t, p=kl(lt/(t1-s.t));
   /* Karte "30 Jahre spaeter" */
@@ -52,6 +57,10 @@ window.render=function(t){
     let tx=(0.5-s.fokus[0])*1080*z, ty=(0.5-s.fokus[1])*1920*z;
     tx=kl(tx,-(z-1)*540,(z-1)*540); ty=kl(ty,-(z-1)*960,(z-1)*960);
     im.style.opacity=1; im.style.transform=`translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${z.toFixed(4)})`; });
+  /* Mund-Einzelbild der aktuellen Szene laden */
+  for(const [kk,m] of Object.entries(mund)){ if(+kk!==k||s.karte){ m.style.opacity=0; continue; }
+    const f=Math.floor(lt*30)+1; if(f>S[k].mund.n){ m.style.opacity=0; continue; }
+    const src=`m${s.id}/${String(f).padStart(4,'0')}.jpg`; if(!m.src.endsWith(src)){ m.src=src; try{ await m.decode(); }catch(e){} } m.style.opacity=1; }
   /* Hook oben in den ersten Sekunden */
   const h=$('hook'), ha=kl(t/0.2)*kl((2.6-t)/0.3); h.style.opacity=ha; h.style.transform=`scale(${0.9+0.1*eO(kl(t/0.3))})`;
   /* Sprecher-Schild */
@@ -76,5 +85,5 @@ window.render=function(t){
     c.style.transform=`scale(${(0.86+0.14*eB(kl((t-gr.t)/0.14))).toFixed(3)})`; }
   $('cta').style.opacity=kl((t-(Z.D-2.6))/0.3);
 };
-Promise.all(Object.values(bild).map(i=>i.decode().catch(()=>{}))).then(()=>{ window.render(0); window.bereit=true; });
+Promise.all(Object.values(bild).map(i=>i.img.decode().catch(()=>{}))).then(()=>{ window.render(0); window.bereit=true; });
 </script></body></html>

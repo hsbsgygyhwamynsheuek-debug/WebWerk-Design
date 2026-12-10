@@ -106,7 +106,7 @@ for z in V['zeilen']:
     if zahl and 'ab' in zahl:   # Hochzaehlen startet, wenn das Wort gesprochen wird
         i = next(i for i, w in enumerate(z['text'].split()) if zahl['ab'] in w.lower())
         zahl['ab'] = round(z['wz'][i], 3)
-    SZ.append(dict(t=round(zeit, 3), bild=z['bild'], fokus=z['fokus'], zoom=z['zoom'], name=z['name'],
+    SZ.append(dict(t=round(zeit, 3), id=z['id'], bild=z['bild'], fokus=z['fokus'], zoom=z['zoom'], name=z['name'],
                    farbe=V['farben'][z['wer']], zahl=zahl, klein=z.get('klein', '')))
     for w, tw in zip(z['text'].split(), z['wz']):
         W.append(dict(t=round(zeit + tw, 3), w=w, s=len(SZ) - 1, p=any(p in w.lower() for p in pink)))
@@ -163,6 +163,16 @@ sh(f"ffmpeg -v error -y -i {A}/stimme.wav -i {A}/musik.wav -i {A}/fx.wav -filter
 
 # 4) Seite rendern
 for b in sorted({z['bild'] for z in zeilen}): shutil.copy(f'{BI}/{b}.jpg', f'{A}/b{b}.jpg')
+# Sprechende Gesichter (optional): MUND=<ordner> mit <id>.mp4 und boxen.json (aus SadTalker)
+MU = os.environ.get('MUND')
+if MU and os.path.exists(f'{MU}/boxen.json'):
+    boxen = json.load(open(f'{MU}/boxen.json'))
+    for sz in SZ:
+        i = sz.get('id')
+        if i in boxen and os.path.exists(f'{MU}/{i}.mp4'):
+            bx = boxen[i]; d = f'{A}/m{i}'; shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
+            sh(f"ffmpeg -v error -y -i {MU}/{i}.mp4 -vf 'fps=30,scale={bx['s']}:{bx['s']}' -q:v 2 {d}/%04d.jpg")
+            sz['mund'] = dict(x=bx['x'], y=bx['y'], s=bx['s'], n=len(os.listdir(d)))
 Z = dict(D=D, akz=V['akzent'], hook=V.get('hook', ''), cta=V.get('cta', ''), fuss=V.get('fuss', ''), W=W, S=SZ)
 open(f'{A}/seite.html', 'w', encoding='utf-8').write(
     open(f'{H}/vorlage_dialog.html', encoding='utf-8').read().replace('__Z__', json.dumps(Z, ensure_ascii=False)))
