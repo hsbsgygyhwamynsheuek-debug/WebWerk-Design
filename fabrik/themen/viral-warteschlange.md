@@ -8,12 +8,13 @@ Regeln: eigene Figuren, keine echten Personen/Marken/Logos, keine erfundenen Fak
 | # | Video | Format (Vorbild) | Clips | Stand |
 |---|---|---|---|---|
 | 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 läuft (51d5cd92…) |
-| 2 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
-| 3 | Die Saftpresse (Teil 1) | Obst-Menschen-Krimi (Vorbild 8,3 Mio. Aufrufe) | 3 × 30 s | wartet |
-| 4 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
-| 5 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
-| 6 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
-| 7 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
+| 2 | Der Hausmeister (Teil 1) | Ungerechtigkeit + Wendung, Ball-Köpfe (Vorbild Masken-Video) | 3 × 30 s | wartet |
+| 3 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
+| 4 | Die Saftpresse (Teil 1) | Obst-Menschen-Krimi (Vorbild 8,3 Mio. Aufrufe) | 3 × 30 s | wartet |
+| 5 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
+| 6 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
+| 7 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
+| 8 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
 
 ## 2 – Omas Bäckerei
 Teil 1: Kleine alte Bäckerei, Oma (70, weiße Haare, Schürze) backt allein um 4 Uhr früh. Nebenan
@@ -80,3 +81,18 @@ Clip 3: Kira rennt durch den Regen zur Polizei: „Frau Birne! Herr Zitrus press
 Polizistin Birne: „Langsam, Kleine. Bist du sicher?“ Draußen hält ein schwarzes Auto, Herr Zitrus
 steigt aus und lächelt: „Na, Kira? Wohin so spät?“ Schwarzbild. Teil 2 folgt.
 Ohne Blut, ohne Messer: gruselig, aber kindertauglich.
+
+## 2 – Der Hausmeister (Teil 1) – Ungerechtigkeit + Wendung
+Formel: fabrik/VIRAL-FORMEL.md. Figuren mit Köpfen aus Sportbällen (3D-Animationsfilm,
+Glasbüro über einer Großstadt): KARL, Hausmeister (Fußball-Kopf, alt und abgewetzt, blauer
+Arbeitskittel, Wischmopp), BOSS VOLKER (glänzender Bowlingkugel-Kopf, teurer Anzug, Goldkette),
+LISA, neue Praktikantin (Tennisball-Kopf, freundlich).
+Clip 1: Morgens im Büro. Volker tritt Karls Eimer um: „Wisch das auf, Alter. Dafür wirst du
+bezahlt.“ Alle lachen. Nur Lisa hilft ihm: „Warten Sie, ich helfe Ihnen.“ Karl lächelt: „Danke.
+Du bist die Erste seit Jahren.“
+Clip 2: Mittag. Volker zu den Kollegen: „Morgen kommt der Firmenbesitzer. Keiner hat ihn je
+gesehen. Wer ihm gefällt, wird befördert.“ Er zeigt auf Karl: „Und der da versteckt sich im
+Keller. Sonst denkt der Besitzer noch, wir sind ein Altersheim.“ Karl wischt schweigend weiter.
+Clip 3: Nächster Morgen, großer Saal, alle in Anzügen. Volker: „Wo bleibt denn der Besitzer?“
+Die Tür geht auf. Karl kommt herein – im Maßanzug, ohne Wischmopp. Volker lässt seinen Kaffee
+fallen. Karl, ruhig: „Guten Morgen, Volker. Wir müssen reden.“ Schwarzbild. „Teil 2 folgt.“
