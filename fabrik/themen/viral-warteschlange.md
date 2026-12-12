@@ -132,3 +132,7 @@ Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸
 ## Stand 12.12. 21:40
 - Papas Werkstatt Teil 1 + 2 fertig.
 - Der Hausmeister Teil 1 läuft (Job 6771f957-f134-4be9-82ca-486b96c00b32).
+
+## Stand 13.12. 01:00
+- Der Hausmeister Teil 1 + 2 fertig.
+- Kalle Knolle Folge 1, Clip 1 läuft (Job 5ba24783-101e-42dd-8a76-c68f20aad0c4).
