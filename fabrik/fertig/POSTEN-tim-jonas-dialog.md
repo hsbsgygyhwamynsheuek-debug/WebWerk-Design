@@ -15,4 +15,9 @@ Gleiches Taschengeld. 30 Jahre später… Bist du Tim oder Jonas? 👇
 - Stimme Jonas: Chatterbox (MIT), Referenz Thorsten-Voice TV-24kHz-Neutral (CC BY 4.0, Thorsten Müller)
 - Stimme Tim: Chatterbox (MIT), Referenz Piper MLS-Stimme (Multilingual LibriSpeech, CC BY 4.0)
 - Mundbewegung: SadTalker (Apache 2.0), lokal berechnet
+
+### Fassung mit ElevenLabs-Stimmen (tim-jonas-el.mp4)
+- Stimmen: ElevenLabs „Reid“ (Tim) und „Dylan“ (Jonas), erzeugt über Higgsfield (Konto der Eltern)
+- Mundbewegung: SadTalker (Apache 2.0), lokal berechnet
+- Gleicher Titel und Hashtags wie oben; „KI-generierte Inhalte“ einschalten
 - Musik und Geräusche: selbst erzeugt
