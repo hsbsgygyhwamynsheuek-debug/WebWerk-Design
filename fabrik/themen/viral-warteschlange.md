@@ -9,12 +9,13 @@ Regeln: eigene Figuren, keine echten Personen/Marken/Logos, keine erfundenen Fak
 |---|---|---|---|---|
 | 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 läuft (51d5cd92…) |
 | 2 | Der Hausmeister (Teil 1) | Ungerechtigkeit + Wendung, Ball-Köpfe (Vorbild Masken-Video) | 3 × 30 s | wartet |
-| 3 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
-| 4 | Die Saftpresse (Teil 1) | Obst-Menschen-Krimi (Vorbild 8,3 Mio. Aufrufe) | 3 × 30 s | wartet |
-| 5 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
-| 6 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
-| 7 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
-| 8 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
+| 3 | Kalle Knolle, Folge 1 | Chaos-Figur-Serie (Vorbild Brokkoli-Skelett) | 2 × 30 s | wartet |
+| 4 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
+| 5 | Die Saftpresse (Teil 1) | Obst-Menschen-Krimi (Vorbild 8,3 Mio. Aufrufe) | 3 × 30 s | wartet |
+| 6 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
+| 7 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
+| 8 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
+| 9 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
 
 ## 2 – Omas Bäckerei
 Teil 1: Kleine alte Bäckerei, Oma (70, weiße Haare, Schürze) backt allein um 4 Uhr früh. Nebenan
@@ -112,5 +113,17 @@ fallen. Karl, ruhig: „Guten Morgen, Volker. Wir müssen reden.“ Schwarzbild.
    #fyp #fürdich #hund #kianimation“
 7. Was wäre, wenn… – „Was wäre, wenn das Internet 24 Stunden weg wäre? Teil 1 🤯
    Was würdest du zuerst machen? #fyp #fürdich #waswärewenn #kianimation“
+8b. Kalle Knolle – „Kalle Knolle hat eine Geschäftsidee 🥔💸 Folge 1 – was soll er als Nächstes verkaufen? #fyp #fürdich #kianimation #comedy“
 8. Nachtfahrt – „POV: 3 Uhr nachts in der Stadt 🌃 #fyp #fürdich #nacht #vibes #kianimation“
 Bei allen: Schalter „KI-generierte Inhalte“ AN. Kein „wahre Geschichte“ – es ist erfunden.
+
+## 3 – Kalle Knolle, Folge 1 (feste Chaos-Figur)
+KALLE KNOLLE: eine dünne, schlaksige Kartoffel mit riesigen Glubschaugen, Schiebermütze und zu
+großen Turnschuhen, hyperaktiv, hat ständig „geniale“ Geschäftsideen. Glänzender 3D-Look,
+helle moderne Stadt, Chaos-Tempo, nur kurze Ausrufe auf Deutsch.
+Clip 1: Kalle wacht auf, Kühlschrank leer. „Ich hab Hunger… ICH HAB EINE IDEE!“ Er baut aus
+einem Einkaufswagen und einem Föhn einen Pommes-Stand auf Rädern. Erste Kundin, eine Tomate:
+„Lecker!“ Geldscheine fliegen. Kalle: „Ich werde REICH!“
+Clip 2: Er rast mit dem Pommes-Wagen durch die Stadt, der Föhn fängt Feuer, Pommes regnen auf
+den Marktplatz, Tauben stürzen sich drauf. Kalle sitzt im Brunnen, nass: „Okay… neue Idee.“
+Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸 Folge 1“
