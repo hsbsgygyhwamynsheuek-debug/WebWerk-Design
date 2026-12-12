@@ -31,5 +31,5 @@ Behinderung). Hässlichkeit nur als Märchen-Element (Maske, Fluch), nicht als W
     Muster aus den Vorbildern: „Teil 1: …“, „Extra lange Gesamtausgabe Teile 1–6“,
     „Er lachte über … bis er erfuhr, wer …“, eine Frage an die Zuschauer, 1–2 Emojis,
     3–5 Hashtags (#fyp #fürdich #kianimation #geschichte + Thema).
-13. **Immer „KI-generierte Inhalte“ einschalten.** Die Vorbilder tun es alle; TikTok verlangt es
-    und versteckt Videos ohne Kennzeichnung eher, als sie zu belohnen.
+13. **Immer „KI-generierte Inhalte“ einschalten.** Die Vorbilder tun es alle; TikTok verlangt die
+    Kennzeichnung realistischer KI-Inhalte und kann ungekennzeichnete Videos entfernen.
