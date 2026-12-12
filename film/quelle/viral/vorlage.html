@@ -1,0 +1,89 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Viral</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#w{position:relative;width:1080px;height:1920px;overflow:hidden;background:#101114;font-family:"Inter Display",Inter,Arial}
+#kopf{position:absolute;left:50px;right:50px;top:170px;text-align:center;color:#fff;font-weight:900;font-size:82px;line-height:1.05;text-shadow:0 6px 0 #000}
+#unter{position:absolute;left:50px;right:50px;top:300px;text-align:center;color:#ffd23f;font-weight:800;font-size:48px}
+#feld{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#balken{position:absolute;left:90px;right:90px;top:1660px;height:22px;border-radius:11px;background:rgba(255,255,255,.15);overflow:hidden}
+#fuell{height:100%;background:#ffd23f;border-radius:11px;width:100%}
+#sek{position:absolute;left:0;right:0;top:1500px;text-align:center;color:#fff;font-weight:900;font-size:120px;text-shadow:0 6px 0 #000}
+#unten{position:absolute;left:60px;right:60px;top:1730px;text-align:center;color:#fff;font-weight:800;font-size:44px;opacity:.9}
+.z{position:absolute;text-align:center;font-weight:800;color:#fff}
+.q{position:absolute;border-radius:18px}
+#ring{position:absolute;border:12px solid #ff3b3b;border-radius:50%;opacity:0;box-shadow:0 0 30px #ff3b3b}
+</style></head><body><div id="w"><div id="feld"></div><div id="kopf"></div><div id="unter"></div><div id="sek"></div>
+<div id="balken"><div id="fuell"></div></div><div id="unten"></div><div id="ring"></div></div>
+<script>
+const C=__C__; window.FILM_DAUER=C.D;
+const $=i=>document.getElementById(i), kl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eO=x=>1-Math.pow(1-x,3);
+$('kopf').textContent=C.kopf; $('unter').textContent=C.unter||''; $('unten').textContent=C.unten||'';
+const feld=$('feld'), ring=$('ring');
+let zellen=[];
+
+/* ---------- Suchbild: ein abweichendes Zeichen im Raster ---------- */
+if(C.modus==='finde'){
+  const {sp,ze,zg,fs,x0,y0,dx,dy}=C;
+  for(let r=0;r<ze;r++)for(let c=0;c<sp;c++){const d=document.createElement('div');d.className='z';
+    d.style.left=(x0+c*dx)+'px';d.style.top=(y0+r*dy)+'px';d.style.width=dx+'px';d.style.fontSize=fs+'px';d.style.lineHeight=dy+'px';
+    d.textContent=(r===C.ar&&c===C.ac)?C.anders:C.normal; feld.appendChild(d);}
+  const R=Math.max(dx,dy)*1.25; ring.style.width=ring.style.height=R+'px';
+  ring.style.left=(x0+C.ac*dx+dx/2-R/2-12)+'px'; ring.style.top=(y0+C.ar*dy+dy/2-R/2-12)+'px';
+}
+/* ---------- Stoppuhr-Challenge ---------- */
+if(C.modus==='stopp'){
+  const d=document.createElement('div');d.id='uhr';d.className='z';d.style.left='0';d.style.right='0';d.style.top='760px';
+  d.style.fontSize='300px';d.style.fontVariantNumeric='tabular-nums';d.style.letterSpacing='-6px';feld.appendChild(d);
+  const k=document.createElement('div');k.className='z';k.style.left='0';k.style.right='0';k.style.top='1120px';k.style.fontSize='56px';
+  k.style.color='#9aa0a6';k.textContent='Sekunden';feld.appendChild(k);
+  $('balken').style.display='none';
+}
+/* ---------- Nachbild-Illusion ---------- */
+if(C.modus==='nachbild'){
+  const f=document.createElement('div');f.id='flagge';f.style.cssText='position:absolute;left:90px;top:620px;width:900px;height:600px;box-shadow:0 0 0 4px #222';
+  f.innerHTML=C.farben.map(x=>`<div style="height:200px;background:${x}"></div>`).join('');feld.appendChild(f);
+  const p=document.createElement('div');p.id='punkt';p.style.cssText='position:absolute;left:526px;top:906px;width:28px;height:28px;border-radius:50%;background:#000;box-shadow:0 0 0 4px #fff';feld.appendChild(p);
+}
+/* ---------- Farbtest mit Leveln ---------- */
+if(C.modus==='farbe'){
+  C.L.forEach((L,li)=>{const g=document.createElement('div');g.className='lv';g.style.cssText='position:absolute;left:60px;top:500px;width:960px;height:960px;opacity:0';
+    const n=L.n, gap=12, s=(960-gap*(n-1))/n;
+    for(let r=0;r<n;r++)for(let c=0;c<n;c++){const q=document.createElement('div');q.className='q';
+      q.style.left=(c*(s+gap))+'px';q.style.top=(r*(s+gap))+'px';q.style.width=q.style.height=s+'px';
+      const odd=(r===L.r&&c===L.c); q.style.background=`hsl(${L.h},62%,${odd?L.l+L.d:L.l}%)`; if(odd) q.dataset.odd=1; g.appendChild(q);}
+    feld.appendChild(g); zellen.push(g);});
+}
+
+window.render=function(t){
+  const D=C.D; $('kopf').style.transform=`scale(${0.9+0.1*eO(kl(t/0.25))})`;
+  if(C.modus==='finde'){
+    const T=C.suchzeit, rest=Math.max(0,T-t);
+    $('fuell').style.width=(100*rest/T)+'%'; $('sek').textContent=t<T?Math.ceil(rest):'';
+    const a=kl((t-T)/0.25); ring.style.opacity=a; ring.style.transform=`scale(${1.6-0.6*eO(a)})`;
+    $('unten').textContent=t<T?C.unten:C.loesung;
+    feld.style.opacity=t<T?1:0.55+0.45*0; [...feld.children].forEach((d,i)=>{d.style.opacity=(t<T||d.textContent===C.anders)?1:0.35;});
+  }
+  if(C.modus==='stopp'){
+    const v=Math.min(t,C.bis); document.getElementById('uhr').textContent=v.toFixed(2).replace('.',',');
+    document.getElementById('uhr').style.color= t>=C.bis?'#ff3b3b':'#fff';
+  }
+  if(C.modus==='nachbild'){
+    const T=C.starr, an=t<T; document.getElementById('flagge').style.opacity=an?1:0;
+    $('w').style.background=an?'#101114':'#f2f2f2';
+    $('kopf').textContent=an?C.kopf:C.kopf2; $('kopf').style.color=an?'#fff':'#111'; $('kopf').style.textShadow=an?'0 6px 0 #000':'none';
+    $('unter').textContent=an?C.unter:C.unter2; $('unter').style.color=an?'#ffd23f':'#444';
+    $('fuell').style.width=(100*Math.max(0,T-t)/T)+'%'; $('balken').style.opacity=an?1:0;
+    $('sek').textContent=an?Math.ceil(T-t):''; $('unten').textContent=an?C.unten:C.unten2; $('unten').style.color=an?'#fff':'#333';
+  }
+  if(C.modus==='farbe'){
+    let li=0; for(let i=0;i<C.L.length;i++) if(t>=C.L[i].t) li=i; const L=C.L[li], lt=t-L.t, dauer=(C.L[li+1]?C.L[li+1].t:D)-L.t;
+    zellen.forEach((g,i)=>{g.style.opacity=i===li?1:0;});
+    const zeig=lt>dauer-C.aufl; zellen[li].querySelectorAll('.q').forEach(q=>{q.style.boxShadow=(zeig&&q.dataset.odd)?'0 0 0 10px #fff, 0 0 40px #fff':'none';
+      q.style.opacity=(zeig&&!q.dataset.odd)?0.35:1;});
+    $('unter').textContent=`LEVEL ${li+1} / ${C.L.length}`;
+    const T=dauer-C.aufl; $('fuell').style.width=(100*Math.max(0,T-lt)/T)+'%';
+    zellen[li].style.transform=`scale(${0.94+0.06*eO(kl(lt/0.2))})`;
+  }
+};
+window.render(0); window.bereit=true;
+</script></body></html>

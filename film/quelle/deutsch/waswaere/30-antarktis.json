@@ -1,0 +1,65 @@
+{
+ "tag": "WAS WÄRE, WENN #30",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 88,
+ "pink": [
+  "antarktis",
+  "grad",
+  "monate",
+  "dunkel",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du ein Jahr in der Antarktis lebst?",
+   "typ": "zahl",
+   "h": "1 JAHR ANTARKTIS?",
+   "gross": "❄",
+   "m": "ruhig"
+  },
+  {
+   "text": "Das Härteste ist nicht die Kälte. Was es ist, am Ende.",
+   "typ": "punkt",
+   "h": "DAS HÄRTESTE",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Dort wurde die kälteste Temperatur der Erde gemessen: minus neunundachtzig Grad.",
+   "typ": "zahl",
+   "h": "1. KÄLTEREKORD",
+   "gross": "−89 °C"
+  },
+  {
+   "text": "Zweitens: Es ist eine der trockensten Gegenden der Welt, eine Eiswüste.",
+   "typ": "kreis",
+   "h": "2. EISWÜSTE",
+   "t1": "EIS"
+  },
+  {
+   "text": "Drittens, das Härteste: Im Winter geht die Sonne dort monatelang nicht auf.",
+   "typ": "uhr",
+   "h": "3. MONATE DUNKEL",
+   "liste": [
+    "MAI",
+    "JUNI",
+    "JULI"
+   ],
+   "m": "peak"
+  },
+  {
+   "text": "Forscher, die dort überwintern, müssen mental sehr stark sein.",
+   "typ": "allein",
+   "h": "MENTAL STARK"
+  },
+  {
+   "text": "Würdest du es ein Jahr aushalten? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "HÄLTST DU DURCH?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

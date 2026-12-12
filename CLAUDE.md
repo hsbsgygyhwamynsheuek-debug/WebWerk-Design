@@ -194,3 +194,10 @@ und ein Google-Unternehmensprofil bringen mehr als jede Gestaltung.
 Nicht uebernommen wurden Skills, die kostenpflichtige Zugaenge brauchen
 (DataForSEO, Ahrefs, Google Ads) oder die zu einem Betrieb dieser Groesse
 nicht passen.
+
+## Higgsfield (ab 10.12.2026)
+
+9 Skills aus `higgsfield-ai/skills` (MIT) liegen in `.claude/skills/higgsfield-*`.
+Generiert wird ueber den Higgsfield-Connector (claude.ai). Die CLI `@higgsfield/cli`
+laesst sich in der Cloud-Sitzung nicht anmelden (Login braucht localhost-Rueckruf).
+Jede Generierung kostet Credits - vorher Kosten schaetzen und Richard fragen.

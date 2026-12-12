@@ -1,0 +1,70 @@
+{
+ "tag": "WAS WÄRE, WENN #9",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 96,
+ "pink": [
+  "sonne",
+  "acht",
+  "minuten",
+  "kalt",
+  "kommentare",
+  "weiter"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn die Sonne plötzlich verschwindet?",
+   "typ": "zahl",
+   "h": "SONNE WEG?",
+   "gross": "☀",
+   "m": "ruhig"
+  },
+  {
+   "text": "Das Unheimliche: Du würdest es erst später merken. Wie viel später, gleich.",
+   "typ": "punkt",
+   "h": "WANN MERKST DU ES?",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Licht braucht etwa acht Minuten und zwanzig Sekunden von der Sonne zu uns.",
+   "typ": "uhr",
+   "h": "8 MIN 20 SEK",
+   "liste": [
+    "0 MIN",
+    "4 MIN",
+    "8 MIN"
+   ]
+  },
+  {
+   "text": "Erstens: Acht Minuten lang wäre alles normal. Dann wird es dunkel.",
+   "typ": "allein",
+   "h": "1. DUNKEL"
+  },
+  {
+   "text": "Zweitens: Die Erde würde aus ihrer Bahn geradeaus ins All fliegen.",
+   "typ": "zweiwege",
+   "h": "2. RAUS AUS DER BAHN",
+   "t1": "BAHN",
+   "t2": "GERADEAUS",
+   "m": "peak"
+  },
+  {
+   "text": "Drittens: Ohne Sonne würde es auf der Erde in wenigen Wochen eisig kalt.",
+   "typ": "graph",
+   "h": "3. EISZEIT",
+   "zeige": "treppe",
+   "t2": "KÄLTE",
+   "x1": "TAG 1",
+   "x2": "WOCHE 4"
+  },
+  {
+   "text": "Gut, dass sie noch Milliarden Jahre scheint. Welches Szenario als Nächstes? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN SZENARIO?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

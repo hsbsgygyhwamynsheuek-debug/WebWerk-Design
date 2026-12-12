@@ -1,0 +1,78 @@
+{
+ "tag": "TAG 1/30",
+ "tonart": "heroisch",
+ "pink": [
+  "mythos",
+  "66",
+  "tagen",
+  "fehler",
+  "auslassen",
+  "kein",
+  "weitermachen"
+ ],
+ "saetze": [
+  {
+   "text": "Einundzwanzig Tage für eine neue Gewohnheit? Das ist ein Mythos.",
+   "typ": "zahl",
+   "h": "21 TAGE?",
+   "m": "ruhig",
+   "gross": "21?"
+  },
+  {
+   "text": "Und fast jeder macht dabei einen Fehler. Dazu am Ende mehr.",
+   "typ": "punkt",
+   "h": "DER FEHLER",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Forscher aus London haben das zwölf Wochen lang getestet.",
+   "typ": "allein",
+   "h": "UCL LONDON"
+  },
+  {
+   "text": "Im Schnitt hat es sechsundsechzig Tage gedauert.",
+   "typ": "zahl",
+   "h": "IM SCHNITT",
+   "gross": "0",
+   "von": 0,
+   "bis": 66,
+   "nach": " TAGE",
+   "m": "peak"
+  },
+  {
+   "text": "Manchmal nur achtzehn, manchmal über zweihundert.",
+   "typ": "graph",
+   "h": "18 BIS 254 TAGE",
+   "zeige": "treppe",
+   "t2": "GEWOHNHEIT",
+   "x1": "TAG 1",
+   "x2": "TAG 254"
+  },
+  {
+   "text": "Und jetzt der Fehler: Viele hören auf, wenn sie einen Tag auslassen.",
+   "typ": "akku",
+   "h": "EIN TAG VERPASST?",
+   "von": 80,
+   "bis": 20
+  },
+  {
+   "text": "Laut Studie spielt ein einzelner Tag aber kaum eine Rolle.",
+   "typ": "zahl",
+   "h": "KAUM EIN UNTERSCHIED",
+   "gross": "1 TAG"
+  },
+  {
+   "text": "Entscheidend ist nur eins: weitermachen.",
+   "typ": "ende",
+   "h": "WEITERMACHEN",
+   "m": "end"
+  },
+  {
+   "text": "Welche Gewohnheit startest du heute?",
+   "typ": "handy",
+   "h": "DEIN TAG 1?",
+   "gross": "?",
+   "t1": "KOMMENTARE"
+  }
+ ]
+}

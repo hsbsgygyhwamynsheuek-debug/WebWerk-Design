@@ -1,0 +1,69 @@
+{
+ "tag": "WAS WÄRE, WENN #28",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 94,
+ "pink": [
+  "loch",
+  "minuten",
+  "grad",
+  "kern",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du durch ein Loch quer durch die Erde springst?",
+   "typ": "zahl",
+   "h": "QUER DURCH DIE ERDE?",
+   "gross": "↓",
+   "m": "ruhig"
+  },
+  {
+   "text": "Wie lange du fällst, ist die verrückteste Zahl. Gleich.",
+   "typ": "punkt",
+   "h": "WIE LANGE?",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Erstens: Im Erdkern ist es mehrere tausend Grad heiß, ähnlich heiß wie die Oberfläche der Sonne.",
+   "typ": "zahl",
+   "h": "1. KERN",
+   "gross": "≈ 5.000 °C"
+  },
+  {
+   "text": "Zweitens: Ohne Luftwiderstand würdest du immer schneller fallen, bis zur Mitte.",
+   "typ": "graph",
+   "h": "2. IMMER SCHNELLER",
+   "zeige": "treppe",
+   "t2": "TEMPO",
+   "x1": "START",
+   "x2": "MITTE"
+  },
+  {
+   "text": "Drittens: Nach etwa zweiundvierzig Minuten kämst du auf der anderen Seite an.",
+   "typ": "uhr",
+   "h": "3. 42 MINUTEN",
+   "liste": [
+    "10 MIN",
+    "30 MIN",
+    "42 MIN"
+   ],
+   "m": "peak"
+  },
+  {
+   "text": "Gedankenexperiment, natürlich. So ein Loch kann niemand bauen.",
+   "typ": "zahl",
+   "h": "NUR THEORIE",
+   "gross": "?"
+  },
+  {
+   "text": "Wo würdest du rauskommen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "WO KOMMST DU RAUS?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

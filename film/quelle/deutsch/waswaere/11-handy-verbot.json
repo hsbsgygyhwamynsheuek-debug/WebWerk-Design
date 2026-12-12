@@ -1,0 +1,71 @@
+{
+ "tag": "WAS WÄRE, WENN #11",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 90,
+ "pink": [
+  "handy",
+  "woche",
+  "konzentration",
+  "schlaf",
+  "zeit",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn Handys eine Woche lang verboten wären?",
+   "typ": "handy",
+   "h": "1 WOCHE OHNE HANDY?",
+   "gross": "0",
+   "t1": "APPS",
+   "m": "ruhig"
+  },
+  {
+   "text": "Das dritte Ergebnis würde dich wirklich überraschen.",
+   "typ": "punkt",
+   "h": "PUNKT 3",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Studien zeigen, dass schon ein Handy in Sichtweite die Konzentration verschlechtern kann.",
+   "typ": "akku",
+   "h": "1. KONZENTRATION",
+   "von": 40,
+   "bis": 100
+  },
+  {
+   "text": "Zweitens: Ohne Bildschirm am Abend schlafen viele schneller ein.",
+   "typ": "uhr",
+   "h": "2. BESSERER SCHLAF",
+   "liste": [
+    "22 UHR",
+    "23 UHR",
+    "SCHLAF"
+   ]
+  },
+  {
+   "text": "Drittens: Du hättest plötzlich Stunden mehr Zeit. Jeden einzelnen Tag.",
+   "typ": "zahl",
+   "h": "3. MEHR ZEIT",
+   "gross": "0",
+   "von": 0,
+   "bis": 4,
+   "nach": " STD",
+   "m": "peak"
+  },
+  {
+   "text": "Was würdest du mit dieser Zeit anfangen?",
+   "typ": "tuer",
+   "h": "DEINE ZEIT"
+  },
+  {
+   "text": "Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "SAG ES MIR",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

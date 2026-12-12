@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Börse heute</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#w{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:"Inter Display",Inter,Arial;color:#fff;
+  background:#0b1020;background-image:linear-gradient(rgba(80,120,200,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(80,120,200,.08) 2px,transparent 2px);background-size:60px 60px}
+#kopf{position:absolute;left:0;right:0;top:120px;text-align:center;font:800 40px Inter;letter-spacing:6px;color:#ffd23f}
+#datum{position:absolute;left:0;right:0;top:175px;text-align:center;font:600 30px Inter;color:#8a94b0}
+.sz{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0}
+.gross{position:absolute;left:40px;right:40px;top:560px;text-align:center;font-weight:900;font-size:150px;line-height:1;letter-spacing:-3px}
+.klein{position:absolute;left:60px;right:60px;text-align:center;font-weight:800;font-size:56px;line-height:1.15}
+.karte{position:absolute;left:90px;width:900px;height:220px;border-radius:28px;background:#141b31;box-shadow:0 0 0 2px #24305a}
+.karte .n{position:absolute;left:40px;top:40px;font:900 64px "Inter Display"}
+.karte .k{position:absolute;left:40px;top:128px;font:600 34px Inter;color:#8a94b0}
+.karte .p{position:absolute;right:40px;top:60px;font:900 80px "Inter Display"}
+.rot{color:#ff4d5e}.gruen{color:#2ee6a0}
+#kap{position:absolute;left:50px;right:50px;top:1430px;text-align:center;font:900 84px "Inter Display";text-transform:uppercase;-webkit-text-stroke:3px #000;text-shadow:0 6px 0 #000}
+#ticker{position:absolute;left:0;right:0;bottom:120px;height:80px;background:#05070f;border-top:2px solid #24305a;border-bottom:2px solid #24305a;overflow:hidden}
+#band{position:absolute;top:18px;white-space:nowrap;font:800 38px Inter}
+#hinweis{position:absolute;left:0;right:0;bottom:60px;text-align:center;font:600 26px Inter;color:#6b7591}
+.balken{position:absolute;left:140px;height:110px;border-radius:20px}
+.bt{position:absolute;font:900 54px "Inter Display"}
+</style></head><body><div id="w">
+<div id="kopf">BÖRSE HEUTE</div><div id="datum"></div>
+<div class="sz" id="s-hook"><svg id="chart" width="900" height="380" style="position:absolute;left:90px;top:930px"></svg><div class="gross" id="hook-g"></div></div>
+<div class="sz" id="s-liste"></div>
+<div class="sz" id="s-hebel1"><div class="gross" style="top:620px;font-size:120px;color:#ffd23f">WAS IST EIN<br>HEBEL?</div></div>
+<div class="sz" id="s-hebel2">
+  <div class="klein" style="top:470px;color:#8a94b0">DU SETZT EIN</div><div class="balken" id="b-ein" style="top:560px;background:#2b6cff"></div><div class="bt" id="t-ein" style="left:160px;top:582px">100 €</div>
+  <div class="klein" style="top:760px;color:#8a94b0">DU BEWEGST MIT HEBEL 10</div><div class="balken" id="b-hebel" style="top:850px;background:#ffd23f"></div><div class="bt" id="t-hebel" style="left:160px;top:872px;color:#000">1.000 €</div></div>
+<div class="sz" id="s-hebel3"><div class="klein" style="top:480px;color:#8a94b0">AKTIE</div><div class="gross gruen" style="top:560px">+5 %</div>
+  <div class="klein" style="top:800px;color:#8a94b0">DEIN GELD</div><div class="gross gruen" id="h3" style="top:880px;font-size:200px"></div></div>
+<div class="sz" id="s-hebel4"><div class="klein" style="top:480px;color:#8a94b0">AKTIE</div><div class="gross rot" style="top:560px">−10 %</div>
+  <div class="klein" style="top:800px;color:#8a94b0">DEIN GELD</div><div class="gross rot" id="h4" style="top:880px;font-size:200px"></div></div>
+<div class="sz" id="s-karte"><div class="klein" id="ko" style="top:520px;color:#8a94b0"></div><div class="gross" id="kg" style="top:640px;font-size:170px"></div><div class="klein" id="ku" style="top:880px;color:#8a94b0;font-size:46px"></div></div>
+<div class="sz" id="s-ende"><div class="gross" style="top:640px;font-size:110px">JEDEN TAG<br><span style="color:#ffd23f">NEU</span></div></div>
+<div id="kap"></div><div id="ticker"><div id="band"></div></div><div id="hinweis">Keine Anlageberatung · Kurse ohne Gewähr · mit KI erstellt</div>
+</div>
+<script>
+const Z=__Z__; window.FILM_DAUER=Z.D;
+const $=i=>document.getElementById(i), kl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eO=x=>1-Math.pow(1-x,3);
+const pr=p=>(p>0?'+':'−')+Math.abs(p).toFixed(1).replace('.',',')+' %', cl=p=>p>0?'gruen':'rot';
+$('datum').textContent=Z.datum; if(Z.ohne_kurse){$('ticker').style.display='none';} $('kopf').textContent=Z.kopf||'BÖRSE HEUTE';
+/* Laufband: alle Werte */
+$('band').innerHTML=Z.kurse.map(k=>`<span style="margin-right:56px">${k.name.toUpperCase()} <span class="${cl(k.prozent)}">${pr(k.prozent)}</span></span>`).join('').repeat(2);
+/* Hook */
+const H=Z.hook||{name:'',prozent:0,verlauf:[1,1]}; $('hook-g').innerHTML=`${H.name.toUpperCase()}<br><span class="${cl(H.prozent)}">${pr(H.prozent)}</span>`;
+const v=H.verlauf.length>1?H.verlauf:[1,1]; const mn=Math.min(...v), mx=Math.max(...v);
+const pts=v.map((y,i)=>[i*900/(v.length-1), 360-(y-mn)/((mx-mn)||1)*340]);
+$('chart').innerHTML=`<path id="pf" d="M${pts.map(p=>p.join(' ')).join(' L')}" fill="none" stroke="${H.prozent>0?'#2ee6a0':'#ff4d5e'}" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>`;
+const pf=document.getElementById('pf'), PL=pf.getTotalLength(); pf.style.strokeDasharray=PL;
+/* Liste: 3 groesste Bewegungen */
+$('s-liste').innerHTML=Z.top.map((k,i)=>`<div class="karte" id="k${i}" style="top:${470+i*260}px"><div class="n">${k.name}</div><div class="k">${k.kurs.toLocaleString('de-DE')} ${k.waehrung}</div><div class="p ${cl(k.prozent)}">${pr(k.prozent)}</div></div>`).join('');
+const S=Z.S, W=Z.W;
+window.render=function(t){
+  let k=0; for(let i=0;i<S.length;i++) if(t>=S[i].t) k=i;
+  const lt=t-S[k].t, a=eO(kl(lt/0.3));
+  document.querySelectorAll('.sz').forEach(e=>e.style.opacity=0);
+  const e=$('s-'+S[k].szene); e.style.opacity=1; e.style.transform=`translateY(${(1-a)*60}px)`;
+  pf.style.strokeDashoffset=PL*(1-eO(kl((t-S[0].t)/1.6)));
+  if(S[k].szene==='liste') Z.top.forEach((_,i)=>{const c=$('k'+i),b=eO(kl((lt-i*0.25)/0.35)); c.style.opacity=b; c.style.transform=`translateX(${(1-b)*-120}px)`;});
+  if(S[k].szene==='hebel2'){ $('b-ein').style.width=(80*eO(kl(lt/0.5)))+'px'; $('b-hebel').style.width=(800*eO(kl((lt-0.6)/0.9)))+'px'; $('t-hebel').style.opacity=kl((lt-1.2)/0.3); }
+  if(S[k].szene==='hebel3') $('h3').textContent='+'+Math.round(50*eO(kl((lt-0.4)/1.2)))+' %';
+  if(S[k].szene==='hebel4'){ const q=eO(kl((lt-0.4)/1.2)); $('h4').textContent='−'+Math.round(100*q)+' %'; $('w').style.background=q>=1?'#2a0a10':''; } else $('w').style.background='';
+  if(S[k].szene==='karte'){ const K=S[k].k; $('ko').textContent=K.oben||''; $('ku').textContent=K.unten||''; const g=$('kg'); g.style.color=K.farbe||'#fff';
+    if(K.zaehl){ const z=K.zaehl, q=eO(kl((lt-0.2)/1.3)); g.textContent=(z.vor||'')+Math.round(z.von+(z.bis-z.von)*q).toLocaleString('de-DE')+(z.nach||''); } else g.textContent=K.gross||'';
+    g.style.fontSize=Math.min(170,Math.floor(1500/g.textContent.length))+'px'; }
+  $('band').style.transform=`translateX(${-t*140}px)`;
+  let j=-1; for(let i=0;i<W.length;i++) if(t>=W[i].t-0.02) j=i; const c=$('kap');
+  if(j<0||t>W[W.length-1].t+0.9) c.textContent=''; else { const s=W[j].w.replace(/[,.?:!]/g,''); c.textContent=s; c.style.fontSize=Math.min(84,Math.floor(960/(s.length*0.7)))+'px'; c.style.color=/prozent|hebel|weg|gewinn/i.test(s)?'#ffd23f':'#fff'; }
+};
+window.render(0); window.bereit=true;
+</script></body></html>
