@@ -96,3 +96,21 @@ Keller. Sonst denkt der Besitzer noch, wir sind ein Altersheim.“ Karl wischt s
 Clip 3: Nächster Morgen, großer Saal, alle in Anzügen. Volker: „Wo bleibt denn der Besitzer?“
 Die Tür geht auf. Karl kommt herein – im Maßanzug, ohne Wischmopp. Volker lässt seinen Kaffee
 fallen. Karl, ruhig: „Guten Morgen, Volker. Wir müssen reden.“ Schwarzbild. „Teil 2 folgt.“
+
+## Titel und Beschreibung zum Posten (je Video)
+1. Papas Werkstatt – „Er hatte kein Geld für ein Geschenk… also baute er jede Nacht heimlich 🥹
+   Wartet bis zum Ende. #fyp #fürdich #papa #kianimation #geschichte“
+2. Der Hausmeister – „Teil 1: Der Chef lachte über den Hausmeister… bis die Tür aufging 😳
+   Soll ich Teil 2 machen? #fyp #fürdich #chef #karma #kianimation“
+3. Die Seefee – „Teil 1: Sie lehnte den Wunsch der Fee ab… und bereute es in derselben Nacht 😂
+   #fyp #fürdich #märchen #comedy #kianimation“
+4. Die Saftpresse – „Teil 1: Warum riecht die neue Saftfabrik nach Apfelmus? 🍎😨
+   #fyp #fürdich #krimi #kianimation #obst“
+5. Omas Bäckerei – „Keiner kam mehr in Omas Bäckerei… bis ihre Enkelin DAS gepostet hat 🥺
+   #fyp #fürdich #oma #bäckerei #kianimation“
+6. Der Hund am Bahnhof – „Er wartete jeden Tag am selben Gleis. Bis heute. 🐶❤️
+   #fyp #fürdich #hund #kianimation“
+7. Was wäre, wenn… – „Was wäre, wenn das Internet 24 Stunden weg wäre? Teil 1 🤯
+   Was würdest du zuerst machen? #fyp #fürdich #waswärewenn #kianimation“
+8. Nachtfahrt – „POV: 3 Uhr nachts in der Stadt 🌃 #fyp #fürdich #nacht #vibes #kianimation“
+Bei allen: Schalter „KI-generierte Inhalte“ AN. Kein „wahre Geschichte“ – es ist erfunden.
