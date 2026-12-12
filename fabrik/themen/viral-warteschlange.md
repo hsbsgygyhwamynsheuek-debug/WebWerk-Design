@@ -9,10 +9,11 @@ Regeln: eigene Figuren, keine echten Personen/Marken/Logos, keine erfundenen Fak
 |---|---|---|---|---|
 | 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 läuft (51d5cd92…) |
 | 2 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
-| 3 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
-| 4 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
-| 5 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
-| 6 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
+| 3 | Die Saftpresse (Teil 1) | Obst-Menschen-Krimi (Vorbild 8,3 Mio. Aufrufe) | 3 × 30 s | wartet |
+| 4 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
+| 5 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
+| 6 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
+| 7 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
 
 ## 2 – Omas Bäckerei
 Teil 1: Kleine alte Bäckerei, Oma (70, weiße Haare, Schürze) backt allein um 4 Uhr früh. Nebenan
@@ -61,3 +62,21 @@ Clip 3: Nacht, Greta im Bett, starrt an die Decke: „Moment mal. NIE wieder arb
 NEIN gesagt?!“ Sie springt auf, rennt im Schlafanzug mit Taschenlampe zum See und ruft: „Liebe
 Fee! Allerbeste Fee! Fee des Jahres! Ich hab's mir anders überlegt!“ Das Wasser bleibt still …
 dann leuchtet es. Schwarzbild. Teil 2 folgt.
+
+## 3 – Die Saftpresse (Teil 1) – Obst-Menschen-Krimi
+Vorbild: deutsche KI-Serie mit Brot-Menschen, 8 min (Teile 1–6), 8,3 Mio. Aufrufe. Was es trägt:
+Figuren aus Essen (sofort anders als alles im Feed), Gier und Verrat, ein Kind, das die Wahrheit
+sieht, Polizei-Einsatz, jeder Teil endet mit Spannung. Eigene Geschichte, nicht nachgebaut.
+Figuren (3D-Animationsfilm, Figuren mit Obst-Köpfen in einer kleinen Obst-Stadt): APFEL-FAMILIE
+(Papa Apfel, Mama Apfel, Tochter KIRA – kleiner roter Apfel mit Zöpfen), HERR ZITRUS (reicher
+Zitronen-Fabrikant im glänzenden Anzug, gelbe Sonnenbrille), POLIZISTIN BIRNE.
+Clip 1: Marktplatz. Herr Zitrus eröffnet eine riesige Saftfabrik: „Frischer Saft für alle! Und
+für jeden, der bei mir arbeitet, gibt's ein Geschenk!“ Papa Apfel: „Endlich Arbeit, Kira!“ Kira
+schaut misstrauisch auf den Schornstein: „Papa, warum riecht es da drin nach Apfelmus?“
+Clip 2: Nacht, Fabrik. Kira schleicht durch einen Lüftungsschacht und sieht: Arbeiter-Äpfel
+verschwinden hinter einer Tür mit „ZUTRITT VERBOTEN“. Herr Zitrus lacht am Telefon: „Morgen
+kommt die Apfel-Familie dran. Doppelte Menge Saft!“ Kira hält sich den Mund zu.
+Clip 3: Kira rennt durch den Regen zur Polizei: „Frau Birne! Herr Zitrus presst die Äpfel aus!“
+Polizistin Birne: „Langsam, Kleine. Bist du sicher?“ Draußen hält ein schwarzes Auto, Herr Zitrus
+steigt aus und lächelt: „Na, Kira? Wohin so spät?“ Schwarzbild. Teil 2 folgt.
+Ohne Blut, ohne Messer: gruselig, aber kindertauglich.
