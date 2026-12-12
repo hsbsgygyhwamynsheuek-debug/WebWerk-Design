@@ -7,7 +7,7 @@ Regeln: eigene Figuren, keine echten Personen/Marken/Logos, keine erfundenen Fak
 
 | # | Video | Format (Vorbild) | Clips | Stand |
 |---|---|---|---|---|
-| 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 läuft (51d5cd92…) |
+| 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 fertig, Teil 2 läuft (1aea716c…) |
 | 2 | Der Hausmeister (Teil 1) | Ungerechtigkeit + Wendung, Ball-Köpfe (Vorbild Masken-Video) | 3 × 30 s | wartet |
 | 3 | Kalle Knolle, Folge 1 | Chaos-Figur-Serie (Vorbild Brokkoli-Skelett) | 2 × 30 s | wartet |
 | 4 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
