@@ -8,10 +8,11 @@ Regeln: eigene Figuren, keine echten Personen/Marken/Logos, keine erfundenen Fak
 | # | Video | Format (Vorbild) | Clips | Stand |
 |---|---|---|---|---|
 | 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 läuft (51d5cd92…) |
-| 2 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
-| 3 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
-| 4 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
-| 5 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
+| 2 | Die Seefee (Teil 1) | Märchen-Comedy-Serie (Vorbild 10,6 Mio. Aufrufe) | 3 × 30 s | wartet |
+| 3 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
+| 4 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
+| 5 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
+| 6 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
 
 ## 2 – Omas Bäckerei
 Teil 1: Kleine alte Bäckerei, Oma (70, weiße Haare, Schürze) backt allein um 4 Uhr früh. Nebenan
@@ -38,3 +39,25 @@ Als Gedankenexperiment kennzeichnen, keine Zahlen als Fakten.
 Dunkle Großstadt bei Nacht, nasser Asphalt, Neon-Spiegelungen, ein namenloser schwarzer
 Sportwagen (kein Markenlogo) fährt durch einen Tunnel, Pool auf einem Dach mit Skyline,
 Feuerwerk über Hochhäusern. Langsame Kamerafahrten, tiefer Bass-Beat, keine Stimmen.
+
+## 2 – Die Seefee (Teil 1) – Märchen-Comedy
+Vorbild: KI-Märchen-Comedy, 4:17 min, 10,6 Mio. Aufrufe, 1,4 Mio. Likes. Was es trägt: Underdog
+gegen verwöhnte Schwester, freche Sprüche in jedem Satz, Zauberwesen mit Wunsch, die Heldin lehnt
+erst frech ab und bereut es dann, „Teil 1“ mit offenem Ende. Wir übernehmen das Prinzip, nicht
+die Figuren. Niemand wird wegen seines Aussehens verspottet – die Heldin ist überarbeitet, nicht
+„hässlich“.
+Figuren (3D-Animationsfilm, Dorf im Thüringer Wald): GRETA (14, Sommersprossen, zerzauster roter
+Zopf, Latzhose, immer mit Eimer), LUNA (16, Stiefschwester, rosa Glitzerjacke, filmt sich ständig),
+MUTTER (strenge Schürze), die SEEFEE (leuchtend blaues Kleid, schwebt über dem Waldsee).
+Clip 1: Hof. Mutter: „Greta! Siehst du die Teller nicht?“ Greta: „Und Luna? Die hat auch zwei
+Hände!“ Mutter: „Luna dreht gerade ein Video. Das ist Arbeit.“ Luna, ohne aufzuschauen: „Mama,
+sie stört meine Ruhe.“ Greta murmelt: „Wenn Videos Arbeit sind, bin ich Bundeskanzlerin.“
+Clip 2: Waldsee, Greta schleppt zwei Eimer. Wasser leuchtet, die Seefee steigt auf. Fee: „Greta,
+ich erfülle dir einen Wunsch.“ Greta: „Ach ja? Und was kostet das? Meine Seele? Hab ich nicht,
+die hat Mama schon für Hausarbeit verbraucht.“ Fee: „Du könntest nie wieder arbeiten müssen.“
+Greta: „Danke, ich hab keine Zeit für Wunder. Die Eimer tragen sich nicht von allein.“ Sie geht.
+Fee verdutzt: „Die Erste in 300 Jahren, die Nein sagt.“
+Clip 3: Nacht, Greta im Bett, starrt an die Decke: „Moment mal. NIE wieder arbeiten? Und ich hab
+NEIN gesagt?!“ Sie springt auf, rennt im Schlafanzug mit Taschenlampe zum See und ruft: „Liebe
+Fee! Allerbeste Fee! Fee des Jahres! Ich hab's mir anders überlegt!“ Das Wasser bleibt still …
+dann leuchtet es. Schwarzbild. Teil 2 folgt.
