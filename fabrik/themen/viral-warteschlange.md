@@ -1,0 +1,40 @@
+# Warteschlange virale TikToks (Higgsfield, kostenlos bis 15.12.2026)
+
+Higgsfield macht nur EIN Video gleichzeitig, ca. 1 Stunde pro Clip in der Gratis-Schlange.
+Reihenfolge = Produktionsreihenfolge. Immer: seedance_2_5, 720p, 9:16, generate_audio,
+use_unlim:true. Danach `python3 fabrik/wortuntertitel.py` (Ein-Wort-Untertitel + KI-Hinweis).
+Regeln: eigene Figuren, keine echten Personen/Marken/Logos, keine erfundenen Fakten als echt.
+
+| # | Video | Format (Vorbild) | Clips | Stand |
+|---|---|---|---|---|
+| 1 | Papas Werkstatt | 3D-Familien-Drama | 2 × 30 s | Teil 1 läuft (51d5cd92…) |
+| 2 | Omas Bäckerei | 3D-Familien-Drama | 2 × 30 s | wartet |
+| 3 | Der Hund am Bahnhof | 3D-Drama, ohne viel Text | 1 × 30 s | wartet |
+| 4 | Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1) | 3D-Erklärserie mit Cliffhanger | 2 × 30 s | wartet |
+| 5 | Nachtfahrt | Luxus-Nacht-Edit, Musik, kein Text | 1 × 20 s | wartet |
+
+## 2 – Omas Bäckerei
+Teil 1: Kleine alte Bäckerei, Oma (70, weiße Haare, Schürze) backt allein um 4 Uhr früh. Nebenan
+eröffnet eine große Backkette, Laden bleibt leer. Enkelin (12, rote Mütze): „Oma, warum kommt
+keiner mehr?“ – Oma: „Die Leute haben's eben eilig, Schatz.“ Nachts filmt die Enkelin heimlich,
+wie Oma Teig knetet.
+Teil 2: Morgens Schlange bis um die Ecke. Oma verwirrt: „Was ist denn hier los?“ Enkelin zeigt
+ihr Handy, ein Video von Oma mit vielen Herzen. Ein Kunde: „Ich will das Brot aus dem Video!“
+Schluss: Oma umarmt die Enkelin, Tränen: „Du hast meine Bäckerei gerettet.“
+
+## 3 – Der Hund am Bahnhof
+Kleiner brauner Hund wartet jeden Tag am Bahnsteig, Jahreszeiten wechseln (Sommer, Herbst,
+Schnee). Ein Zug hält, alle steigen aus, niemand für ihn. Letzte Einstellung: ein Mädchen mit
+Koffer steigt aus, ruft „Bruno!“, der Hund rennt los, Umarmung im Schnee. Fast kein Dialog.
+
+## 4 – Was wäre, wenn das Internet 24 Stunden weg wäre? (Teil 1)
+Zwei 3D-Figuren in einem Studio: „Max“ (ruhig, Brille) und „Pixel“ (kleiner, aufgedrehter
+Roboter). Pixel: „Was wäre, wenn das Internet 24 Stunden weg wäre?!“ Max: „Stunde 1: Keiner kann
+mehr mit Karte zahlen.“ Pixel panisch: „Und TikTok?!“ Max: „Weg.“ Schluss: „Was in Stunde 12
+passiert, zeig ich dir in Teil 2.“ – Pixel: „Was?! Folgen, sonst verpasst du's!“
+Als Gedankenexperiment kennzeichnen, keine Zahlen als Fakten.
+
+## 5 – Nachtfahrt
+Dunkle Großstadt bei Nacht, nasser Asphalt, Neon-Spiegelungen, ein namenloser schwarzer
+Sportwagen (kein Markenlogo) fährt durch einen Tunnel, Pool auf einem Dach mit Skyline,
+Feuerwerk über Hochhäusern. Langsame Kamerafahrten, tiefer Bass-Beat, keine Stimmen.
