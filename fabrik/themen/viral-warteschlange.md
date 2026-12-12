@@ -127,3 +127,8 @@ einem Einkaufswagen und einem Föhn einen Pommes-Stand auf Rädern. Erste Kundin
 Clip 2: Er rast mit dem Pommes-Wagen durch die Stadt, der Föhn fängt Feuer, Pommes regnen auf
 den Marktplatz, Tauben stürzen sich drauf. Kalle sitzt im Brunnen, nass: „Okay… neue Idee.“
 Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸 Folge 1“
+
+
+## Stand 12.12. 21:40
+- Papas Werkstatt Teil 1 + 2 fertig.
+- Der Hausmeister Teil 1 läuft (Job 6771f957-f134-4be9-82ca-486b96c00b32).
