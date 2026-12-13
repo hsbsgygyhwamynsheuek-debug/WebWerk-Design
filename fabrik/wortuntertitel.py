@@ -83,6 +83,7 @@ def main():
         ["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
          "-of", "csv=p=0", ein], capture_output=True, text=True, check=True).stdout.strip().split(","))
 
+    breite, hoehe = 1080, 1920  # TikTok-Standard; 720p wirkt auf dem Handy weich
     liste = woerter(ein)
     for eintrag in liste:
         eintrag[2] = korrektur.get(eintrag[2], eintrag[2])
@@ -94,9 +95,12 @@ def main():
     ende_ab = max(0, dauer - 2.5)
     eingaben = ["-i", ein]
     # Am Ende leicht abdunkeln, damit der Cliffhanger-Text wirkt
-    abdunkeln = (f",drawbox=x=0:y=0:w=iw:h=ih:color=black@0.35:t=fill:enable='gte(t,{ende_ab:.2f})'"
+    abdunkeln = (f",drawbox=x=0:y=0:w=iw:h=ih:color=black@0.30:t=fill:enable='gte(t,{ende_ab:.2f})'"
                  if option("--ende") else "")
-    filter_ = [f"[0:v]null{abdunkeln}[h0]"]
+    # Hochskalieren + etwas mehr Kontrast/Farbe + leicht nachschärfen: wirkt wie bei den viralen Clips
+    politur = ("scale=1080:1920:flags=lanczos,eq=contrast=1.06:saturation=1.12,"
+               "unsharp=5:5:0.6:5:5:0.0")
+    filter_ = [f"[0:v]{politur}{abdunkeln}[h0]"]
     letzte, n = "h0", 1
     extras = []  # (bild, y-ausdruck, enable)
     if option("--titel"):
@@ -106,7 +110,7 @@ def main():
         textbild(option("--zeile"), breite, tmp / "zeile.png", SCHRIFT_TITEL, 0.036)
         extras.append(("zeile.png", f"{int(hoehe * 0.145)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))
     if option("--ende"):
-        textbild(option("--ende"), breite, tmp / "ende.png", SCHRIFT, 0.085)
+        textbild(option("--ende").upper(), breite, tmp / "ende.png", SCHRIFT, 0.085)
         extras.append(("ende.png", "(H-h)/2", f"gte(t,{ende_ab:.2f})"))
     for datei, y, en in extras:
         eingaben += ["-i", str(tmp / datei)]
@@ -115,9 +119,9 @@ def main():
         letzte, n = f"x{n}", n + 1
     filter_.append(f"[{letzte}]null[v0]")
     for i, (start, ende, text) in enumerate(liste):
-        textbild(text, breite, tmp / f"w{i}.png", SCHRIFT, 0.088)
+        textbild(text.upper(), breite, tmp / f"w{i}.png", SCHRIFT, 0.066)
         eingaben += ["-i", str(tmp / f"w{i}.png")]
-        filter_.append(f"[v{i}][{i + n}:v]overlay=(W-w)/2:H*0.66-h/2:"
+        filter_.append(f"[v{i}][{i + n}:v]overlay=(W-w)/2:H*0.74-h/2:"
                        f"enable='between(t,{start:.3f},{min(ende, ende_ab if option('--ende') else ende):.3f})'[v{i + 1}]")
     befehl = ["ffmpeg", "-v", "error", "-y", *eingaben, "-filter_complex", ";".join(filter_),
               "-map", f"[v{len(liste)}]", "-map", "0:a?", "-c:v", "libx264", "-crf", "18",
