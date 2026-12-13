@@ -160,3 +160,17 @@ Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸
   → Kalle Knolle Folge 2.
 - Saftpresse Clip 1 beginnt mit Hook: Saftpresse knallt runter, Kira: „Papa… das ist kein Saft!“,
   dann Rückblende auf den Marktplatz.
+
+## Neues Vorbild von Richard (13.12., 2-min-Obst-Drama, ca. 119 s)
+Gurken-Mann wird an der Saftmaschine „schwanger“ → 7 Brokkoli-Babys → Ananas-Boxtrainer →
+Kampf gegen Muskel-Apfel → Cliffhanger (Kinder planen ein „Spezial-Abendessen“ für Papa).
+Was es viral macht:
+- Obst/Gemüse mit Menschenkörpern, fast fotorealistischer 3D-Look, Lichtstimmung wie im Kino.
+- ca. 24 Einstellungen in 2 min = alle 4–5 s ein neues Bild / neuer Ort.
+- Absurde Prämisse in den ersten 5 s, dann jede Szene eine Steigerung.
+- Keine Untertitel im Bild, nur TikToks „AI-generated“-Hinweis.
+- Endet mitten in der Spannung (Cliffhanger) → Teil 2.
+Umsetzung bei uns:
+- Teile werden 90 s lang (3 Clips à 30 s), jeder Clip mit 6 Einstellungen à ~5 s.
+- Die Saftpresse passt genau in dieses Format (Obst-Drama) und kommt als Nächstes.
+- Untertitel bleiben (viele schauen ohne Ton), aber klein und unten.
