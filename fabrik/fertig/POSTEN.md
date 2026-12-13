@@ -14,3 +14,4 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 7 | seefee-teil1.mp4 | Sie muss alles machen, ihre Schwester dreht nur Videos… bis etwas im Wald leuchtet ✨ Teil 1 #fyp #fürdich #kianimation #märchen #geschichte |
 | 8 | seefee-teil2.mp4 | Die Fee bot ihr einen Wunsch an – nie wieder arbeiten. Sie sagte: „Keine Zeit für Wunder.“ 300 Jahre hat sich das keiner getraut 😳 Teil 2 #fyp #fürdich #kianimation #märchen #geschichte |
 | 9 | seefee-teil3.mp4 | Mitten in der Nacht merkt sie, was sie getan hat… und rennt im Schlafanzug zum See 😱 Was soll sie sich wünschen? Schreibt es in die Kommentare 👇 Teil 3 #fyp #fürdich #kianimation #märchen #geschichte |
+| 10 | melonen-fischer-teil1.mp4 | Der reiche Typ klaute ihm seinen goldenen Fisch und warf ihn ins Meer… er hatte keine Ahnung, was die Melone auf der Insel findet 🍉💰 Teil 1 #fyp #fürdich #kianimation #karma #melone |
