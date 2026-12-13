@@ -1,0 +1,14 @@
+# Posting-Plan – ein Video pro Tag
+
+Bei JEDEM Video: Weitere Optionen → „KI-generierte Inhalte" einschalten.
+Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
+
+| Tag | Datei | Beschreibung (kopieren) |
+|---|---|---|
+| 1 | papas-werkstatt-teil1.mp4 | Er hatte kein Geld für ein Geschenk… also baute er jede Nacht heimlich 🥹 Teil 1 #fyp #fürdich #papa #kianimation #geschichte |
+| 2 | papas-werkstatt-teil2.mp4 | Teil 2: Was der Sohn 20 Jahre später zu seinem Papa sagt… 😭 #fyp #fürdich #papa #kianimation #geschichte |
+| 3 | hausmeister-teil1.mp4 | Der Chef demütigt den Hausmeister… doch er ahnt nicht, wer er wirklich ist 😳 Teil 1 #fyp #fürdich #kianimation #karma #gerechtigkeit |
+| 4 | hausmeister-teil2.mp4 | Teil 2: Der Hausmeister war die ganze Zeit der Firmenbesitzer 😳🔥 #fyp #fürdich #kianimation #karma #gerechtigkeit |
+| 5 | kalle-knolle-f1-teil1.mp4 | Kalle Knolle hat eine Geschäftsidee 🥔💸 Was kann schon schiefgehen? Teil 1 #fyp #fürdich #kianimation #lustig #kartoffel |
+| 6 | kalle-knolle-f1-teil2.mp4 | Teil 2: Das lief… nicht ganz nach Plan 🥔🔥 #fyp #fürdich #kianimation #lustig #kartoffel |
+| 7 | seefee-teil1.mp4 | Sie muss alles machen, ihre Schwester dreht nur Videos… bis etwas im Wald leuchtet ✨ Teil 1 #fyp #fürdich #kianimation #märchen #geschichte |

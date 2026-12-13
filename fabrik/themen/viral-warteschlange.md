@@ -144,3 +144,11 @@ Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸
 ## Stand 13.12. 03:55
 - Kalle Knolle Folge 1 Teil 1 + 2 fertig.
 - Die Seefee Clip 1 läuft (Job 906f035c-963e-45c0-9fc4-4a4de0dacee8).
+
+## Neue Regel ab 13.12. (Richard: „mach es so, dass es viral geht")
+- Ab jetzt ist jeder Teil ca. 60 s lang = 2 Clips à 30 s, hintereinander geschnitten
+  (die viralen Vorbilder sind 1–4 min lang; längere Watchtime wird belohnt).
+- Seefee Teil 2 = Clip 2 + Clip 3 zusammen (Job 31827e3b… + danach Clip 3).
+- Untertitel: neuer Stil (Großbuchstaben unten, kein Titel im Bild), nur --ende.
+- Jedes fertige Video sofort an Richard schicken + Beschreibung zum Kopieren,
+  und in fabrik/fertig/POSTEN.md eintragen.
