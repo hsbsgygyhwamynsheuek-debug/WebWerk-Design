@@ -243,3 +243,13 @@ Versuch 4: du baust deinen eigenen Supermarkt, 40 Millionen – erster Kunde: Ho
 Versuch 5: du gibst auf, wirst Kassierer. Ende: du bist alt, zahlst mit Kleingeld, hinter dir
 ein junger Kerl stöhnt: „Mist-Horst.“ Look: bunter Low-Poly-Spielzeug-3D wie im Vorbild,
 Erzählerstimme schnell und trocken, Zähler oben eingeblendet (macht wortuntertitel.py).
+
+## Vorbild 13.12. (78 s, Fortsetzung „aus Günthers Sicht“)
+Dieselbe Geschichte, diesmal erzählt vom Schleicher selbst („Ich bin Günther… ich will doch nur
+Brötchen holen“), gleiche Versuche, jeder Gag umgedreht, Ende: Günther hat dem Nachbarn sogar
+Brötchen mitgebracht, „nicht mal Danke sagt er“.
+Lehre: Teil 2 = gleiche Geschichte aus der Sicht des „Bösen“ → zweites Video fast gratis,
+Zuschauer wollen beide sehen. Gilt für uns:
+- Mist-Horst Teil 2: „Ich bin Horst. Ich zahle mit Kleingeld, weil…“ (Horst ist eigentlich nett,
+  sammelt Kleingeld für seine Enkelin, hält der genervten Person am Ende die Tür auf).
+- Auch möglich: Melonen-Fischer aus Sicht der Ananas, Hausmeister aus Sicht des Chefs.
