@@ -152,3 +152,11 @@ Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸
 - Untertitel: neuer Stil (Großbuchstaben unten, kein Titel im Bild), nur --ende.
 - Jedes fertige Video sofort an Richard schicken + Beschreibung zum Kopieren,
   und in fabrik/fertig/POSTEN.md eintragen.
+
+## Stand 13.12. 09:35
+- Seefee Clip 2 (Job 31827e3b…) wartet noch in der kostenlosen Warteschlange.
+- Higgsfield erlaubt nur 1 Job gleichzeitig (geprüft: zweiter Job wird abgelehnt).
+- Reihenfolge danach: Seefee Clip 3 → Saftpresse Clip 1+2 (Teil 1, 60 s) → Saftpresse Clip 3+4
+  → Kalle Knolle Folge 2.
+- Saftpresse Clip 1 beginnt mit Hook: Saftpresse knallt runter, Kira: „Papa… das ist kein Saft!“,
+  dann Rückblende auf den Marktplatz.
