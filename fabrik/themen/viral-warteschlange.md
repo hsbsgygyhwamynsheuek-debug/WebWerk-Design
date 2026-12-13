@@ -140,3 +140,7 @@ Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸
 ## Stand 13.12. 02:25
 - Kalle Knolle Folge 1 Teil 1 fertig.
 - Kalle Knolle Folge 1 Teil 2 läuft (Job 5a22fdb2-5908-4ae7-ba5e-15e124da7b0e).
+
+## Stand 13.12. 03:55
+- Kalle Knolle Folge 1 Teil 1 + 2 fertig.
+- Die Seefee Clip 1 läuft (Job 906f035c-963e-45c0-9fc4-4a4de0dacee8).
