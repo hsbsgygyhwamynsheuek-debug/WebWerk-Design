@@ -136,3 +136,7 @@ Augen leuchten. Schnitt. Titel: „Kalle Knolle hat eine Geschäftsidee 🥔💸
 ## Stand 13.12. 01:00
 - Der Hausmeister Teil 1 + 2 fertig.
 - Kalle Knolle Folge 1, Clip 1 läuft (Job 5ba24783-101e-42dd-8a76-c68f20aad0c4).
+
+## Stand 13.12. 02:25
+- Kalle Knolle Folge 1 Teil 1 fertig.
+- Kalle Knolle Folge 1 Teil 2 läuft (Job 5a22fdb2-5908-4ae7-ba5e-15e124da7b0e).
