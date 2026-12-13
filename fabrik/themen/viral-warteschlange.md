@@ -223,3 +223,23 @@ Mikro. Clip 1: Charly schwitzt zu Hause bei 8 Grad, Frau Paprika: „100 Euro St
 „1 Million Euro – wer hält es am längsten bei minus 30 Grad aus?“ Anmeldung, alle lachen.
 Clip 2: Gefrierkammer, Eis-Profis frieren, Charly entspannt sich: „Endlich schön kühl.“ Eis-Profis
 schmelzen neben ihm (weil er so heiß ist). Er gewinnt, Frau Paprika küsst den Scheck.
+
+## Vorbild 13.12. (78 s, „Scheiß Günther“, Low-Poly-3D, Erzählerstimme)
+Format: Alltagsärger, den jeder in Deutschland kennt (Landstraße, Schleicher vor dir), erzählt von
+einer schnellen, rhythmischen Erzählerstimme in der 2. Person („Du fährst… vor dir: Günther. 60.“),
+Zähler oben („Überholversuch 3 von 6“), jede Stufe absurder (Feldweg, Zug, Hubschrauber, eigene
+Straße für 4 Milliarden), immer wieder der gleiche Satz als Pointe. Ende = Rollentausch: du fährst
+Traktor, Günther hängt hinter dir. Einzelwort-Untertitel, bunter Spielzeug-Look.
+Warum viral: jeder kennt's, Wiederholung = Ohrwurm, Steigerung, Rollentausch am Ende, wird geteilt
+mit „das bist du“.
+
+### Eigene Idee: „Mist-Horst an der Kasse“ (60 s, 2 Clips, Erzählerstimme)
+(„Mist“ statt Schimpfwort, damit der Account sauber bleibt.)
+Du willst nur Milch kaufen. Eine Kasse offen. Vor dir: Horst. Zahlt mit Kleingeld. Zählt nach.
+Versuch 1 von 5: Selbstbedienungskasse – Horst steht davor, „Unerwarteter Artikel im Ablagebereich“.
+Versuch 2: anderer Supermarkt – vor dir: Horst, er sucht sein Payback-Kärtchen.
+Versuch 3: Lieferdienst – der Fahrer klingelt: Horst, er hat dein Wechselgeld in Kleingeld.
+Versuch 4: du baust deinen eigenen Supermarkt, 40 Millionen – erster Kunde: Horst. Coupon von 1998.
+Versuch 5: du gibst auf, wirst Kassierer. Ende: du bist alt, zahlst mit Kleingeld, hinter dir
+ein junger Kerl stöhnt: „Mist-Horst.“ Look: bunter Low-Poly-Spielzeug-3D wie im Vorbild,
+Erzählerstimme schnell und trocken, Zähler oben eingeblendet (macht wortuntertitel.py).
