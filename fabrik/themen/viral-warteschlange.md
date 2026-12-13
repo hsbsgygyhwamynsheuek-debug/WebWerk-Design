@@ -208,3 +208,18 @@ Klumpen: „Des is a Stern. A müder Stern.“ Oma lacht, hilft ihr.
 Clip 2: Plätzchen aus dem Ofen, Leni verziert mit viel zu viel Streusel: „Ein bisserl Glitzer
 schadet nie.“ Abends stellt sie den Teller vors Fenster. Morgen: Teller leer, nur ein roter
 Handschuh liegt da. Leni flüstert: „Oma… er war da.“ Oma zwinkert in die Kamera.
+
+## Vorbild 13.12. (64 s, Kälte-Wettbewerb mit echten Fußballstars) – NICHT nachbauen
+Zeigt echte Personen (bekannte Fußballer + Partnerin) als KI-Fälschung. Für uns verboten:
+Recht am eigenen Bild (§ 22 KUG), allgemeines Persönlichkeitsrecht, TikTok-Regeln zu KI-Inhalten
+mit echten Personen → Abmahnung/Sperre möglich. Übernommen wird nur das Prinzip:
+absurde Herausforderung (Wettkampf), ein Außenseiter, den alle unterschätzen, Moderator,
+Publikum, Einzelwort-Untertitel, Pointe: der Außenseiter genießt es sogar.
+
+### Eigene Idee: Chili-Charly im Eis-Wettbewerb (60 s, 2 Clips)
+CHILI-CHARLY: rote Chilischote mit Menschenkörper, immer am Schwitzen, Badehose, Flip-Flops.
+Gegner: drei Eis-Profis (Vanilleeis-Kugel, Eis am Stiel, Schneemann-Mütze). Moderator: Brokkoli mit
+Mikro. Clip 1: Charly schwitzt zu Hause bei 8 Grad, Frau Paprika: „100 Euro Strom!“ Plakat:
+„1 Million Euro – wer hält es am längsten bei minus 30 Grad aus?“ Anmeldung, alle lachen.
+Clip 2: Gefrierkammer, Eis-Profis frieren, Charly entspannt sich: „Endlich schön kühl.“ Eis-Profis
+schmelzen neben ihm (weil er so heiß ist). Er gewinnt, Frau Paprika küsst den Scheck.
