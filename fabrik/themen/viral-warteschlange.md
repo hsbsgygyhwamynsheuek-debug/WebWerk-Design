@@ -191,3 +191,20 @@ Clip 2: Melone kommt im Anzug mit eigener Riesenjacht in den Hafen. Ananas ist p
 Decks. Melone kauft die Jacht der Ananas. Ananas schrubbt jetzt Melones Deck. Melone wirft ihm
 freundlich den goldenen Fisch zurück – Ananas fängt ihn, Fisch springt ins Meer. Melone lacht,
 Sonnenuntergang.
+
+## Neues Vorbild 13.12. (65 s, „sprechendes Kleinkind mit Opa“, bayrischer Dialekt)
+Fotorealistisches Kleinkind in Tracht findet nassen Vogel, baut mit Opa ein Vogelhaus, am Ende
+zieht eine ganze Vogelfamilie ein. Lustige Sprüche in Mundart („Das ist ein Haufen Brennholz mit
+zu viel Selbstvertrauen“, „Morgen muss ich wohl ein Hochhaus bauen“). Herzig + Witz + Happy End.
+Eigene Umsetzung (nicht kopieren: anderes Kind, andere Kleidung, andere Geschichte):
+
+### Baby 1 – Plätzchen für den Nikolaus (Weihnachten, jetzt aktuell!)
+Figuren: LENI, ca. 2 Jahre, blonde Löckchen, rote Strickmütze mit Bommel, dunkelgrüne Latzhose,
+Mehl im Gesicht. OMA HILDE, rundlich, Brille, Schürze mit Tannenmuster. Gemütliche Bauernküche,
+Schnee vor dem Fenster, Lichterkette. Sprache: Deutsch mit leichtem bayrischem Einschlag.
+Clip 1: Leni steht auf einem Stuhl, Mehlwolke: „Oma, i back heut Plätzchen für'n Nikolaus. Der
+kriegt die besten von der ganzen Welt.“ Teig klebt an der Mütze. Ausstecher-Stern wird zum
+Klumpen: „Des is a Stern. A müder Stern.“ Oma lacht, hilft ihr.
+Clip 2: Plätzchen aus dem Ofen, Leni verziert mit viel zu viel Streusel: „Ein bisserl Glitzer
+schadet nie.“ Abends stellt sie den Teller vors Fenster. Morgen: Teller leer, nur ein roter
+Handschuh liegt da. Leni flüstert: „Oma… er war da.“ Oma zwinkert in die Kamera.
