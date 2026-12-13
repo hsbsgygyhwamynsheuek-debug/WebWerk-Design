@@ -3,15 +3,15 @@
 
 Erkennt die gesprochenen Wörter (faster-whisper, Wort-Zeitstempel) und blendet
 jedes Wort groß in der Bildmitte ein, solange es gesprochen wird.
-Unten steht dauerhaft ein kleiner KI-Hinweis (Art. 50 KI-VO).
+Der KI-Hinweis kommt über den TikTok-Schalter „KI-generierte Inhalte“, nicht ins Bild.
 
 Aufruf:
   python3 fabrik/wortuntertitel.py eingabe.mp4 ausgabe.mp4 [--korrektur korrektur.json]
 
 korrektur.json (optional): {"falsch": "richtig", ...} – ersetzt falsch erkannte Wörter.
---titel "TEIL 1"  --zeile "Er hatte kein Geld …"  blendet oben dauerhaft einen Titel ein
-(gelbes Schild + weiße Zeile), wie bei den viralen Serien.
---ende "TEIL 2 FOLGT"  zeigt in den letzten 2,5 Sekunden einen großen Hinweis.
+--titel "Teil 1"  blendet oben dezent einen Titel ein (weiß, weicher Schatten).
+--zeile "…"  optionale zweite Zeile darunter.
+--ende "Teil 2 folgt"  dunkelt die letzten 2,5 Sekunden ab und zeigt den Text groß in der Mitte.
 """
 import json
 import subprocess
@@ -20,10 +20,10 @@ import tempfile
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-SCHRIFT = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
-HINWEIS = "KI-generiert · fiktive Geschichte"
+SCHRIFT = "/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf"
+SCHRIFT_TITEL = "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf"
 
 
 def woerter(video: str):
@@ -48,52 +48,26 @@ def woerter(video: str):
     return liste
 
 
-def wortbild(text: str, breite: int, pfad: Path):
-    """Ein Wort: weiß, dicker schwarzer Rand, Großbuchstaben, an die Breite angepasst."""
-    text = text.upper()
-    groesse = int(breite * 0.085)
-    schrift = ImageFont.truetype(SCHRIFT, groesse)
-    while schrift.getlength(text) > breite * 0.86 and groesse > 20:
-        groesse -= 2
-        schrift = ImageFont.truetype(SCHRIFT, groesse)
-    rand = max(4, groesse // 9)
-    box = schrift.getbbox(text, stroke_width=rand)
-    w, h = box[2] - box[0] + 8, box[3] - box[1] + 8
-    bild = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    ImageDraw.Draw(bild).text((4 - box[0], 4 - box[1]), text, font=schrift, fill="white",
-                              stroke_width=rand, stroke_fill="black")
-    bild.save(pfad)
-
-
-def hinweisbild(breite: int, pfad: Path):
-    schrift = ImageFont.truetype(SCHRIFT, int(breite * 0.026))
-    box = schrift.getbbox(HINWEIS, stroke_width=2)
-    bild = Image.new("RGBA", (box[2] - box[0] + 6, box[3] - box[1] + 6), (0, 0, 0, 0))
-    ImageDraw.Draw(bild).text((3 - box[0], 3 - box[1]), HINWEIS, font=schrift,
-                              fill=(255, 255, 255, 210), stroke_width=2, stroke_fill=(0, 0, 0, 160))
-    bild.save(pfad)
-
-
-def schild(text: str, breite: int, pfad: Path, gelb=True, anteil=0.055):
-    """Titel-Schild: gelber Kasten mit schwarzer Schrift, oder weiße Schrift mit Rand."""
+def textbild(text: str, breite: int, pfad: Path, schriftdatei: str, anteil: float, max_anteil=0.86):
+    """Weiße Schrift mit feinem Rand und weichem Schatten – ruhig, filmisch, gut lesbar."""
     groesse = int(breite * anteil)
-    schrift = ImageFont.truetype(SCHRIFT, groesse)
-    while schrift.getlength(text) > breite * 0.88 and groesse > 16:
+    schrift = ImageFont.truetype(schriftdatei, groesse)
+    while schrift.getlength(text) > breite * max_anteil and groesse > 16:
         groesse -= 2
-        schrift = ImageFont.truetype(SCHRIFT, groesse)
-    rand = 0 if gelb else max(3, groesse // 10)
+        schrift = ImageFont.truetype(schriftdatei, groesse)
+    rand = max(2, groesse // 16)
+    weich = max(4, groesse // 6)
     box = schrift.getbbox(text, stroke_width=rand)
-    pad = int(groesse * 0.35) if gelb else 4
+    pad = weich * 2
     w, h = box[2] - box[0] + 2 * pad, box[3] - box[1] + 2 * pad
-    bild = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(bild)
-    if gelb:
-        d.rounded_rectangle((0, 0, w - 1, h - 1), radius=int(groesse * 0.25), fill=(255, 214, 10, 255))
-        d.text((pad - box[0], pad - box[1]), text, font=schrift, fill="black")
-    else:
-        d.text((pad - box[0], pad - box[1]), text, font=schrift, fill="white",
-               stroke_width=rand, stroke_fill="black")
-    bild.save(pfad)
+    ox, oy = pad - box[0], pad - box[1]
+    schatten = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(schatten).text((ox, oy + groesse // 18), text, font=schrift, fill=(0, 0, 0, 200),
+                                  stroke_width=rand * 2, stroke_fill=(0, 0, 0, 200))
+    schatten = schatten.filter(ImageFilter.GaussianBlur(weich))
+    ImageDraw.Draw(schatten).text((ox, oy), text, font=schrift, fill="white",
+                                  stroke_width=rand, stroke_fill=(0, 0, 0, 230))
+    schatten.save(pfad)
 
 
 def option(name):
@@ -115,22 +89,25 @@ def main():
     print("Erkannt:", " ".join(t for _, _, t in liste))
 
     tmp = Path(tempfile.mkdtemp())
-    hinweisbild(breite, tmp / "hinweis.png")
-    eingaben = ["-i", ein, "-i", str(tmp / "hinweis.png")]
-    filter_ = [f"[0:v][1:v]overlay=(W-w)/2:H-h-{int(hoehe * 0.035)}[h0]"]
-    letzte, n = "h0", 2
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                   "-of", "csv=p=0", ein], capture_output=True, text=True).stdout)
+    ende_ab = max(0, dauer - 2.5)
+    eingaben = ["-i", ein]
+    # Am Ende leicht abdunkeln, damit der Cliffhanger-Text wirkt
+    abdunkeln = (f",drawbox=x=0:y=0:w=iw:h=ih:color=black@0.35:t=fill:enable='gte(t,{ende_ab:.2f})'"
+                 if option("--ende") else "")
+    filter_ = [f"[0:v]null{abdunkeln}[h0]"]
+    letzte, n = "h0", 1
     extras = []  # (bild, y-ausdruck, enable)
     if option("--titel"):
-        schild(option("--titel").upper(), breite, tmp / "titel.png", gelb=True, anteil=0.065)
-        extras.append(("titel.png", f"{int(hoehe * 0.11)}", None))
+        textbild(option("--titel"), breite, tmp / "titel.png", SCHRIFT_TITEL, 0.064)
+        extras.append(("titel.png", f"{int(hoehe * 0.10)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))
     if option("--zeile"):
-        schild(option("--zeile"), breite, tmp / "zeile.png", gelb=False, anteil=0.045)
-        extras.append(("zeile.png", f"{int(hoehe * 0.17)}", None))
+        textbild(option("--zeile"), breite, tmp / "zeile.png", SCHRIFT_TITEL, 0.036)
+        extras.append(("zeile.png", f"{int(hoehe * 0.145)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))
     if option("--ende"):
-        schild(option("--ende").upper(), breite, tmp / "ende.png", gelb=True, anteil=0.08)
-        extras.append(("ende.png", "(H-h)/2-H*0.12", f"gte(t,{max(0, dauer - 2.5):.2f})"))
+        textbild(option("--ende"), breite, tmp / "ende.png", SCHRIFT, 0.085)
+        extras.append(("ende.png", "(H-h)/2", f"gte(t,{ende_ab:.2f})"))
     for datei, y, en in extras:
         eingaben += ["-i", str(tmp / datei)]
         e = f":enable='{en}'" if en else ""
@@ -138,10 +115,10 @@ def main():
         letzte, n = f"x{n}", n + 1
     filter_.append(f"[{letzte}]null[v0]")
     for i, (start, ende, text) in enumerate(liste):
-        wortbild(text, breite, tmp / f"w{i}.png")
+        textbild(text, breite, tmp / f"w{i}.png", SCHRIFT, 0.088)
         eingaben += ["-i", str(tmp / f"w{i}.png")]
-        filter_.append(f"[v{i}][{i + n}:v]overlay=(W-w)/2:H*0.62-h/2:"
-                       f"enable='between(t,{start:.3f},{ende:.3f})'[v{i + 1}]")
+        filter_.append(f"[v{i}][{i + n}:v]overlay=(W-w)/2:H*0.66-h/2:"
+                       f"enable='between(t,{start:.3f},{min(ende, ende_ab if option('--ende') else ende):.3f})'[v{i + 1}]")
     befehl = ["ffmpeg", "-v", "error", "-y", *eingaben, "-filter_complex", ";".join(filter_),
               "-map", f"[v{len(liste)}]", "-map", "0:a?", "-c:v", "libx264", "-crf", "18",
               "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
