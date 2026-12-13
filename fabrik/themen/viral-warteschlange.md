@@ -174,3 +174,20 @@ Umsetzung bei uns:
 - Teile werden 90 s lang (3 Clips à 30 s), jeder Clip mit 6 Einstellungen à ~5 s.
 - Die Saftpresse passt genau in dieses Format (Obst-Drama) und kommt als Nächstes.
 - Untertitel bleiben (viele schauen ohne Ton), aber klein und unten.
+
+## Neues Vorbild 13.12. (60 s, OHNE Sprache)
+Bananen-Koch macht Sushi → Aubergine im Gefängnis wird davon krank → sieht Banane im TV mit Preis
+→ gräbt Tunnel → Rache, wohnt am Ende in der Villa der Banane. Kein einziges Wort, nur Musik.
+~24 Einstellungen à 2,5 s. Funktioniert weltweit (keine Sprachgrenze), Karma/Rache-Bogen.
+Umsetzung: Format „Stumme Obst-Geschichte“ = 2 Clips à 30 s, je 12 Einstellungen, nur Musik und
+Geräusche, keine Untertitel nötig. Schneller fertig als der 8-min-Film → kommt zuerst.
+
+### Stumm 1 – Der Melonen-Fischer (eigene Idee)
+Clip 1: kleine Wassermelone, Fischer im Ruderboot, Morgendämmerung. Fängt einen goldenen Fisch.
+Reiche Ananas mit Goldkette auf Jacht lacht, reißt ihm den Fisch weg, stößt das Boot um. Melone
+treibt nachts im Sturm, wird an eine Insel gespült. Findet eine alte Schatzkiste im Sand. Öffnet sie:
+Gold. Grinst.
+Clip 2: Melone kommt im Anzug mit eigener Riesenjacht in den Hafen. Ananas ist pleite, schrubbt
+Decks. Melone kauft die Jacht der Ananas. Ananas schrubbt jetzt Melones Deck. Melone wirft ihm
+freundlich den goldenen Fisch zurück – Ananas fängt ihn, Fisch springt ins Meer. Melone lacht,
+Sonnenuntergang.
