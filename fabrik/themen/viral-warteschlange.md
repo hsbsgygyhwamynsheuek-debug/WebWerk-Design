@@ -253,3 +253,23 @@ Zuschauer wollen beide sehen. Gilt für uns:
 - Mist-Horst Teil 2: „Ich bin Horst. Ich zahle mit Kleingeld, weil…“ (Horst ist eigentlich nett,
   sammelt Kleingeld für seine Enkelin, hält der genervten Person am Ende die Tür auf).
 - Auch möglich: Melonen-Fischer aus Sicht der Ananas, Hausmeister aus Sicht des Chefs.
+
+## Vorbild 13.12. (67 s, Jugend-Soap „Angelo“, Pixar-Stil, Berlin bei Nacht)
+Format: Teenager-Alltag in Jugendsprache („Bruder“, „Digga“, „was geht“), echte Stadtkulisse
+(Fernsehturm, Alexanderplatz), 6 Figuren, Szenenwechsel alle 3–6 s, Einzelwort-Untertitel,
+Telefonat als Wendepunkt, Cliffhanger („Ich ruf jetzt meine Cousins an“ – „Wir kommen“).
+Spricht genau unsere Zielgruppe (13–18) an. NICHT übernehmen: Markenlogos (Nike, Mercedes),
+Bedrohung/Bandenkram als Höhepunkt. Wir drehen die Eskalation ins Lustige.
+
+### Eigene Serie: „Kiez-Soap Jena“ – Folge 1: Das Date (60 s, 2 Clips, Pixar-Stil)
+Figuren: MO, 15, braune Wuschellocken, rotbraune Trainingsjacke ohne Logo, Bauchtasche.
+ELI, sein bester Freund, schwarze Weste, Cap. LINA, pinke Haare, weißes Shirt.
+KEVIN + zwei Kumpels aus der Parallelklasse. Kulisse: Jena bei Nacht, JenTower, nasse Straßen.
+Clip 1: WG-Party. Mo: „Eli, Bruder, ich hatte gestern ein Date mit Lina.“ Eli: „Was? Echt jetzt?“
+Mo: „Ich fühl mich wie der König von Jena.“ Nachts am JenTower ruft er Lina an. Lina: „Sorry Mo,
+morgen kann ich nicht… da treff ich Kevin.“ Mo: „KEVIN?!“ Er dreht sich um – Kevin und zwei
+Kumpels stehen hinter ihm: „Suchst du mich?“
+Clip 2: Mo: „Wartet ab. Ich ruf jetzt Verstärkung.“ Die drei lachen. Scheinwerfer, ein Auto
+bremst. Raus steigt – Mos Mama im Bademantel: „MO! Es ist zehn Uhr! Ab nach Hause!“ Alle
+erstarren. Beifahrertür: Kevins Mama: „Und du, Kevin, auch!“ Beide trotten hinter ihren Müttern
+her. Lina am Handy, lacht. Karte: „Folge 2: Elternabend“.
