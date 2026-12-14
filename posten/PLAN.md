@@ -1,5 +1,8 @@
 # TikTok-Postingplan
 
+**Der aktuelle Plan mit Videos und Texten steht in der Posting-Zentrale:** https://claude.ai/artifact/P2EsD9a5cPnuqdJ3YyySYj
+Diese Datei hier ist nur das Archiv.
+
 Regel: 2–3 Videos pro Tag, 16–21 Uhr. Teil 2 frühestens am nächsten Tag.
 Bei JEDEM Video: Weitere Optionen → „KI-generierte Inhalte“ AN.
 
