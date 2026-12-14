@@ -17,3 +17,4 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 10 | melonen-fischer-teil1.mp4 | Der reiche Typ klaute ihm seinen goldenen Fisch und warf ihn ins Meer… er hatte keine Ahnung, was die Melone auf der Insel findet 🍉💰 Teil 1 #fyp #fürdich #kianimation #karma #melone |
 | 11 | melonen-fischer-teil2.mp4 | Teil 2: Er kam mit einer goldenen Jacht zurück… und der reiche Typ musste plötzlich SEIN Deck schrubben 🍉😎 Wer hat das verdient? 👇 #fyp #fürdich #kianimation #karma #melone |
 | 12 | leni-teil1.mp4 | Sie ist 2 und backt zum ersten Mal Plätzchen für den Nikolaus… „Des is a Stern. A müder Stern.“ 🥹⭐ Teil 1 #fyp #fürdich #kianimation #weihnachten #plätzchen |
+| 13 | leni-teil2.mp4 | Sie stellte dem Nikolaus Plätzchen ans Fenster… am Morgen lag da nur noch ein roter Handschuh 🧤✨ „Er war da.“ Teil 2 #fyp #fürdich #kianimation #weihnachten #nikolaus |
