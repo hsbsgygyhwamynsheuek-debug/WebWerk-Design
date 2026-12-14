@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//WebWerk//TikTok Plan//DE
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:tiktok-tag14@webwerk
+DTSTAMP:20261214T120000Z
+DTSTART:20261214T173000Z
+DTEND:20261214T174500Z
+SUMMARY:TikTok posten: kiez-soap-teil1.mp4
+DESCRIPTION:Video: kiez-soap-teil1.mp4\n\nBeschreibung kopieren:\nEr hatt
+ e ein Date mit ihr und fühlte sich wie der König von Jena… bis sie 
+ „Kevin“ sagte 💀 Teil 1 #fyp #fürdich #kianimation #jena #schule\
+ n\nNicht vergessen: Weitere Optionen → KI-generierte Inhalte AN
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jetzt posten: kiez-soap-teil1.mp4
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 15 Minuten TikTok posten
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tiktok-tag15@webwerk
+DTSTAMP:20261214T120000Z
+DTSTART:20261215T173000Z
+DTEND:20261215T174500Z
+SUMMARY:TikTok posten: kiez-soap-teil2.mp4
+DESCRIPTION:Video: kiez-soap-teil2.mp4\n\nBeschreibung kopieren:\n„Wart
+ et ab. Ich ruf Verstärkung.“ Die Verstärkung kam… im Bademantel 
+ 💀😭 Teil 2 #fyp #fürdich #kianimation #jena #mama\n\nNicht vergess
+ en: Weitere Optionen → KI-generierte Inhalte AN
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jetzt posten: kiez-soap-teil2.mp4
+TRIGGER:PT0M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 15 Minuten TikTok posten
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
