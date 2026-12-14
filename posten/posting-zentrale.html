@@ -1,0 +1,185 @@
+<title>Posting-Zentrale</title>
+<meta name="claude:search" content="Ein Sendeplan für Kurzvideos: Für jeden Tag steht da, wann welches Video gepostet wird, mit Knopf zum Speichern des Videos und zum Kopieren der Beschreibung. Oben zeigt ein Filmstreifen, wie viele Tage Vorlauf fertig sind. Wie eine Programmzeitschrift oder ein Redaktionsplan.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: ein Arbeitswerkzeug für einen Creator
+   IDEA Sendeplan einer Programmzeitschrift: große hängende Uhrzeiten, Tage als Abschnitte
+   PICTURE Filmstreifen „Vorlauf": je fertiges, ungepostetes Video ein gefülltes Bild, Ziel 2 Tage markiert
+   COLOUR weiß, schwarz, Signalrot #e4002b, ein Grau; Nacht #0e0e0e
+   TYPE Archivo breit 800 für Zeiten und Titel, Archivo für Text
+   LAYOUT Laptop: Titel + Vorlauf-Zahl oben, Filmstreifen volle Breite, darunter Sendeplan. Handy: gleich, gestapelt */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--red:light-dark(#e4002b,#ff4b5c);--grey:light-dark(#6b6b6b,#a3a3a3);--line:light-dark(#111,#f2f2f2);--soft:light-dark(#f3f3f3,#1b1b1b);--done:light-dark(#b9b9b9,#4a4a4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(22px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+header .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:end;border-top:8px solid var(--line);padding-top:16px}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1.02;letter-spacing:-.02em;margin:0}
+.sub{color:var(--grey);margin:8px 0 0}
+.lead{text-align:right}
+.lead b{display:block;font-stretch:112%;font-weight:800;font-size:clamp(56px,10vw,88px);line-height:.9;color:var(--red);font-variant-numeric:tabular-nums}
+.lead span{color:var(--grey);font-size:14px}
+.strip{margin-top:22px;background:var(--line);padding:14px 10px;border-radius:4px;position:relative}
+.strip::before,.strip::after{content:"";position:absolute;left:10px;right:10px;height:6px;background:repeating-linear-gradient(90deg,var(--bg) 0 8px,transparent 8px 20px)}
+.strip::before{top:4px}.strip::after{bottom:4px}
+.frames{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.fr{aspect-ratio:9/12;border-radius:2px;background:color-mix(in srgb,var(--bg) 18%,var(--line));display:flex;align-items:end;padding:6px;font-size:13px;line-height:1.2;color:var(--bg);position:relative}
+.fr.ok{background:var(--red);color:#fff}
+.fr.goal::after{content:"Ziel";position:absolute;top:-1px;right:-1px;background:var(--bg);color:var(--ink);font-size:12px;padding:1px 5px;border-radius:0 2px 0 4px}
+.legend{margin:10px 0 0;color:var(--grey);font-size:14px}
+.msg{margin:14px 0 0;padding:12px 14px;border-left:4px solid var(--red);background:var(--soft)}
+.day{margin-top:28px}
+.day h2{font-stretch:112%;font-weight:800;font-size:22px;margin:0;padding-bottom:6px;border-bottom:2px solid var(--line)}
+.day h2 small{font-weight:400;color:var(--grey);font-size:15px;margin-left:8px;font-stretch:100%}
+.slot{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 20%,transparent)}
+.time{font-stretch:112%;font-weight:800;font-size:30px;line-height:1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.slot.now .time{color:var(--red)}
+.slot.posted .time,.slot.posted .ttl{color:var(--done)}
+.slot.posted .ttl{text-decoration:line-through}
+.ttl{font-weight:700;font-size:18px;margin:0}
+.cap{margin:6px 0 10px;padding:10px 12px;background:var(--soft);border-radius:4px;font-size:15px;overflow-wrap:anywhere}
+.slot.posted .cap,.slot.posted .acts .b{display:none}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.b{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border-radius:4px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.b.main{background:var(--line);color:var(--bg)}
+.b:hover{border-color:var(--red)}
+.b:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.b:active{transform:translateY(1px)}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:15px;min-height:44px;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--red)}
+.wait{color:var(--grey);font-size:15px;margin:4px 0 0}
+.note{font-size:14px;color:var(--grey);margin:2px 0 0}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:18px 28px;border-top:8px solid var(--line);padding-top:16px}
+.how h3{margin:0 0 4px;font-size:17px}
+.how p{margin:0;color:var(--grey);font-size:15px}
+.empty{padding:28px 0;color:var(--grey)}
+@media(max-width:600px){header .top{grid-template-columns:1fr}.lead{text-align:left}.frames{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.fr{font-size:11px;padding:4px}.time{font-size:24px}.slot{grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px}}
+@media(prefers-reduced-motion:no-preference){.fr.ok{transition:background .3s}}
+</style>
+
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>Posting-Zentrale</h1>
+      <p class="sub">Wann welches Video rausgeht, mit Beschreibung zum Kopieren.</p>
+    </div>
+    <div class="lead"><b id="days">–</b><span id="daysLbl">Tage Vorlauf</span></div>
+  </div>
+  <div class="wrap">
+    <div class="strip" aria-label="Vorlauf: fertige Videos"><div class="frames" id="frames"></div></div>
+    <p class="legend">Jedes rote Bild ist ein fertiges Video, das noch nicht gepostet ist. Ziel sind 4 Videos, also 2 Tage bei 2 Videos pro Tag.</p>
+    <p class="msg" id="msg" hidden></p>
+  </div>
+</header>
+
+<main class="band" style="padding-top:0">
+  <div class="wrap" id="plan"><p class="empty" id="loading">Plan wird geladen …</p></div>
+</main>
+
+<section class="band">
+  <div class="wrap how">
+    <div><h3>1. Erinnerung kommt</h3><p>Dein iPhone-Kalender meldet sich 15 Minuten vorher. Dazu schreibt dir Claude im Chat.</p></div>
+    <div><h3>2. Video speichern</h3><p>„Video speichern" tippen. Klappt das nicht: „Video öffnen", dann Teilen-Symbol und „Video sichern".</p></div>
+    <div><h3>3. Posten</h3><p>In TikTok das Video wählen, Beschreibung einfügen, unter „Weitere Optionen" „KI-generierte Inhalte" einschalten.</p></div>
+    <div><h3>4. Abhaken</h3><p>„Gepostet" ankreuzen. Claude sieht das und macht rechtzeitig Nachschub.</p></div>
+  </div>
+</section>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WD = ['So','Mo','Di','Mi','Do','Fr','Sa'];
+const MON = ['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.','Sep.','Okt.','Nov.','Dez.'];
+const today = () => { const d = new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+const dayName = iso => { const [y,m,d] = iso.split('-').map(Number); const dt = new Date(y,m-1,d); const t = today(); const tm = new Date(); tm.setDate(tm.getDate()+1);
+  const tmIso = tm.getFullYear()+'-'+String(tm.getMonth()+1).padStart(2,'0')+'-'+String(tm.getDate()).padStart(2,'0');
+  const rel = iso === t ? 'Heute' : iso === tmIso ? 'Morgen' : WD[dt.getDay()];
+  return [rel, d+'. '+MON[m-1]]; };
+let rows = [], db = null, dl = null;
+
+function render(){
+  const t = today();
+  const open = rows.filter(r => !r.posted && r.file);
+  const n = open.length;
+  $('#days').textContent = (n/2).toLocaleString('de-DE');
+  $('#daysLbl').textContent = (n/2 === 1 ? 'Tag' : 'Tage') + ' Vorlauf · ' + n + ' Video' + (n === 1 ? '' : 's') + ' fertig';
+  $('#frames').innerHTML = Array.from({length:6}, (_, i) => {
+    const r = open[i];
+    return '<div class="fr' + (r ? ' ok' : '') + (i === 3 ? ' goal' : '') + '">' + (r ? esc(r.short || r.title) : '') + '</div>';
+  }).join('');
+  const msg = $('#msg');
+  msg.hidden = n >= 4;
+  msg.textContent = n >= 4 ? '' : 'Noch nicht genug Vorlauf. Claude produziert gerade Nachschub. Fehlende Plätze stehen unten als „in Arbeit".';
+  const groups = {};
+  rows.filter(r => r.date >= t || !r.posted).forEach(r => (groups[r.date] ||= []).push(r));
+  const days = Object.keys(groups).sort();
+  if (!days.length) { $('#plan').innerHTML = '<p class="empty">Gerade ist nichts geplant. Claude trägt die nächsten Videos ein, sobald sie fertig sind.</p>'; return; }
+  const nowMin = new Date().getHours()*60 + new Date().getMinutes();
+  let nextMarked = false;
+  $('#plan').innerHTML = days.map(d => {
+    const [rel, date] = dayName(d);
+    return '<section class="day"><h2>' + esc(rel) + '<small>' + esc(date) + '</small></h2>' + groups[d].sort((a,b) => a.time.localeCompare(b.time)).map(r => {
+      const [h,m] = r.time.split(':').map(Number);
+      const isNext = !nextMarked && !r.posted && (d > t || (d === t && h*60+m >= nowMin - 60));
+      if (isNext) nextMarked = true;
+      const late = !r.posted && (d < t || (d === t && h*60+m < nowMin - 60));
+      return '<article class="slot' + (r.posted ? ' posted' : '') + (isNext ? ' now' : '') + '" data-id="' + esc(r.id) + '">' +
+        '<div class="time">' + esc(r.time) + '</div><div>' +
+        '<p class="ttl">' + esc(r.title) + '</p>' +
+        (late ? '<p class="note">Verpasst? Einfach jetzt posten, dann abhaken.</p>' : '') +
+        (r.file ? '<p class="cap">' + esc(r.caption) + '</p><div class="acts">' +
+            '<button class="b main" data-act="copy">Text kopieren</button>' +
+            (dl ? '<button class="b" data-act="save">Video speichern</button>' : '') +
+            '<a class="b" href="' + esc(r.file) + '">Video öffnen</a>' +
+            '<label class="chk"><input type="checkbox" data-act="posted"' + (r.posted ? ' checked' : '') + '> Gepostet</label></div>'
+          : '<p class="wait">In Arbeit. Das Video kommt, sobald es fertig ist.</p>') +
+        '</div></article>';
+    }).join('') + '</section>';
+  }).join('');
+}
+
+$('#plan').addEventListener('click', async e => {
+  const el = e.target.closest('[data-act]'); if (!el) return;
+  const id = el.closest('.slot').dataset.id; const r = rows.find(x => x.id === id); if (!r) return;
+  if (el.dataset.act === 'copy') {
+    try { await navigator.clipboard.writeText(r.caption); el.textContent = 'Kopiert ✓'; }
+    catch { el.textContent = 'Bitte Text lange drücken'; }
+    setTimeout(() => { el.textContent = 'Text kopieren'; }, 2200);
+  }
+  if (el.dataset.act === 'save') {
+    el.textContent = 'Lädt …';
+    try {
+      const blob = await (await fetch(r.file)).blob();
+      await dl.save({filename: r.file.split('/').pop(), data: blob});
+      el.textContent = 'Gespeichert ✓';
+    } catch (err) { el.textContent = err && err.code === 'declined' ? 'Video speichern' : '„Video öffnen" nutzen'; }
+  }
+});
+$('#plan').addEventListener('change', async e => {
+  const el = e.target; if (el.dataset.act !== 'posted' || !db) return;
+  const id = el.closest('.slot').dataset.id;
+  const r = rows.find(x => x.id === id); const want = el.checked; const before = r ? r.posted : !want;
+  if (r) { r.posted = want; render(); }
+  try { await db.collection('slots').doc(id).update({posted: want, postedAt: want ? new Date().toISOString() : null}); }
+  catch { if (r) { r.posted = before; render(); } alertRow(id); }
+});
+function alertRow(id){ const m = $('#msg'); m.hidden = false; m.textContent = 'Abhaken hat nicht geklappt. Bitte später noch einmal.'; }
+
+const timer = setTimeout(() => { const l = $('#loading'); if (l) l.textContent = 'Der Plan lädt gerade nicht. Seite später neu öffnen.'; }, 10000);
+(async () => {
+  if (!window.claude || !window.claude.use) { clearTimeout(timer); $('#loading').textContent = 'Bitte die Seite in Claude öffnen, dann erscheint der Plan.'; return; }
+  try { dl = await claude.use('downloads'); } catch { dl = null; }
+  db = await claude.use('db');
+  if (!db) { clearTimeout(timer); $('#loading').textContent = 'Bitte bei Claude anmelden, dann erscheint der Plan.'; return; }
+  db.collection('slots').onSnapshot(snap => {
+    clearTimeout(timer);
+    rows = snap.docs.map(s => ({id: s.id, ...s.data()}));
+    render();
+  }, () => { clearTimeout(timer); $('#loading') && ($('#loading').textContent = 'Der Plan lädt gerade nicht. Seite später neu öffnen.'); });
+})();
+}
+</script>

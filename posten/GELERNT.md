@@ -1,0 +1,14 @@
+# Gelernt – vor jeder Auslieferung prüfen
+
+1. **Selbst testen, bevor Richard es sieht.** Seiten bei 390 px, 720 px und 1100 px
+   im hellen und dunklen Modus ansehen. (14.12.: Filmstreifen war bei 720 px gequetscht,
+   weil eine CSS-Regel beide Header-Blöcke traf.)
+2. **Datums-Logik mit alten Einträgen testen.** (14.12.: Ein verpasster Eintrag von
+   gestern wurde rot als „nächster" markiert.)
+3. **Klicks sofort sichtbar machen**, nicht erst auf den Server warten. (14.12.: Häkchen
+   „Gepostet" änderte die Anzeige nicht sofort.)
+4. **Nur sagen, was wirklich geht.** Push aufs Handy ist nicht garantiert, der
+   iPhone-Kalender schon.
+5. **Nichts ungefragt anheften, buchen oder posten.**
+6. **Teil 1 und Teil 2 nie am selben Abend.**
+7. **Untertitel nur mit Wörtern, die wirklich gesprochen werden.**
