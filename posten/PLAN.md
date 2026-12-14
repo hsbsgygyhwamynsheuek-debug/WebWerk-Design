@@ -29,3 +29,23 @@ Bei JEDEM Video: Weitere Optionen → „KI-generierte Inhalte“ AN.
 | folgt | mist-horst-teil1.mp4 | kommt, sobald fertig | in Arbeit |
 
 Videos liegen in `fabrik/fertig/`.
+
+## Aufrufe (Stand 14.12., 13:19)
+
+| Video | Aufrufe |
+|---|---|
+| Papas Werkstatt T2 („Was der Sohn 20 Jahre später sagt“) | 669 |
+| Claude-Banner | 650 |
+| Papas Werkstatt T1 („Er hatte kein Geld für ein Geschenk“) | 636 |
+| Seefee | 635 |
+| Melonen-Fischer T2 | 625 |
+| Tomate / Pommes | 610 |
+| Junge mit Fässern | 609 |
+| Melonen-Fischer T1 | 608 |
+| Kalle Knolle Folge 1 T2 | 607 |
+| Bowlingkugel im Anzug | 603 |
+| Hausmeister (Mopp) | 591 |
+| Zwei Jungs auf der Bank | 588 |
+| Leni T1 + T2 | 0 (gerade gepostet) |
+
+Alle Videos landen bei etwa 600 Aufrufen. Das ist TikToks erste Testgruppe. Bisher hat keins den Sprung darüber geschafft.
