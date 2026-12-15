@@ -12,3 +12,4 @@
 5. **Nichts ungefragt anheften, buchen oder posten.**
 6. **Teil 1 und Teil 2 nie am selben Abend.**
 7. **Untertitel nur mit Wörtern, die wirklich gesprochen werden.**
+8. Korrekturen gelten für jedes Vorkommen eines Wortes: nie kleine Füllwörter wie "die" ersetzen (ergab "dass Die Konkurrenz"). Nach jeder Korrektur die Zeile "Erkannt:" lesen.

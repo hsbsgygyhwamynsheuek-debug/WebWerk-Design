@@ -273,3 +273,12 @@ Clip 2: Mo: „Wartet ab. Ich ruf jetzt Verstärkung.“ Die drei lachen. Schein
 bremst. Raus steigt – Mos Mama im Bademantel: „MO! Es ist zehn Uhr! Ab nach Hause!“ Alle
 erstarren. Beifahrertür: Kevins Mama: „Und du, Kevin, auch!“ Beide trotten hinter ihren Müttern
 her. Lina am Handy, lacht. Karte: „Folge 2: Elternabend“.
+
+### Eigene Idee: „Das letzte Stück Pizza“ (60 s, 2 Clips, Erzählerstimme, Low-Poly-3D)
+Familie am Tisch, ein Stück Pizza bleibt übrig. Erzähler in 2. Person, schnell und trocken.
+Clip 1: Versuch 1: du greifst – Papa: „Das ist meins, ich hab bezahlt.“ Versuch 2: du lenkst ab
+(„Guck mal, ein Vogel!“) – Oma hält das Stück schon fest. Versuch 3: du leckst drauf – die Schwester
+leckt auch drauf. Endstand: alle starren sich an. „Teil 2 folgt“.
+Clip 2: Nacht, alle schleichen einzeln in die Küche, treffen sich im Dunkeln vor dem Teller.
+Licht an: der Teller ist leer. Der Hund liegt satt im Körbchen und rülpst. Pointe.
+Warum viral: jeder kennt's, Familienrollen, Steigerung, Tier-Pointe. Keine Marken.
