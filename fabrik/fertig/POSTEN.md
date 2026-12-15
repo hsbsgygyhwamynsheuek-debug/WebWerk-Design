@@ -22,3 +22,4 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 15 | kiez-soap-teil2.mp4 | „Wartet ab. Ich ruf Verstärkung.“ Die Verstärkung kam… im Bademantel 💀😭 Teil 2 #fyp #fürdich #kianimation #jena #mama |
 | 16 | mist-horst-teil1.mp4 | Du willst nur Milch kaufen. Vor dir: Horst. Immer Horst. 🥛😤 Teil 1 #fyp #fürdich #kianimation #supermarkt #horst |
 | 17 | mist-horst-teil2.mp4 | Er hat einen eigenen Laden aufgemacht. Erster Kunde: HORST. Jahre später… 💀🪙 Teil 2 #fyp #fürdich #kianimation #supermarkt #horst |
+| 18 | chili-charly-teil1.mp4 | Ihm ist immer heiß. Immer. 🌶️💦 Dann sieht er: eine Million für den, der minus 30 Grad am längsten aushält… Teil 1 #fyp #fürdich #kianimation #chili #challenge |
