@@ -24,3 +24,4 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 17 | mist-horst-teil2.mp4 | Er hat einen eigenen Laden aufgemacht. Erster Kunde: HORST. Jahre später… 💀🪙 Teil 2 #fyp #fürdich #kianimation #supermarkt #horst |
 | 18 | chili-charly-teil1.mp4 | Ihm ist immer heiß. Immer. 🌶️💦 Dann sieht er: eine Million für den, der minus 30 Grad am längsten aushält… Teil 1 #fyp #fürdich #kianimation #chili #challenge |
 | 19 | chili-charly-teil2.mp4 | Minus 30 Grad. Die Eis-Profis frieren. Charly: „Endlich schön kühl.“ 🌶️🧊 Problem: Er ist so heiß, dass die Konkurrenz schmilzt 💀 Teil 2 #fyp #fürdich #kianimation #chili #challenge |
+| 20 | pizza-teil1.mp4 | Ein Stück Pizza. Vier Leute. 🍕👀 Papa: „Das ist meins, ich hab bezahlt.“ Versuch drei geht schief… Teil 1 #fyp #fürdich #kianimation #familie #pizza |
