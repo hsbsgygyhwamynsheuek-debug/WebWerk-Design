@@ -30,3 +30,44 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 23 | 970-v12-hausaufgaben.mp4 | POV: Die 970 will deine Hausaufgaben sehen 😳📓 Was sagst du jetzt? 👇 #fyp #fürdich #kianimation #schule #hausaufgaben |
 | 24 | 970-v13-handys.mp4 | Lehrer: „Alle Handys auf den Tisch.“ 📱😱 Die 970: „Ich hab zwei Handys.“ Wer ist so in deiner Klasse? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
 | 25 | 970-v14-witz.mp4 | Die 970 hat noch nie gelacht. Bis heute 🥔😶 Dein bester Schulwitz? Rein damit 👇 #fyp #fürdich #kianimation #schule #witz |
+
+## 22.12.2026 – 08.01.2027 (jeden Tag 18:30 und 20:30)
+
+| Nr | Datei | Datum | Titel zum Kopieren |
+|---|---|---|---|
+| 26 | 970-v15-letzter-tag.mp4 | 22.12. 18:30 | Letzter Schultag vor den Ferien: 🥔 Wie viele Tage noch bis Ferien? 👇 #fyp #fürdich #kianimation #schule #ferien |
+| 27 | 970-v16-abschreiben.mp4 | 22.12. 20:30 | POV: Du schreibst bei der 970 ab. 🥔 Hättest du weitergemacht? Ehrlich 👇 #fyp #fürdich #kianimation #schule |
+| 28 | 970-v17-ferientage.mp4 | 23.12. 18:30 | Stopp. So viele Tage Ferien hast du noch. 🥔 Wie viele hast du noch? Schreib's 👇 #fyp #fürdich #kianimation #schule #ferien |
+| 29 | 970-v18-zeugnis.mp4 | 23.12. 20:30 | Wenn die Zeugnisse kommen: Ihre Zahlen: 🥔 Was steht auf deinem Zeugnis? Sei ehrlich 👇 #fyp #fürdich #kianimation #schule #zeugnis |
+| 30 | 970-v19-geschenk.mp4 | 24.12. 18:30 | Die 970 hat noch nie ein Geschenk bekommen. Bis heute. 🥔 Was schenkst du deinem besten Freund? 👇 #fyp #fürdich #kianimation #schule #weihnachten |
+| 31 | 970-v20-hallo.mp4 | 24.12. 20:30 | Die 970 kennt deinen Namen. Du kennst seinen nicht. 🥔 Wie heißt die 970 wirklich? Rate mal 👇 #fyp #fürdich #kianimation #schule |
+| 32 | 970-v21-geheimnis.mp4 | 25.12. 18:30 | Das Geheimnis der 970: 🥔 Was ist sein Geheimnis? Theorien 👇 #fyp #fürdich #kianimation #schule #geheimnis |
+| 33 | 970-v22-pudding.mp4 | 25.12. 20:30 | Wenn es heute Pudding gibt: 🥔 Was gibt's bei euch nie genug? 👇 #fyp #fürdich #kianimation #schule #mensa |
+| 34 | 970-v23-neue-kekse.mp4 | 26.12. 18:30 | Der Neue ist zurück. Die 970 wartet schon. 🥔 Team 970 oder Team Neu? 👇 #fyp #fürdich #kianimation #schule |
+| 35 | 970-v24-handy.mp4 | 26.12. 20:30 | POV: Dein Handy klingelt im Unterricht. 🥔 Was ist dir Peinlichstes passiert? 👇 #fyp #fürdich #kianimation #schule |
+| 36 | 970-v25-spontantest.mp4 | 27.12. 18:30 | Lehrer: Wir schreiben spontan einen Test. Ihre Zahlen: 🥔 Wer ist bei euch immer bereit? Markier ihn 👇 #fyp #fürdich #kianimation #schule #test |
+| 37 | 970-v26-mathe.mp4 | 27.12. 20:30 | Die 970 hat noch nie geholfen. Bis heute. 🥔 Welches Fach kannst du gar nicht? 👇 #fyp #fürdich #kianimation #schule #mathe |
+| 38 | 970-v27-letzte-stunde.mp4 | 28.12. 18:30 | Nach der letzten Stunde: 🥔 Was hat sie vergessen? Rate 👇 #fyp #fürdich #kianimation #schule #gruselig |
+| 39 | 970-v28-woche.mp4 | 28.12. 20:30 | Montag. Dienstag. Mittwoch. Donnerstag… 🥔 Welcher Tag ist der schlimmste? 👇 #fyp #fürdich #kianimation #schule |
+| 40 | 970-v29-lehrer-krank.mp4 | 29.12. 18:30 | Der Lehrer ist krank. Die 970 übernimmt. 🥔 Wer wäre bei euch der Lehrer? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
+| 41 | 970-v30-salat.mp4 | 29.12. 20:30 | Wenn es nur noch Salat gibt: 🥔 Lieblingsessen in der Mensa? 👇 #fyp #fürdich #kianimation #schule #mensa |
+| 42 | 970-v31-sitznachbar.mp4 | 30.12. 18:30 | POV: Die 970 ist dein neuer Sitznachbar. 🥔 Wer ist dein Sitznachbar? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
+| 43 | 970-v32-armdruecken.mp4 | 30.12. 20:30 | Der Neue fordert die 970 heraus. Armdrücken. 🥔 Wer gewinnt? 970 oder Neu? 👇 #fyp #fürdich #kianimation #schule #challenge |
+| 44 | 970-v33-silvester.mp4 | 31.12. 18:30 | Die 970 an Silvester. Punkt Mitternacht. 🥔 Was ist dein Vorsatz für 2027? 👇 #fyp #fürdich #kianimation #schule #silvester |
+| 45 | 970-v34-schnee.mp4 | 31.12. 20:30 | Die 970 hasst Schnee. Eigentlich. 🥔 Schneemann oder Schneeball? 👇 #fyp #fürdich #kianimation #schule #winter |
+| 46 | 970-v35-zahl-2027.mp4 | 01.01. 18:30 | Stopp. Das ist deine Zahl für 2027. 🥔 Welche Zahl hast du? Schreib sie 👇 #fyp #fürdich #kianimation #schule #neujahr |
+| 47 | 970-v36-eltern.mp4 | 01.01. 20:30 | Lehrer: Ich rufe heute eure Eltern an. Ihre Zahlen: 🥔 Wer hätte bei euch am meisten Angst? Ehrlich 👇 #fyp #fürdich #kianimation #schule |
+| 48 | 970-v37-bei-null.mp4 | 02.01. 18:30 | Was passiert bei 0? 🥔 Was passiert bei 0? Deine Theorie 👇 #fyp #fürdich #kianimation #schule #geheimnis |
+| 49 | 970-v38-geburtstag.mp4 | 02.01. 20:30 | Wenn die 970 Geburtstag hat: 🥔 Wann hast du Geburtstag? 👇 #fyp #fürdich #kianimation #schule #geburtstag |
+| 50 | 970-v39-test-zurueck.mp4 | 03.01. 18:30 | POV: Die 970 gibt dir den Test zurück. 🥔 Beste Note dieses Jahr? 👇 #fyp #fürdich #kianimation #schule |
+| 51 | 970-v40-nachricht.mp4 | 03.01. 20:30 | Die 970 hat dir geschrieben. Um drei Uhr nachts. 🥔 Was antwortest du ihm? 👇 #fyp #fürdich #kianimation #schule |
+| 52 | 970-v41-erster-tag.mp4 | 04.01. 18:30 | Erster Schultag 2027. Die 970 ist schon da. 🥔 Wie war dein erster Tag? 👇 #fyp #fürdich #kianimation #schule |
+| 53 | 970-v42-freunde.mp4 | 07.01. 20:30 | Die 970 und der Neue. Jetzt Freunde? 🥔 Wer ist dein bester Schulfreund? Markier ihn 👇 #fyp #fürdich #kianimation #schule #freunde |
+| 54 | 970-v43-referat.mp4 | 05.01. 18:30 | Lehrer: Wer hält heute das Referat? Ihre Zahlen: 🥔 Wer meldet sich bei euch immer? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
+| 55 | 970-v44-entschuldigung.mp4 | 05.01. 20:30 | Die 970 hat sich noch nie entschuldigt. Bis heute. 🥔 Wer schuldet dir noch was? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
+| 56 | 970-v45-aufpassen.mp4 | 06.01. 18:30 | Die 970 geht immer als Letzter. 🥔 Worauf passt er auf? Theorien 👇 #fyp #fürdich #kianimation #schule #gruselig |
+| 57 | 970-v46-pommes.mp4 | 06.01. 20:30 | Wenn es Pommes gibt: 🥔 Pommes oder Pizza? 👇 #fyp #fürdich #kianimation #schule #mensa |
+| 58 | 970-v47-zu-spaet.mp4 | 07.01. 18:30 | POV: Du kommst zu spät. Die 970 sieht es. 🥔 Wer kommt bei euch immer zu spät? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
+| 59 | 970-v48-montagslaune.mp4 | 04.01. 20:30 | Stopp. Das ist deine Montagslaune. 🥔 Welche Zahl hast du heute? 👇 #fyp #fürdich #kianimation #schule #montag |
+| 60 | 970-v49-klassenfahrt.mp4 | 08.01. 18:30 | Lehrer: Wir fahren auf Klassenfahrt. Ihre Zahlen: 🥔 Mit wem teilst du dein Zimmer? 👇 #fyp #fürdich #kianimation #schule #klassenfahrt |
+| 61 | 970-v50-pausenbrot.mp4 | 08.01. 20:30 | Die 970 teilt nie. Fast nie. 🥔 Mit wem teilst du dein Pausenbrot? 👇 #fyp #fürdich #kianimation #schule |

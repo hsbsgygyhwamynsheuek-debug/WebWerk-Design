@@ -54,8 +54,10 @@ for s in SPEC['shots']:
     r = s.get('rede')
     if r:
         datei,d,env = stimme(r['w'], r['t'])
-        n = max(n, math.ceil((VOR+d+NACH)/BEAT))
-        reden.append(dict(a=round(a+VOR,4), d=round(d,3), w=r['w'], t=r['t'],
+        # Beim Drop-Knall erst nach dem Knall sprechen, sonst geht der Satz unter
+        vor = 0.60 if s.get('mark')=='drop' else VOR
+        n = max(n, math.ceil((vor+d+NACH)/BEAT))
+        reden.append(dict(a=round(a+vor,4), d=round(d,3), w=r['w'], t=r['t'],
                           datei=datei, env=env, hall=r.get('hall',False)))
     sh = {k:v for k,v in s.items() if k not in ('rede','min','mark')}
     sh.update(a=a, b=round((tb+n)*BEAT,4)); shots.append(sh)
