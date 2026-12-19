@@ -87,6 +87,7 @@ def main():
     liste = woerter(ein)
     for eintrag in liste:
         eintrag[2] = korrektur.get(eintrag[2], eintrag[2])
+    liste = [e for e in liste if e[2]]  # leere Korrektur = Wort weglassen
     print("Erkannt:", " ".join(t for _, _, t in liste))
 
     tmp = Path(tempfile.mkdtemp())
