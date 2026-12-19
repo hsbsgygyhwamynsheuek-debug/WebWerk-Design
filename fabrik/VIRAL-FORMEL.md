@@ -33,3 +33,15 @@ Behinderung). Hässlichkeit nur als Märchen-Element (Maske, Fluch), nicht als W
     3–5 Hashtags (#fyp #fürdich #kianimation #geschichte + Thema).
 13. **Immer „KI-generierte Inhalte“ einschalten.** Die Vorbilder tun es alle; TikTok verlangt die
     Kennzeichnung realistischer KI-Inhalte und kann ungekennzeichnete Videos entfernen.
+
+## Analyse 19.12.2026: Warum bisher nichts viral ging
+1. **Hauptgrund – Alter:** TikTok zeigt Videos von Konten unter 16 grundsätzlich nicht auf der
+   Für-dich-Seite (TikTok-Transparenzseite „Protecting teens“, Newsroom 10/2025). Dann sehen
+   die Videos fast nur Follower. Kein Video-Trick ändert das. Alter fälschen: NEIN (Verstoß
+   gegen die Nutzungsbedingungen, Konto kann gesperrt werden). Legal: mit den Eltern reden.
+2. **Mehrere Videos gleichzeitig gepostet** (15.12.: drei Videos innerhalb von 2 Minuten um
+   20:27). Sie nehmen sich gegenseitig die Zuschauer weg. Immer mindestens 2 Stunden Abstand.
+3. **Teil 2 ohne Teil 1 ist für Fremde wertlos.** Serien helfen erst, wenn Teil 1 schon läuft.
+   Bis dahin: lieber kurze, in sich abgeschlossene Videos (7–15 s, Frage am Ende).
+4. **Langsamer Anfang:** z. B. Pizza Teil 2 beginnt mit 1,5 s dunklem Fenster. Die erste
+   halbe Sekunde muss schon die Figur oder den Konflikt zeigen.

@@ -25,3 +25,8 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 18 | chili-charly-teil1.mp4 | Ihm ist immer heiß. Immer. 🌶️💦 Dann sieht er: eine Million für den, der minus 30 Grad am längsten aushält… Teil 1 #fyp #fürdich #kianimation #chili #challenge |
 | 19 | chili-charly-teil2.mp4 | Minus 30 Grad. Die Eis-Profis frieren. Charly: „Endlich schön kühl.“ 🌶️🧊 Problem: Er ist so heiß, dass die Konkurrenz schmilzt 💀 Teil 2 #fyp #fürdich #kianimation #chili #challenge |
 | 20 | pizza-teil1.mp4 | Ein Stück Pizza. Vier Leute. 🍕👀 Papa: „Das ist meins, ich hab bezahlt.“ Versuch drei geht schief… Teil 1 #fyp #fürdich #kianimation #familie #pizza |
+| 21 | pizza-teil2.mp4 | Drei Uhr nachts. Alle hatten denselben Plan. 🍕🌙 Wer war das? 👀 Teil 2 #fyp #fürdich #kianimation #familie #pizza |
+| 22 | 970-v11-schnitzel.mp4 | Wenn die Mensa nur noch EIN Schnitzel hat 🥔🍽️ Wer kriegt es bei euch? 👇 #fyp #fürdich #kianimation #schule #mensa |
+| 23 | 970-v12-hausaufgaben.mp4 | POV: Die 970 will deine Hausaufgaben sehen 😳📓 Was sagst du jetzt? 👇 #fyp #fürdich #kianimation #schule #hausaufgaben |
+| 24 | 970-v13-handys.mp4 | Lehrer: „Alle Handys auf den Tisch.“ 📱😱 Die 970: „Ich hab zwei Handys.“ Wer ist so in deiner Klasse? Markier ihn 👇 #fyp #fürdich #kianimation #schule |
+| 25 | 970-v14-witz.mp4 | Die 970 hat noch nie gelacht. Bis heute 🥔😶 Dein bester Schulwitz? Rein damit 👇 #fyp #fürdich #kianimation #schule #witz |

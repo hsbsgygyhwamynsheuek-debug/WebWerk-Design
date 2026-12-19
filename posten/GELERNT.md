@@ -13,3 +13,6 @@
 6. **Teil 1 und Teil 2 nie am selben Abend.**
 7. **Untertitel nur mit Wörtern, die wirklich gesprochen werden.**
 8. Korrekturen gelten für jedes Vorkommen eines Wortes: nie kleine Füllwörter wie "die" ersetzen (ergab "dass Die Konkurrenz"). Nach jeder Korrektur die Zeile "Erkannt:" lesen.
+
+9. Piper spricht einsilbige Sätze („Meins.“, „Falsch. Alles.“) undeutlich. Lieber 3–5 Wörter
+   („Das ist meins.“, „Alles falsch. Wirklich alles.“) und danach per Whisper gegenprüfen.
