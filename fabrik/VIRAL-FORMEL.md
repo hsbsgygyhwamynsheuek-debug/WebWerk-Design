@@ -103,3 +103,28 @@ Folgen:
 2. Keine „Teil 1/2"-Schilder ins Bild.
 3. Die erste Sekunde zeigt schon den Konflikt (zwei Figuren, etwas passiert).
 4. Pizza Teil 1+2 aus dem Plan genommen und durch kurze Videos ersetzt.
+
+## Gelernt aus FLOT – „I Made This Viral AI Video in Minutes (Higgsfield + Claude Tutorial)" (19.12.2026)
+
+Ablauf aus dem Video:
+1. **Stil festlegen:** 2–3 Beispielvideos im Wunschstil zeigen, Stil beschreiben
+   und fuer alle weiteren Schritte festhalten.
+2. **Geschichte zerlegen:** Story in Szenen teilen, alle Figuren auflisten.
+3. **Figuren zuerst als Bild:** Fuer jede Figur ein Bild erzeugen (Nano Banana,
+   ca. 2 Credits pro Bild), bestes aussuchen. Die anderen Figuren mit dem ersten
+   Bild als Vorlage im gleichen Stil erzeugen. So sehen alle gleich aus.
+4. **Freigegebene Bilder sind die Vorlage** fuer jedes Video. Im Video-Prompt
+   wird jede Figur per Tag ihrem Bild zugeordnet.
+5. **Video pro Szene:** 9:16, 720p reicht, spaeter hochskalieren.
+   Kosten im Video (15 s): Kling 4.0 Flash ~30 Credits, Seedance 2.0 ~68,
+   Seedance 2.5 ~133 (beste Qualitaet).
+6. **Ton:** Geraeusche kommen vom Videomodell. Stimmen extra oder mit einem
+   Modell, das Sprache gleich mitmacht.
+7. Mehrere Modelle mit demselben Prompt testen, das beste behalten.
+
+Was wir daraus machen:
+- Feste Figurenbilder fuer 970, 67, 88 einmal erzeugen und fuer jedes Video
+  wiederverwenden (gleicher Look in jedem Video = wiedererkennbare Serie).
+- Hauptmodell bleibt Muse Video 2 (10 s ~10 Credits, deutsche Stimmen gleich dabei).
+  Fuer Szenen ohne Sprache Kling Flash als guenstige Alternative testen.
+- Bei 1000 Credits im Monat: ca. 60 Muse-Videos, Seedance 2.5 nur fuer Ausnahmen.
