@@ -1,0 +1,79 @@
+{
+ "tag": "WAS WÄRE, WENN #7",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 92,
+ "pink": [
+  "erde",
+  "dreht",
+  "tausend",
+  "kilometer",
+  "stunde",
+  "halbes",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn die Erde plötzlich aufhört, sich zu drehen?",
+   "typ": "zahl",
+   "h": "ERDE STOPPT?",
+   "gross": "0",
+   "m": "ruhig"
+  },
+  {
+   "text": "Das Gefährlichste wäre nicht die Dunkelheit. Was es wirklich ist, gleich.",
+   "typ": "punkt",
+   "h": "DAS GEFÄHRLICHSTE",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Am Äquator dreht sich die Erde mit fast siebzehnhundert Kilometern pro Stunde.",
+   "typ": "zahl",
+   "h": "SO SCHNELL DREHT SIE",
+   "gross": "0",
+   "von": 0,
+   "bis": 1670,
+   "nach": " KM/H"
+  },
+  {
+   "text": "Erstens: Die Luft würde einfach weiterströmen. Stürme, stärker als jeder Hurrikan.",
+   "typ": "graph",
+   "h": "1. MEGA-STÜRME",
+   "zeige": "welle",
+   "t1": "WIND",
+   "x1": "0",
+   "x2": "1670 KM/H",
+   "m": "peak"
+  },
+  {
+   "text": "Zweitens: Ein Tag würde ein ganzes Jahr dauern. Ein halbes Jahr hell, ein halbes Jahr dunkel.",
+   "typ": "uhr",
+   "h": "2. EIN TAG = 1 JAHR",
+   "liste": [
+    "HELL",
+    "HELL",
+    "DUNKEL"
+   ]
+  },
+  {
+   "text": "Drittens: Die Meere würden sich zu den Polen verschieben.",
+   "typ": "ringe",
+   "h": "3. MEERE WANDERN",
+   "liste": [
+    "ÄQUATOR",
+    "LAND",
+    "MEER",
+    "POL"
+   ]
+  },
+  {
+   "text": "Zum Glück passiert das nicht. Was soll ich als Nächstes stoppen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "WAS ALS NÄCHSTES?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

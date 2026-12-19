@@ -1,0 +1,33 @@
+# Gelernt – vor jeder Auslieferung prüfen
+
+1. **Selbst testen, bevor Richard es sieht.** Seiten bei 390 px, 720 px und 1100 px
+   im hellen und dunklen Modus ansehen. (14.12.: Filmstreifen war bei 720 px gequetscht,
+   weil eine CSS-Regel beide Header-Blöcke traf.)
+2. **Datums-Logik mit alten Einträgen testen.** (14.12.: Ein verpasster Eintrag von
+   gestern wurde rot als „nächster" markiert.)
+3. **Klicks sofort sichtbar machen**, nicht erst auf den Server warten. (14.12.: Häkchen
+   „Gepostet" änderte die Anzeige nicht sofort.)
+4. **Nur sagen, was wirklich geht.** Push aufs Handy ist nicht garantiert, der
+   iPhone-Kalender schon.
+5. **Nichts ungefragt anheften, buchen oder posten.**
+6. **Teil 1 und Teil 2 nie am selben Abend.**
+7. **Untertitel nur mit Wörtern, die wirklich gesprochen werden.**
+8. Korrekturen gelten für jedes Vorkommen eines Wortes: nie kleine Füllwörter wie "die" ersetzen (ergab "dass Die Konkurrenz"). Nach jeder Korrektur die Zeile "Erkannt:" lesen.
+
+9. Piper spricht einsilbige Sätze („Meins.“, „Falsch. Alles.“) undeutlich. Lieber 3–5 Wörter
+   („Das ist meins.“, „Alles falsch. Wirklich alles.“) und danach per Whisper gegenprüfen.
+
+10. Ein Satz kann trotz sauberer Stimme verschwinden, wenn ein Effekt (Drop-Knall) genau
+    darauf liegt. Prüfen: Stimmdatei einzeln per Whisper. Ist sie dort korrekt, im fertigen
+    Video aber weg, liegt es an der Mischung. Fix im Baukasten: Bei einem Drop wird erst
+    0,6 s nach dem Knall gesprochen.
+11. End-Fragen mit langen Wörtern („Schneeballschlacht“) laufen über den Bildrand.
+    Höchstens etwa 12 Zeichen pro Zeile, und auf dem Prüfbogen das letzte Bild ansehen.
+12. Standbild-Videos aus dem kostenlosen Baukasten wirken billig. Echte Animation
+    (Muse Video 2) sieht deutlich besser aus. Rezept: fabrik/VIRAL-FORMEL.md.
+13. Richard will keine Auswertungen, Tabellen oder Berichte. Analysen nutze ich still, um die
+    Videos zu verbessern. Ihm sage ich nur kurz: was zu posten ist, wann, mit welchem Titel.
+
+## 14. Teil-Serien bremsen (19.12.2026)
+Die 30-s-Teil-Videos verlieren die Haelfte der Zuschauer in der ersten Sekunde,
+Teil 2 am staerksten. Nur noch kurze Einzelvideos mit Konflikt in Sekunde 1.

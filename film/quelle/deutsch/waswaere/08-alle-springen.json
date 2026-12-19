@@ -1,0 +1,63 @@
+{
+ "tag": "WAS WÄRE, WENN #8",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 94,
+ "pink": [
+  "acht",
+  "milliarden",
+  "springen",
+  "nichts",
+  "kommentare",
+  "erde"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn alle acht Milliarden Menschen gleichzeitig springen?",
+   "typ": "gruppe",
+   "h": "ALLE SPRINGEN?",
+   "modus": "zaehlen",
+   "m": "ruhig"
+  },
+  {
+   "text": "Viele denken, die Erde würde wackeln. Die Antwort ist überraschend.",
+   "typ": "punkt",
+   "h": "DIE ANTWORT",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Alle Menschen zusammen wiegen ungefähr vierhundert Millionen Tonnen.",
+   "typ": "zahl",
+   "h": "ALLE MENSCHEN",
+   "gross": "400 MIO T"
+  },
+  {
+   "text": "Klingt viel. Aber die Erde ist rund zehn Billionen Mal schwerer.",
+   "typ": "zahl",
+   "h": "DIE ERDE",
+   "gross": "×10 BIO"
+  },
+  {
+   "text": "Das Ergebnis: Die Erde würde sich weniger bewegen als die Breite eines Atoms.",
+   "typ": "punkt",
+   "h": "PRAKTISCH NICHTS",
+   "m": "peak"
+  },
+  {
+   "text": "Das Gefährlichste wäre am Ende der Stau, wenn alle wieder nach Hause wollen.",
+   "typ": "zweiwege",
+   "h": "DER STAU",
+   "t1": "CHAOS",
+   "t2": "HEIM"
+  },
+  {
+   "text": "Was wäre deine nächste Frage? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE FRAGE?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}
