@@ -25,3 +25,5 @@
     Höchstens etwa 12 Zeichen pro Zeile, und auf dem Prüfbogen das letzte Bild ansehen.
 12. Standbild-Videos aus dem kostenlosen Baukasten wirken billig. Echte Animation
     (Muse Video 2) sieht deutlich besser aus. Rezept: fabrik/VIRAL-FORMEL.md.
+13. Richard will keine Auswertungen, Tabellen oder Berichte. Analysen nutze ich still, um die
+    Videos zu verbessern. Ihm sage ich nur kurz: was zu posten ist, wann, mit welchem Titel.
