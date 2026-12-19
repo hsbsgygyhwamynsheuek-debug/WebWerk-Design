@@ -27,3 +27,7 @@
     (Muse Video 2) sieht deutlich besser aus. Rezept: fabrik/VIRAL-FORMEL.md.
 13. Richard will keine Auswertungen, Tabellen oder Berichte. Analysen nutze ich still, um die
     Videos zu verbessern. Ihm sage ich nur kurz: was zu posten ist, wann, mit welchem Titel.
+
+## 14. Teil-Serien bremsen (19.12.2026)
+Die 30-s-Teil-Videos verlieren die Haelfte der Zuschauer in der ersten Sekunde,
+Teil 2 am staerksten. Nur noch kurze Einzelvideos mit Konflikt in Sekunde 1.

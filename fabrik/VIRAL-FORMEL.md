@@ -87,3 +87,19 @@ Regeln daraus:
 3. **Echte Animation** (Muse Video 2) statt Standbild. Die Bilder müssen sich bewegen.
 4. Nach jedem Video prüfen: Anteil nach 2 s, durchschnittliche Wiedergabezeit,
    „Vollständig angesehen“.
+
+## Analysen 14.–17.12.2026 (8 Teil-Videos, je 30 s)
+
+- 230–700 Aufrufe, 98 % ueber Fuer dich. Die Reichweite ist also da.
+- Durchschnittlich nur 4–8 s geschaut, 13–27 % der Laenge, 2–6 % bis zum Ende.
+- Die meisten springen bei 0:01–0:02 ab. Bei 0:02 sind nur noch ~40 % da.
+- Teil 2 laeuft am schlechtesten (Chili Teil 2: 4,0 s, 2,2 % bis Ende). Wer
+  Teil 1 nicht kennt, wischt weg. Das „Teil 2"-Schild oben verstaerkt das.
+- Bestes Video: Mist-Horst Teil 1 (8,0 s, 27 %). Es startet mit einer Szene
+  mit zwei Figuren und Konflikt, nicht mit einer Einzelfigur vor leerem Hintergrund.
+
+Folgen:
+1. Keine 30-s-Videos und keine Teil-2-Videos mehr. Ein Video = eine Pointe, 8–12 s.
+2. Keine „Teil 1/2"-Schilder ins Bild.
+3. Die erste Sekunde zeigt schon den Konflikt (zwei Figuren, etwas passiert).
+4. Pizza Teil 1+2 aus dem Plan genommen und durch kurze Videos ersetzt.
