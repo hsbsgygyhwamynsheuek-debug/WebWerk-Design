@@ -47,3 +47,11 @@ Ab jetzt gilt für jeden Prompt (aus den drei Vorbild-Videos abgeleitet):
 - Eine offene Frage, die erst am Ende aufgelöst wird (Auflösung in Sekunde 8-10).
 - Oben steht die Hook-Frage als Text (fertig.sh, drittes Argument).
 - Keine Teil-Videos: Die Spannung löst sich im selben Video auf.
+- Aus Richards 18 Vorbild-Videos (vorbild1-18, nochmal komplett angesehen):
+  Hook-Frage groß, fett, gelb oder weiß mitten oben in Sekunde 0 (vorbild18 "DIESE VIDEOS
+  MACHT CLAUDE?!"), "Was wäre, wenn …"-Fragen, Gegensatz-Paare (Ich vs. Bro, Aufschieber vs.
+  Planer, Obsession vs. Disziplin), Countdown als offene Schleife (30 → 1 Tag), steile
+  Behauptung im ersten Satz (vorbild12 "Das Kind mit dem meisten Ärger wird am reichsten").
+  vorbild17 nennt 5 Regeln: Hook in 2 s, Open Loop, ein Bild pro Satz, kurze Sätze/Tempo,
+  am Ende auflösen + Frage für die Kommentare.
+  Wichtig: Vorher immer erst die gespeicherten Vorbilder ansehen, nicht nur Transkripte.

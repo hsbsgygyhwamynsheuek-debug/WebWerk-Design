@@ -9,6 +9,7 @@ Aufruf:
   python3 fabrik/wortuntertitel.py eingabe.mp4 ausgabe.mp4 [--korrektur korrektur.json]
 
 korrektur.json (optional): {"falsch": "richtig", ...} – ersetzt falsch erkannte Wörter.
+--hook "Wer war das?!"  zeigt die Frage 2,5 s groß in Gelb, danach klein als Titel.
 --titel "Teil 1"  blendet oben dezent einen Titel ein (weiß, weicher Schatten).
 --zeile "…"  optionale zweite Zeile darunter.
 --ende "Teil 2 folgt"  dunkelt die letzten 2,5 Sekunden ab und zeigt den Text groß in der Mitte.
@@ -48,7 +49,7 @@ def woerter(video: str):
     return liste
 
 
-def textbild(text: str, breite: int, pfad: Path, schriftdatei: str, anteil: float, max_anteil=0.86):
+def textbild(text: str, breite: int, pfad: Path, schriftdatei: str, anteil: float, max_anteil=0.86, farbe="white"):
     """Weiße Schrift mit feinem Rand und weichem Schatten – ruhig, filmisch, gut lesbar."""
     groesse = int(breite * anteil)
     schrift = ImageFont.truetype(schriftdatei, groesse)
@@ -65,7 +66,7 @@ def textbild(text: str, breite: int, pfad: Path, schriftdatei: str, anteil: floa
     ImageDraw.Draw(schatten).text((ox, oy + groesse // 18), text, font=schrift, fill=(0, 0, 0, 200),
                                   stroke_width=rand * 2, stroke_fill=(0, 0, 0, 200))
     schatten = schatten.filter(ImageFilter.GaussianBlur(weich))
-    ImageDraw.Draw(schatten).text((ox, oy), text, font=schrift, fill="white",
+    ImageDraw.Draw(schatten).text((ox, oy), text, font=schrift, fill=farbe,
                                   stroke_width=rand, stroke_fill=(0, 0, 0, 230))
     schatten.save(pfad)
 
@@ -106,7 +107,18 @@ def main():
     extras = []  # (bild, y-ausdruck, enable)
     if option("--titel"):
         textbild(option("--titel"), breite, tmp / "titel.png", SCHRIFT_TITEL, 0.064)
-        extras.append(("titel.png", f"{int(hoehe * 0.10)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))
+        en = f"lt(t,{ende_ab:.2f})" if option("--ende") else None
+        if option("--hook"):
+            en = "gte(t,2.5)"
+        extras.append(("titel.png", f"{int(hoehe * 0.10)}", en))
+    if option("--hook"):
+        # Große gelbe Hook-Frage in den ersten 2,5 Sekunden (wie bei den viralen Vorbildern)
+        w = option("--hook").upper().split()
+        mitte = min(range(1, len(w) + 1), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))))
+        zeilen = [" ".join(w[:mitte]), " ".join(w[mitte:])] if len(" ".join(w)) > 14 else [" ".join(w)]
+        for i, z in enumerate(x for x in zeilen if x):
+            textbild(z, breite, tmp / f"hook{i}.png", SCHRIFT, 0.12, 0.90, "#FFD21F")
+            extras.append((f"hook{i}.png", f"{int(hoehe * (0.10 + i * 0.075))}", "lt(t,2.5)"))
     if option("--zeile"):
         textbild(option("--zeile"), breite, tmp / "zeile.png", SCHRIFT_TITEL, 0.036)
         extras.append(("zeile.png", f"{int(hoehe * 0.145)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))
