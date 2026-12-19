@@ -71,3 +71,9 @@ Beste Uhrzeit: 17–19 Uhr. Text unten komplett in die Beschreibung kopieren.
 | 59 | 970-v48-montagslaune.mp4 | 04.01. 20:30 | Stopp. Das ist deine Montagslaune. 🥔 Welche Zahl hast du heute? 👇 #fyp #fürdich #kianimation #schule #montag |
 | 60 | 970-v49-klassenfahrt.mp4 | 08.01. 18:30 | Lehrer: Wir fahren auf Klassenfahrt. Ihre Zahlen: 🥔 Mit wem teilst du dein Zimmer? 👇 #fyp #fürdich #kianimation #schule #klassenfahrt |
 | 61 | 970-v50-pausenbrot.mp4 | 08.01. 20:30 | Die 970 teilt nie. Fast nie. 🥔 Mit wem teilst du dein Pausenbrot? 👇 #fyp #fürdich #kianimation #schule |
+
+## Sondervideo: Test mit Muse Video 2 (19.12.2026, 10 Credits)
+
+| Nr | Datei | Titel zum Kopieren |
+|---|---|---|
+| 62 | 970-muse-schnitzel.mp4 | Das letzte Schnitzel. Die 970 hat es gesehen. 🥔🍽️ Hättest du es genommen? 👇 #fyp #fürdich #kianimation #schule #mensa |
