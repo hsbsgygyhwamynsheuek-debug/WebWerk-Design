@@ -23,3 +23,5 @@
     0,6 s nach dem Knall gesprochen.
 11. End-Fragen mit langen Wörtern („Schneeballschlacht“) laufen über den Bildrand.
     Höchstens etwa 12 Zeichen pro Zeile, und auf dem Prüfbogen das letzte Bild ansehen.
+12. Standbild-Videos aus dem kostenlosen Baukasten wirken billig. Echte Animation
+    (Muse Video 2) sieht deutlich besser aus. Rezept: fabrik/VIRAL-FORMEL.md.

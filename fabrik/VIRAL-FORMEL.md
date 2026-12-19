@@ -45,3 +45,29 @@ Behinderung). Hässlichkeit nur als Märchen-Element (Maske, Fluch), nicht als W
    Bis dahin: lieber kurze, in sich abgeschlossene Videos (7–15 s, Frage am Ende).
 4. **Langsamer Anfang:** z. B. Pizza Teil 2 beginnt mit 1,5 s dunklem Fenster. Die erste
    halbe Sekunde muss schon die Figur oder den Konflikt zeigen.
+5. **Die Videos sahen billig aus:** Standbilder mit Zoom, keine Mimik, kein Mund, Computerstimme.
+   Virale KI-Serien 2026 sind echt animiert. Richard hat es selbst gesagt: „sehen scheiße aus“.
+
+## Gelernt aus Dominik Lebersorger, „KI Videos haben die Singularität erreicht“ (YouTube 3MLlA3ItqOo)
+Ganzes Transkript gelesen (9:20 min). Gesponsert von Higgsfield (Werbung, Ultra + Rabattcode).
+- **Muse Video 2 (Meta, auf Higgsfield):** realistischster Handy-Look, 4–30 s, Ton und Sprache
+  eingebaut, Referenzbilder möglich, **1 Credit pro Sekunde** (7x günstiger als das vorherige
+  Spitzenmodell).
+- **Arbeitsweise:** Wunsch einfach formulieren, Claude schreibt die Higgsfield-Prompts,
+  ein Prüfer kontrolliert das Ergebnis. Aufgaben auf mehrere Schritte verteilen.
+- **KI-Dramaserien als Kurzvideos** machen laut ihm Zahlen wie echte Serien.
+- **Nicht übernehmen:** Personen austauschen (Deepfake), Ultra-Plan (Werbung, zu groß).
+
+## Rezept Muse-Video (getestet 19.12.2026, 970-muse-schnitzel.mp4, 10 Credits)
+Ergebnis: Figuren aus der Serie wiedererkennbar, echte Mimik, Lippen, deutsche Sätze, Pointe.
+1. Szenenbild der Serie als `image_references` hochladen (Figuren bleiben gleich).
+2. Modell `muse_video_2_0`, 10 s, 9:16.
+3. Prompt auf Englisch, in **4 Shots mit Sekunden** gegliedert:
+   Shot 1 (0–2 s) sofort der Konflikt in Nahaufnahme, Shot 2 Reaktion der 970 mit Satz,
+   Shot 3 Gegenreaktion mit Satz, Shot 4 stumme Pointe.
+4. Deutsche Sätze wörtlich in Anführungszeichen, höchstens 2 kurze Sätze, Stimme beschreiben
+   („deep, calm, threatening“). Dazu: „Only these German lines are spoken, clearly lip-synced.
+   No on-screen text, no subtitles, no logos.“
+5. Danach: auf 1080x1920 hochskalieren, `fabrik/wortuntertitel.py` mit Korrektur
+   (Whisper hört „meins“ als „Mainz“), Bilder und „Erkannt:“-Zeile prüfen.
+6. Vorher immer Kosten schätzen und Richard fragen. Kaufentscheidungen treffen die Eltern.
