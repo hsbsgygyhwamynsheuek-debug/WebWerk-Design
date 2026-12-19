@@ -128,3 +128,23 @@ Was wir daraus machen:
 - Hauptmodell bleibt Muse Video 2 (10 s ~10 Credits, deutsche Stimmen gleich dabei).
   Fuer Szenen ohne Sprache Kling Flash als guenstige Alternative testen.
 - Bei 1000 Credits im Monat: ca. 60 Muse-Videos, Seedance 2.5 nur fuer Ausnahmen.
+
+## Gelernt aus MarcIt – „Die 4 faulsten Wege in 2027 mit KI Videos Geld zu verdienen (Muse 2)" (19.12.2026)
+
+- Muse 2 ist in der Higgsfield-Arena weit oben und das guenstigste Topmodell:
+  ein 30-s-Clip kostet unter 1 Euro. Haelt Figuren ueber Szenen gleich und
+  laesst sie natuerlich sprechen.
+- Ablauf: 1) Video einer gerade gut laufenden Seite als Vorlage nehmen,
+  2) sekundengenau zerlegen lassen (was passiert wann, Look, Stimme, warum
+  Leute dranbleiben), 3) daraus einen EIGENEN Prompt bauen – Prinzip uebernehmen,
+  nicht kopieren, 4) in Muse 2 erzeugen.
+- Feste Figur: erst ein Referenzbild, dann jedes Video damit.
+- Wichtigster Tipp: relatable sein und **direkt mit etwas Provokantem starten**.
+  Passt zu unseren Zahlen (Absprung in Sekunde 1).
+- Faceless-Seiten mit einem klaren Thema wachsen schnell (eine Seite: 9 Videos,
+  100.000 Follower). Gefahr: alle sehen gleich aus – eigene Note noetig.
+- KI-Serien: feste Figuren, Geschichte mit Spannung bis zur entscheidenden Stelle.
+  ABER: unsere Zahlen zeigen, dass Teil 2 schlecht laeuft. Fuer uns: jede Folge
+  muss allein funktionieren, Serie nur ueber wiederkehrende Figuren.
+- Geld verdienen (Guides, bezahlte Folgen, Kooperationen) ist fuer Richard
+  (14) jetzt kein Thema – das braeuchte die Eltern und ein Gewerbe.
