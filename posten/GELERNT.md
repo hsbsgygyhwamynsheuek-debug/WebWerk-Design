@@ -16,3 +16,10 @@
 
 9. Piper spricht einsilbige Sätze („Meins.“, „Falsch. Alles.“) undeutlich. Lieber 3–5 Wörter
    („Das ist meins.“, „Alles falsch. Wirklich alles.“) und danach per Whisper gegenprüfen.
+
+10. Ein Satz kann trotz sauberer Stimme verschwinden, wenn ein Effekt (Drop-Knall) genau
+    darauf liegt. Prüfen: Stimmdatei einzeln per Whisper. Ist sie dort korrekt, im fertigen
+    Video aber weg, liegt es an der Mischung. Fix im Baukasten: Bei einem Drop wird erst
+    0,6 s nach dem Knall gesprochen.
+11. End-Fragen mit langen Wörtern („Schneeballschlacht“) laufen über den Bildrand.
+    Höchstens etwa 12 Zeichen pro Zeile, und auf dem Prüfbogen das letzte Bild ansehen.
