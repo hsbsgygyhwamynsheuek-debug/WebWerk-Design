@@ -148,3 +148,31 @@ Was wir daraus machen:
   muss allein funktionieren, Serie nur ueber wiederkehrende Figuren.
 - Geld verdienen (Guides, bezahlte Folgen, Kooperationen) ist fuer Richard
   (14) jetzt kein Thema – das braeuchte die Eltern und ein Gewerbe.
+
+## Merkzettel aus allen 3 Videos (nochmal komplett gelesen, 19.12.2026)
+
+Quellen: Dominik Lebersorger (Muse-Vorstellung), FLOT (Higgsfield+Claude-Tutorial),
+MarcIt (4 Wege mit Muse 2). Gelesen wurden die vollstaendigen Untertitel. Was nur
+im Bild zu sehen war (Prompts in der Videobeschreibung, Einblendungen), fehlt.
+
+Gemeinsam in allen dreien:
+1. **Muse Video 2** ist das Modell der Wahl: realistischster Look, Ton + Sprache
+   eingebaut, Figuren bleiben ueber Szenen gleich, 1 Credit/Sekunde, bis 30 s.
+2. **Claude schreibt die Prompts**, man selbst beschreibt nur einfach, was man will.
+3. **Referenzen zuerst**: erst feste Figurenbilder (Referenzbild/Charakterbogen),
+   dann jedes Video damit. Stil einmal festlegen, nie wechseln.
+4. **Pruefen**: ein zweiter Durchgang kontrolliert jedes Ergebnis (Dominik:
+   „Pruefer-Agent“). Bei uns: Bilder ansehen + Whisper-Check + Untertitel.
+5. **Vorbild nehmen, nicht kopieren**: virales Video sekundengenau zerlegen
+   (was passiert wann, Look, Stimme, warum man dranbleibt) und daraus Eigenes machen.
+6. **Start provokant und relatable** (MarcIt). Bei uns ohnehin Pflicht wegen Absprung in s 1.
+7. Mehrere Modelle testen ist erlaubt (Kling Flash guenstig, Seedance 2.5 teuer/beste
+   Qualitaet), Muse bleibt Standard.
+
+Bewusst NICHT uebernehmen:
+- Personen austauschen oder echte Menschen nachbauen (Deepfake).
+- Ultra-Plan und Jahresabo (Werbung in den Videos, fuer uns zu gross).
+- Geld verdienen ueber bezahlte Folgen/Guides – Richard ist 14, das braeuchte Eltern + Gewerbe.
+
+Rabattcode aus Dominik- und MarcIt-Video: HIGGSGIFT_75 (laut MarcIt 75 %, galt
+beim Kauf am 19.12. nicht fuer Plus Monatlich – dort automatisch 20 % „rich_personal_promo“).

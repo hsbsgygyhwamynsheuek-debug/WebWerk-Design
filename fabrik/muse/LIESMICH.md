@@ -10,3 +10,8 @@ Ablauf sobald Plus aktiv ist ("Gekauft"):
 4. Komprimieren, in die Zentrale laden, Slot (Datum/Zeit aus runde1.json) mit
    neuem Video + gleichem Titel aktualisieren.
 In den Gratis-Tagen moeglichst viele Videos auf Vorrat erzeugen (Tageslimit beachten).
+
+Vor dem ersten Video (aus dem Merkzettel):
+0. Charakterbogen 970/67/88 im Serienstil erzeugen (Bildmodell, ~2 Credits/Bild),
+   bestes Bild als feste Referenz speichern. Danach immer dieses Bild verwenden.
+Nach jedem Video: Pruef-Durchgang (Kontaktbogen ansehen, Whisper, Text) – erst dann in die Zentrale.
