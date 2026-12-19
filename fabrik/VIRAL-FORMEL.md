@@ -35,7 +35,11 @@ Behinderung). Hässlichkeit nur als Märchen-Element (Maske, Fluch), nicht als W
     Kennzeichnung realistischer KI-Inhalte und kann ungekennzeichnete Videos entfernen.
 
 ## Analyse 19.12.2026: Warum bisher nichts viral ging
-1. **Hauptgrund – Alter:** TikTok zeigt Videos von Konten unter 16 grundsätzlich nicht auf der
+1. **KORRIGIERT 19.12.2026: Das Alter ist NICHT der Grund.** Richards Analyse zeigt 98,8 %
+   der Aufrufe aus „Für dich“. Das Konto wird also empfohlen. Die Vermutung unten war falsch,
+   weil ich eine Annahme als Tatsache dargestellt habe. Der echte Grund steht im Abschnitt
+   „Zuschauerbindung“.
+   ~~Hauptgrund – Alter:~~ TikTok zeigt Videos von Konten unter 16 grundsätzlich nicht auf der
    Für-dich-Seite (TikTok-Transparenzseite „Protecting teens“, Newsroom 10/2025). Dann sehen
    die Videos fast nur Follower. Kein Video-Trick ändert das. Alter fälschen: NEIN (Verstoß
    gegen die Nutzungsbedingungen, Konto kann gesperrt werden). Legal: mit den Eltern reden.
@@ -71,3 +75,15 @@ Ergebnis: Figuren aus der Serie wiedererkennbar, echte Mimik, Lippen, deutsche S
 5. Danach: auf 1080x1920 hochskalieren, `fabrik/wortuntertitel.py` mit Korrektur
    (Whisper hört „meins“ als „Mainz“), Bilder und „Erkannt:“-Zeile prüfen.
 6. Vorher immer Kosten schätzen und Richard fragen. Kaufentscheidungen treffen die Eltern.
+
+## Zuschauerbindung (aus Richards TikTok-Analyse, 19.12.2026)
+Ein 30-s-Video: 98,8 % „Für dich“. Die Kurve fällt in den **ersten 2 s von 100 % auf etwa 40 %**
+und endet bei etwa 10 %. Das heißt: TikTok zeigt das Video Fremden, die meisten wischen in den
+ersten 2 Sekunden weg. Danach testet TikTok das Video nicht weiter.
+Regeln daraus:
+1. **Die erste Sekunde entscheidet.** Sofort Bewegung, Gesicht und Konflikt. Kein Vorspann,
+   kein dunkles Bild, kein langsamer Zoom.
+2. **Kurz:** 8–12 s statt 30 s. Wer bis zum Ende schaut, zählt doppelt (Wiederholung).
+3. **Echte Animation** (Muse Video 2) statt Standbild. Die Bilder müssen sich bewegen.
+4. Nach jedem Video prüfen: Anteil nach 2 s, durchschnittliche Wiedergabezeit,
+   „Vollständig angesehen“.
