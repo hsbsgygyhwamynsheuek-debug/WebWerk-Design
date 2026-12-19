@@ -31,3 +31,19 @@
 ## 14. Teil-Serien bremsen (19.12.2026)
 Die 30-s-Teil-Videos verlieren die Haelfte der Zuschauer in der ersten Sekunde,
 Teil 2 am staerksten. Nur noch kurze Einzelvideos mit Konflikt in Sekunde 1.
+
+## 15. Nur noch Higgsfield-Videos (19.12.2026)
+Richard: Selbstgebaute Videos (Standbilder + Schnitt) sehen schlecht aus. Ab jetzt kommt
+jedes Video aus Higgsfield (Muse Video 2.0). Selbst baue ich nur noch die Untertitel drauf.
+Kein Termin in der Posting-Zentrale darf ein selbstgebautes Video haben.
+
+## 16. Die erste Sekunde entscheidet (19.12.2026)
+Richard: Die Videos laufen auf der For You Page, werden aber sofort weggewischt.
+Grund: Bei den Muse-Folgen stehen die Figuren in Sekunde 0-1 nur ruhig da.
+Ab jetzt gilt für jeden Prompt (aus den drei Vorbild-Videos abgeleitet):
+- Bild 1 zeigt schon den verrücktesten Moment in Bewegung (Stuhl bricht, Kuchen fliegt).
+  Keine Einleitung, keine Totale, kein Herumstehen.
+- Erster Satz in der ersten Sekunde, provokant oder nachvollziehbar.
+- Eine offene Frage, die erst am Ende aufgelöst wird (Auflösung in Sekunde 8-10).
+- Oben steht die Hook-Frage als Text (fertig.sh, drittes Argument).
+- Keine Teil-Videos: Die Spannung löst sich im selben Video auf.
