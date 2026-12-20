@@ -72,3 +72,11 @@ Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten 
 - Ein Teil der Reichweite kommt von einer echten bekannten Person (Riton) und ihrem Song. Das machen wir NICHT: keine echten Personen und kein Gesicht von jemand anderem, auch nicht als KI. Stattdessen eigene Figuren, die man wiedererkennt.
 - Einen Trend-Sound legt Richard bei Bedarf selbst in der TikTok-App leise drunter. Dort ist er lizenziert, in unserer Datei nicht.
 - Umgesetzt: p63 "Und der Dritte?" (67 wird golden).
+
+## 19. Vorbild "Doku-Stil" (politisches Erklärvideo)
+- Hook mit zwei Seiten: "Für die einen ein Held. Für die anderen ein Albtraum." Jeder hat sofort eine Meinung, und genau dazu wird kommentiert.
+- Ein Schlagwort pro Sekunde, groß und fett. Zahlen und Daten in Stakkato-Sätzen.
+- Eine durchgehende Farbe (rot) und ein Trommelschlag bei jedem Schnitt.
+- Schlusssatz mit Spannung: "Und ganz Deutschland schaut zu."
+- Politik und echte Politiker machen wir NICHT: echte Personen, Streit, Risiko. Wir nehmen nur die Form.
+- Umgesetzt: p65 "Genie oder Albtraum?" als Mini-Doku über die 970.
