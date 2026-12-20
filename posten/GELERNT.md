@@ -90,3 +90,7 @@ Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten 
   - Politik ist zu riskant für einen 14-Jährigen.
   - Ein zweites Thema auf dem 970-Kanal verwirrt den Algorithmus.
 - Wenn überhaupt: eigener Kanal, Themen ohne echte Personen, nur prüfbare Fakten mit Quelle und eigene oder KI-erzeugte Bilder.
+
+## 21. Immer eine Frage am Ende (Richards Idee)
+Alle Vorbilder enden mit einer Frage an die Zuschauer ("Und du?"). Seit dem 20.12. zeigt jedes Video in den letzten 2,5 Sekunden eine große gelbe Frage, die zum Kommentieren einlädt (`fertig.sh roh name "Hook" "Frage"`). Kommentare sind für TikTok ein starkes Signal.
+Ehrlich bleiben: Noch keines der neuen Videos (Hook ab Bild 1, 30-Sekunden-Eskalation, Frage am Ende) war online. Erst nach dem 23.12. lässt sich sagen, ob sie besser laufen. Messen mit "Durchschnittliche Wiedergabezeit" und "Anteil, der das ganze Video sieht".

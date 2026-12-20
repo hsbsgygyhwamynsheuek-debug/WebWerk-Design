@@ -12,6 +12,7 @@ korrektur.json (optional): {"falsch": "richtig", ...} – ersetzt falsch erkannt
 --hook "Wer war das?!"  zeigt die Frage 2,5 s groß in Gelb, danach klein als Titel.
 --titel "Teil 1"  blendet oben dezent einen Titel ein (weiß, weicher Schatten).
 --zeile "…"  optionale zweite Zeile darunter.
+--frage "Und du?"  zeigt die Frage an die Zuschauer groß und gelb in den letzten 2,5 Sekunden.
 --ende "Teil 2 folgt"  dunkelt die letzten 2,5 Sekunden ab und zeigt den Text groß in der Mitte.
 """
 import json
@@ -110,6 +111,8 @@ def main():
         en = f"lt(t,{ende_ab:.2f})" if option("--ende") else None
         if option("--hook"):
             en = "gte(t,2.5)"
+        if option("--frage"):
+            en = f"between(t,2.5,{ende_ab:.2f})" if option("--hook") else f"lt(t,{ende_ab:.2f})"
         extras.append(("titel.png", f"{int(hoehe * 0.10)}", en))
     if option("--hook"):
         # Große gelbe Hook-Frage in den ersten 2,5 Sekunden (wie bei den viralen Vorbildern)
@@ -119,6 +122,14 @@ def main():
         for i, z in enumerate(x for x in zeilen if x):
             textbild(z, breite, tmp / f"hook{i}.png", SCHRIFT, 0.12, 0.90, "#FFD21F")
             extras.append((f"hook{i}.png", f"{int(hoehe * (0.10 + i * 0.075))}", "lt(t,2.5)"))
+    if option("--frage"):
+        # Frage an die Zuschauer in den letzten 2,5 Sekunden: groß, gelb, oben. Bringt Kommentare.
+        w = option("--frage").upper().split()
+        mitte = min(range(1, len(w) + 1), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))))
+        zeilen = [" ".join(w[:mitte]), " ".join(w[mitte:])] if len(" ".join(w)) > 14 else [" ".join(w)]
+        for i, z in enumerate(x for x in zeilen if x):
+            textbild(z, breite, tmp / f"frage{i}.png", SCHRIFT, 0.11, 0.90, "#FFD21F")
+            extras.append((f"frage{i}.png", f"{int(hoehe * (0.10 + i * 0.07))}", f"gte(t,{ende_ab:.2f})"))
     if option("--zeile"):
         textbild(option("--zeile"), breite, tmp / "zeile.png", SCHRIFT_TITEL, 0.036)
         extras.append(("zeile.png", f"{int(hoehe * 0.145)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))
