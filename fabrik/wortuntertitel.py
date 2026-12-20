@@ -132,7 +132,10 @@ def main():
         letzte, n = f"x{n}", n + 1
     filter_.append(f"[{letzte}]null[v0]")
     for i, (start, ende, text) in enumerate(liste):
-        textbild(text.upper(), breite, tmp / f"w{i}.png", SCHRIFT, 0.066)
+        # Schlüsselwörter gelb (wie bei den viralen Vorbildern): Nomen mitten im Satz, Zahlen, Ausrufe/Fragen
+        satzanfang = i == 0 or liste[i - 1][2].endswith((".", "!", "?"))
+        wichtig = (text[:1].isupper() and not satzanfang) or text[:1].isdigit() or text.endswith(("!", "?"))
+        textbild(text.upper(), breite, tmp / f"w{i}.png", SCHRIFT, 0.066, farbe="#FFD21F" if wichtig else "white")
         eingaben += ["-i", str(tmp / f"w{i}.png")]
         filter_.append(f"[v{i}][{i + n}:v]overlay=(W-w)/2:H*0.74-h/2:"
                        f"enable='between(t,{start:.3f},{min(ende, ende_ab if option('--ende') else ende):.3f})'[v{i + 1}]")
