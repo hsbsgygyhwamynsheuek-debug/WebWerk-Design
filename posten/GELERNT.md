@@ -94,3 +94,20 @@ Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten 
 ## 21. Immer eine Frage am Ende (Richards Idee)
 Alle Vorbilder enden mit einer Frage an die Zuschauer ("Und du?"). Seit dem 20.12. zeigt jedes Video in den letzten 2,5 Sekunden eine große gelbe Frage, die zum Kommentieren einlädt (`fertig.sh roh name "Hook" "Frage"`). Kommentare sind für TikTok ein starkes Signal.
 Ehrlich bleiben: Noch keines der neuen Videos (Hook ab Bild 1, 30-Sekunden-Eskalation, Frage am Ende) war online. Erst nach dem 23.12. lässt sich sagen, ob sie besser laufen. Messen mit "Durchschnittliche Wiedergabezeit" und "Anteil, der das ganze Video sieht".
+
+## 22. Richards eigener Muse-Clip (20.12.) – der neue Look
+Richard hat Teil 1 von "970 darf nicht mehr luegen" selbst in Higgsfield erzeugt (ohne Referenzbild).
+Ergebnis sah deutlich hochwertiger aus: echte Pixar-Optik, Kino-Licht, Unschaerfe im Hintergrund.
+Aber: 16:9 statt 9:16 und nur 20 s. Darum ab jetzt:
+- Referenz = Standbilder aus seinem Clip (neuer-look-referenz.jpg, media 289961da-...).
+- 67 ist im neuen Look ein Maedchen mit lila Bob, 88 eine Paprika mit Sonnenbrille, 970 Kartoffel mit Hoodie.
+- Immer 9:16 und 30 s angeben, zwei Teile = eine Geschichte (> 60 s fuer Creator Rewards).
+- Prompt beginnt mit "High-end Pixar-style 3D animation, cinematic warm light, shallow depth of field".
+
+## 23. Hashtags in jeden Titel (Richard, 20.12.)
+TikTok-Beschreibung und YouTube-Titel bekommen immer Hashtags, z. B.
+#fyp #fürdich #kianimation #schule #970 – bei YouTube zusaetzlich #shorts.
+
+## 24. Virality Predictor
+Kostet keine Credits. Vor jedem Versand testen. "Der Stuhl" (roh): Hook 28, Halten 86.
+Der Anfang ist unser Schwachpunkt, nicht die Geschichte.
