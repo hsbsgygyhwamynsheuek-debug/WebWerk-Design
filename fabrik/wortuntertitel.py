@@ -8,14 +8,17 @@ Der KI-Hinweis kommt über den TikTok-Schalter „KI-generierte Inhalte“, nich
 Aufruf:
   python3 fabrik/wortuntertitel.py eingabe.mp4 ausgabe.mp4 [--korrektur korrektur.json]
 
-korrektur.json (optional): {"falsch": "richtig", ...} – ersetzt falsch erkannte Wörter.
+korrektur.json (optional): {"falsch": "richtig", ...} – ersetzt falsch erkannte Wörter;
+  "_zusatz": [[4.0, 4.8, "42!"]] ergänzt verschluckte Wörter (z. B. Schreie).
 --hook "Wer war das?!"  zeigt die Frage 2,5 s groß in Gelb, danach klein als Titel.
 --titel "Teil 1"  blendet oben dezent einen Titel ein (weiß, weicher Schatten).
 --zeile "…"  optionale zweite Zeile darunter.
 --frage "Und du?"  zeigt die Frage an die Zuschauer groß und gelb in den letzten 2,5 Sekunden.
 --ende "Teil 2 folgt"  dunkelt die letzten 2,5 Sekunden ab und zeigt den Text groß in der Mitte.
+--marke "TAG 1@2.5-4"  (mehrfach) zeigt einen großen weißen Zwischentitel im angegebenen Zeitraum.
 """
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -86,10 +89,16 @@ def main():
          "-of", "csv=p=0", ein], capture_output=True, text=True, check=True).stdout.strip().split(","))
 
     breite, hoehe = 1080, 1920  # TikTok-Standard; 720p wirkt auf dem Handy weich
+    # "_zusatz": [[start, ende, "Wort"], ...] ergänzt Wörter, die die Erkennung verschluckt (z. B. Schreie)
+    zusatz = korrektur.pop("_zusatz", [])
     liste = woerter(ein)
     for eintrag in liste:
-        eintrag[2] = korrektur.get(eintrag[2], eintrag[2])
-    liste = [e for e in liste if e[2]]  # leere Korrektur = Wort weglassen
+        # Fremdzeichen aus Erkennungsfehlern entfernen (z. B. chinesische Zeichen)
+        wort = "".join(z for z in eintrag[2] if z.isascii() or z in "äöüÄÖÜß„“…–")
+        eintrag[2] = korrektur.get(wort, wort)
+    # leere Korrektur = Wort weglassen; Summen ("Hm", "Mhm") wird nie als Untertitel gezeigt
+    liste = [e for e in liste if e[2] and not re.fullmatch(r"[HhMm]+[.,!?…]*", e[2])]
+    liste = sorted(liste + [list(z) for z in zusatz])
     print("Erkannt:", " ".join(t for _, _, t in liste))
 
     tmp = Path(tempfile.mkdtemp())
@@ -130,6 +139,13 @@ def main():
         for i, z in enumerate(x for x in zeilen if x):
             textbild(z, breite, tmp / f"frage{i}.png", SCHRIFT, 0.11, 0.90, "#FFD21F")
             extras.append((f"frage{i}.png", f"{int(hoehe * (0.10 + i * 0.07))}", f"gte(t,{ende_ab:.2f})"))
+    # --marke "TAG 1@2.5-3.96" (mehrfach möglich): großer weißer Zwischentitel für einen Zeitraum,
+    # unter dem kleinen Titel – z. B. für „Tag 1 vs. Tag 100“
+    for j, m in enumerate(sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--marke"):
+        text, zeit = m.rsplit("@", 1)
+        von, bis = zeit.split("-")
+        textbild(text.upper(), breite, tmp / f"marke{j}.png", SCHRIFT, 0.10, 0.90)
+        extras.append((f"marke{j}.png", f"{int(hoehe * 0.20)}", f"between(t,{von},{bis})"))
     if option("--zeile"):
         textbild(option("--zeile"), breite, tmp / "zeile.png", SCHRIFT_TITEL, 0.036)
         extras.append(("zeile.png", f"{int(hoehe * 0.145)}", f"lt(t,{ende_ab:.2f})" if option("--ende") else None))

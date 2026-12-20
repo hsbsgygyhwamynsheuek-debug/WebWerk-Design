@@ -100,8 +100,9 @@ Richard hat Teil 1 von "970 darf nicht mehr luegen" selbst in Higgsfield erzeugt
 Ergebnis sah deutlich hochwertiger aus: echte Pixar-Optik, Kino-Licht, Unschaerfe im Hintergrund.
 Aber: 16:9 statt 9:16 und nur 20 s. Darum ab jetzt:
 - Referenz = Standbilder aus seinem Clip (neuer-look-referenz.jpg, media 289961da-...).
-- 67 ist im neuen Look ein Maedchen mit lila Bob, 88 eine Paprika mit Sonnenbrille, 970 Kartoffel mit Hoodie.
-- Immer 9:16 und 30 s angeben, zwei Teile = eine Geschichte (> 60 s fuer Creator Rewards).
+- Figuren im neuen Look: 970 Kartoffel mit Brille und Hoodie, 67 Maedchen mit lila Bob,
+  eine Paprika mit Sonnenbrille (Arbeitsname Peppo, siehe 30), der Direktor als grosse Karotte.
+- Immer 9:16. Laenge: siehe 26. Creator Rewards gibt es erst ab 18 – kein Grund fuer lange Videos.
 - Prompt beginnt mit "High-end Pixar-style 3D animation, cinematic warm light, shallow depth of field".
 
 ## 23. Hashtags in jeden Titel (Richard, 20.12.)
@@ -111,3 +112,59 @@ TikTok-Beschreibung und YouTube-Titel bekommen immer Hashtags, z. B.
 ## 24. Virality Predictor
 Kostet keine Credits. Vor jedem Versand testen. "Der Stuhl" (roh): Hook 28, Halten 86.
 Der Anfang ist unser Schwachpunkt, nicht die Geschichte.
+
+## 25. Warum bisher nichts viral ging (Auswertung 20.12.)
+- Jedes Video bekommt eine Testgruppe (230–700 Aufrufe), 98,8 % davon aus "Fuer dich".
+  Das Konto ist also nicht gesperrt oder gedrosselt.
+- Aber rund 60 % wischen in den ersten 2 Sekunden weg, im Schnitt wird 4–8 s geschaut,
+  nur 2–6 % sehen das Ende. Darum gibt TikTok die Videos nicht an die naechste Gruppe weiter.
+- Gruende: 30–64 s fuer eine einzige Pointe, ruhiger Anfang, Idee musste erst erklaert werden,
+  Figuren sahen jedes Mal anders aus, die Frage am Ende sah fast niemand.
+- 200–700 Aufrufe sind fuer kleine Konten normal (Median laut Buffer 194–433). Viral geht nur,
+  was in der Testgruppe deutlich besser laeuft als der Durchschnitt.
+- Das KI-Label ist nicht der Grund: TikTok und YouTube sagen, es kostet keine Reichweite. Anlassen.
+
+## 26. Das neue Rezept (abgeschaut bei den erfolgreichsten KI-Videos)
+1. Bild 1 zeigt schon den Konflikt oder etwas Seltsames. Kein Vorspann, kein "Hallo".
+2. Bekanntes Format mit "falschen Darstellern": Ueberwachungskamera, Vlog, POV, Tag 1 vs. Tag 100,
+   "In dieser Schule ... ausser mir", Aura. Das Format erklaert sich selbst.
+3. 10 Sekunden, eine Pointe. Das Ende fuehrt zurueck an den Anfang (Loop).
+4. Feste Figuren mit fester Rolle: 970 trocken und Pechvogel, 67 schuechtern und ploetzlich laut,
+   Peppo angeberisch und bekommt Karma, der Direktor streng und heimlich albern.
+5. Ungerechtigkeit, dann Karma. Ohne Ton verstaendlich (Untertitel + Hook oben).
+6. Frage, bei der man Partei ergreift ("Team 67 oder Team 970?", "Welche Note war es wirklich?").
+7. Viel testen, nichts nachbessern: Der beste von 10 Versuchen zaehlt. Gewinner fortsetzen.
+Vorbild: "Fruit Love Island" (KI-Obst, ca. 300 Mio. Aufrufe) – Parodie eines bekannten Formats,
+taegliche Folgen, Cliffhanger, Zuschauer stimmen ab.
+Quellen: buffer.com/resources/longer-tiktoks-get-more-views-data (2025),
+vidiq.com/research/youtube-first-10-videos-study (2026), virlo.ai/data/how-long-should-a-youtube-short-be (2026),
+newsroom.tiktok.com (KI-Label, 2025/2026), blog.youtube/news-and-events/improving-ai-labels-viewers-creators (2026),
+news.designrush.com/tiktok-series-fruit-love-island-ai-format-risk (2026).
+
+## 27. Ueberwachungskamera ist unser staerkster Anfang
+Virality Predictor (Hook-Wert): Ueberwachungskamera 36, Vlog 31, unsere alten Videos 23–28.
+Auch weltweit: Fake-Ueberwachungsvideos (z. B. Hasen auf dem Trampolin) hatten ueber 200 Mio. Aufrufe.
+Prompt-Zusatz: "grainy black-and-white security camera footage, high corner angle, slight fisheye, no timestamp".
+
+## 28. Hashtags: TikTok hoechstens 5, YouTube 3
+TikTok erlaubt nur noch 5 Hashtags, YouTube zeigt hoechstens 3 ueber dem Titel (ab 60 ignoriert es alle).
+Konkrete Themen-Tags bringen mehr als #fyp (dafuer gibt es keinen Beleg).
+TikTok: #schule #lehrer #kianimation #970 + ein Thema. YouTube: Titel + #shorts #schule #lehrer.
+
+## 29. YouTube: jedes Mal auf "Oeffentlich" stellen
+- Uploads von Jugendlichen starten auf "Privat". Beim Hochladen immer "Oeffentlich" waehlen.
+- "Fuer Kinder?" ehrlich beantworten. Schulhumor fuer Jugendliche = "Nein, nicht speziell fuer Kinder".
+- Nie loeschen und neu hochladen (wirkt wie Spam). Immer die Originaldatei hochladen,
+  nie einen TikTok-Download mit Wasserzeichen.
+
+## 30. Die Paprika heisst nie "88"
+"88" ist ein bekannter Neonazi-Code. Die Paprika heisst darum Peppo (Arbeitsname) –
+die Zahl kommt nirgends vor: nicht im Bild, nicht in Texten, nicht in Prompts.
+In Prompts Figuren immer beschreiben statt nummerieren ("the red bell pepper boy with sunglasses").
+
+## 31. Themen und Termine (Stand Dezember 2026)
+- Schulthemen mit Wiedererkennung: KI-Hausaufgaben, Handyverbot, Squishys, Muedigkeit, Noten.
+- Trends: "In dieser Schule haben alle ... ausser mir", "Aura", Adventskalender, Silvester-Konfetti.
+- Thueringen: letzter Schultag Di 22.12., Schule wieder Mo 4.1.2027.
+- Beste Zeit: 18–21 Uhr, Spitze gegen 20 Uhr, Samstag stark.
+- Kinderfreundlich bleiben: kein Schummeln als Vorbild, keine Gewalt, keine Klischees ueber Gruppen.

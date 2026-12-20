@@ -123,7 +123,7 @@ Ablauf aus dem Video:
 7. Mehrere Modelle mit demselben Prompt testen, das beste behalten.
 
 Was wir daraus machen:
-- Feste Figurenbilder fuer 970, 67, 88 einmal erzeugen und fuer jedes Video
+- Feste Figurenbilder fuer 970, 67, Peppo einmal erzeugen und fuer jedes Video
   wiederverwenden (gleicher Look in jedem Video = wiedererkennbare Serie).
 - Hauptmodell bleibt Muse Video 2 (10 s ~10 Credits, deutsche Stimmen gleich dabei).
   Fuer Szenen ohne Sprache Kling Flash als guenstige Alternative testen.
