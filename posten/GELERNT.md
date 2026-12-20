@@ -80,3 +80,13 @@ Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten 
 - Schlusssatz mit Spannung: "Und ganz Deutschland schaut zu."
 - Politik und echte Politiker machen wir NICHT: echte Personen, Streit, Risiko. Wir nehmen nur die Form.
 - Umgesetzt: p65 "Genie oder Albtraum?" als Mini-Doku über die 970.
+
+## 20. Kanal "the_right_eye" (4 Vorbilder): Doku-Format mit echten Personen
+- Alle vier haben denselben Aufbau: Rot, Foto oder Silhouette einer echten Person, ein Schlagwort pro Sekunde, Zahlen, Daten, am Ende eine Frage ("Und du?").
+- Die Reichweite kommt vom Thema (Politik, Milliardäre, Skandale) und von bekannten Gesichtern.
+- Das bauen wir NICHT nach:
+  - Pressefotos sind urheberrechtlich geschützt.
+  - Falsche Behauptungen über echte Menschen sind üble Nachrede.
+  - Politik ist zu riskant für einen 14-Jährigen.
+  - Ein zweites Thema auf dem 970-Kanal verwirrt den Algorithmus.
+- Wenn überhaupt: eigener Kanal, Themen ohne echte Personen, nur prüfbare Fakten mit Quelle und eigene oder KI-erzeugte Bilder.
