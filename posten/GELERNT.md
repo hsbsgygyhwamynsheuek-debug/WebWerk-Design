@@ -65,3 +65,10 @@ Das Video mit 200.000 Likes ist 89 Sekunden lang und folgt einem festen Muster:
 - Am Ende kommt ein Teaser ("Morgen macht er die Garage").
 
 Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten allein") am 23.12.
+
+## 18. Vorbild "Vier Babys" (115k Likes): Aufzählung mit Knick + Karma
+- Satz 1: "Drei sind besonders … und der Letzte ist nur …". Die Aufzählung mit Knick ist der Hook.
+- Der Außenseiter wird ausgelacht, bekommt Hilfe (Hexe, Trank), verwandelt sich und kommt zurück. Die Lacher staunen: Karma.
+- Ein Teil der Reichweite kommt von einer echten bekannten Person (Riton) und ihrem Song. Das machen wir NICHT: keine echten Personen und kein Gesicht von jemand anderem, auch nicht als KI. Stattdessen eigene Figuren, die man wiedererkennt.
+- Einen Trend-Sound legt Richard bei Bedarf selbst in der TikTok-App leise drunter. Dort ist er lizenziert, in unserer Datei nicht.
+- Umgesetzt: p63 "Und der Dritte?" (67 wird golden).
