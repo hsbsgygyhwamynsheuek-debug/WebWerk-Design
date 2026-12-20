@@ -55,3 +55,13 @@ Ab jetzt gilt für jeden Prompt (aus den drei Vorbild-Videos abgeleitet):
   vorbild17 nennt 5 Regeln: Hook in 2 s, Open Loop, ein Bild pro Satz, kurze Sätze/Tempo,
   am Ende auflösen + Frage für die Kommentare.
   Wichtig: Vorher immer erst die gespeicherten Vorbilder ansehen, nicht nur Transkripte.
+
+## 17. Das 200k-Vorbild: Eskalation statt Einzelwitz
+Das Video mit 200.000 Likes ist 89 Sekunden lang und folgt einem festen Muster:
+- In Sekunde 0 sieht man schon etwas Seltsames, und ab 1,5 s fällt der erste Satz.
+- Es gibt einen Konflikt, den jeder kennt (Vater und Sohn).
+- Alle 3–5 Sekunden wird es absurder.
+- Ein Running Gag wird dreimal wiederholt.
+- Am Ende kommt ein Teaser ("Morgen macht er die Garage").
+
+Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten allein") am 23.12.
