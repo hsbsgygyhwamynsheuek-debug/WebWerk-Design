@@ -168,3 +168,24 @@ In Prompts Figuren immer beschreiben statt nummerieren ("the red bell pepper boy
 - Thueringen: letzter Schultag Di 22.12., Schule wieder Mo 4.1.2027.
 - Beste Zeit: 18–21 Uhr, Spitze gegen 20 Uhr, Samstag stark.
 - Kinderfreundlich bleiben: kein Schummeln als Vorbild, keine Gewalt, keine Klischees ueber Gruppen.
+
+## 32. Untertitel: Erkennung zweimal pruefen
+Die Spracherkennung mit Stille-Filter (VAD) verschluckt Rufe ("42!", "Aura!") und setzt Woerter
+manchmal an die falsche Stelle ("Entschuldigung" bei 0 s statt bei 7 s). Deshalb vor dem Fertigstellen
+jede Szene einmal mit und einmal ohne Filter transkribieren und die Zeiten vergleichen.
+Reparatur pro Video in fabrik/muse/korrektur-<name>.json:
+- Wort ersetzen: {"aura": "Aura!"}; leerer Wert loescht das Wort.
+- Wort an fester Stelle einfuegen: {"_zusatz": [[6.7, 8.1, "Entschuldigung."]]}.
+- Zwei Teile eines Worts zusammenhalten: beide Teile auf dasselbe Wort setzen ("KI-Sprachmodell").
+Summen ("Hm", "Mhm") und fremde Schriftzeichen filtert wortuntertitel.py selbst heraus.
+
+## 33. Ueberwachungskamera-Clips auf Farbe pruefen
+Muse faellt in Schwarz-Weiss-Szenen manchmal fuer einen Moment in Farbe zurueck (k31: 0,6 s).
+Pruefen: Saettigung pro Bild messen. Reparatur: ganzen Clip mit ffmpeg "hue=s=0" grau machen –
+das veraendert nur die Farbe, nicht die Szene.
+
+## 34. Erinnerungen kommen nur an, wenn die Sitzung frei ist
+Die Posting-Erinnerungen (18:13 und 20:13 Uhr) laufen in dieser Sitzung. Arbeitet Claude zu der Zeit
+gerade, wartet die Erinnerung – am 20.12. kam sie deshalb erst am naechsten Tag an, viel zu spaet fuer beide Posts.
+Darum: lange Arbeiten vor 18 Uhr beenden. Verspaetete Erinnerungen werden nicht mehr gepusht,
+verpasste Videos rutschen auf den naechsten freien Platz.

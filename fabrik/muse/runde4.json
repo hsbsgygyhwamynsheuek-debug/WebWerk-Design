@@ -195,7 +195,12 @@
    "name": "k24-schlafrhythmus",
    "hook": "Mein Schlafrhythmus in den Ferien",
    "frage": "Wann schläfst du in den Ferien?",
-   "extra": [],
+   "extra": [
+    "--marke",
+    "4 UHR NACHTS@2.5-4.95",
+    "--marke",
+    "12 UHR MITTAGS@4.95-7.5"
+   ],
    "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Frame 1 already in motion: 4 a.m., a dark kid's bedroom lit only by a gaming screen: the potato boy with round black glasses, hair tuft and teal hoodie sits wide awake on his bed with a controller, eyes huge, hyperactive, bouncing, and shouts happily in German: \"Ich bin so wach!\" Hard cut to bright noon in the same bedroom: he lies as a lump under his blanket, a thin ray of sunlight falls through a gap in the curtains onto his face, he hisses like a cartoon vampire, shields his eyes and pulls the blanket over his head, mumbling in German: \"Zu hell.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos, no clocks."
   },
   {
@@ -241,7 +246,7 @@
   {
    "roh": 130,
    "name": "k30-morgenroutine",
-   "hook": "Morgenroutine eines Gewinners",
+   "hook": "Er will jetzt Influencer werden",
    "frage": "Was ist dein Schritt eins?",
    "extra": [],
    "prompt": "High-end Pixar-style 3D animation, bright bathroom in the morning, characters exactly as in the reference image. Format: selfie vlog, the red bell pepper boy with black sunglasses and blue hoodie holds the phone himself and talks into the camera. Frame 1 already in motion: he says confidently in German: \"Morgenroutine eines Gewinners. Schritt eins: kalte Dusche.\" He turns on the shower, gets hit by ice-cold water, yelps, slips on the wet floor and drops out of frame with a loud cartoon crash. A second later only his hand with the phone rises back into frame, sunglasses crooked, hair dripping, and he says weakly in German: \"Schritt zwei: liegen bleiben.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos."
@@ -252,7 +257,8 @@
    "hook": "Er dachte, keiner sieht es",
    "frage": "Wie oft hat er geübt?",
    "extra": [],
-   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of an empty school hallway at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the red bell pepper boy with black sunglasses and blue hoodie, all alone, practises a super cool entrance: he flings a classroom door open and does a slow-motion walk with a hair flip, but trips over his own feet and falls flat on the floor. He gets up, walks back, takes a deep breath and says to himself in German: \"Noch mal.\" He tries again and the door swings back and bonks him softly. He lies on the floor and says quietly in German: \"Noch mal.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos."
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of an empty school hallway at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the red bell pepper boy with black sunglasses and blue hoodie, all alone, practises a super cool entrance: he flings a classroom door open and does a slow-motion walk with a hair flip, but trips over his own feet and falls flat on the floor. He gets up, walks back, takes a deep breath and says to himself in German: \"Noch mal.\" He tries again and the door swings back and bonks him softly. He lies on the floor and says quietly in German: \"Noch mal.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos.",
+   "hinweis": "Rohclip hatte bei 6,9-7,5 s Farbe statt Schwarz-Weiss. Vor dem Fertigstellen grau machen: ffmpeg -i 131.mp4 -vf hue=s=0 -c:a copy 131g.mp4"
   },
   {
    "roh": 132,
