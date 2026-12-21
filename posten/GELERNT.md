@@ -158,7 +158,7 @@ TikTok: #schule #lehrer #kianimation #970 + ein Thema. YouTube: Titel + #shorts 
   nie einen TikTok-Download mit Wasserzeichen.
 
 ## 30. Die Paprika heisst nie "88"
-"88" ist ein bekannter Neonazi-Code. Die Paprika heisst darum Peppo (Arbeitsname) –
+"88" ist ein bekannter Neonazi-Code. Die Paprika heisst darum Peppo (von Richard bestaetigt am 21.12.) –
 die Zahl kommt nirgends vor: nicht im Bild, nicht in Texten, nicht in Prompts.
 In Prompts Figuren immer beschreiben statt nummerieren ("the red bell pepper boy with sunglasses").
 
