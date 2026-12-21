@@ -206,3 +206,12 @@ einer wurde besser, einer schlechter ("NACHTS UM / 2 IN DER MENSA"). Darum bleib
 Eine Version darf hoechstens 256 MiB Dateien haben, ein Hochladen hoechstens 64 MB.
 Stand 21.12. nach k33–k44: etwa 195 MB. Vor der uebernaechsten Runde zuerst bereits gepostete
 Videos aus der Zentrale entfernen (beim Veroeffentlichen den Pfad auf null setzen).
+Stand 21.12. abends nach k45–k65: etwa 252 MB. Fuenf Videos sind fertig, aber noch NICHT hochgeladen
+und noch nicht im Plan: k59, k56, k57, k48, k63 (Termine 20.–22.1., Texte in fabrik/muse/plan/).
+Zuerst gepostete Videos aus der Zentrale entfernen, dann diese fuenf hochladen und eintragen.
+
+## 37. Umlaute in Hook und Frage
+Beim Erzeugen des Schnitt-Skripts mit json.dumps immer ensure_ascii=False setzen. Sonst steht im
+Video "H\u00e4nde" statt "Hände" (passiert bei k45, k49, k52, k56, k63 – vor dem Hochladen bemerkt).
+Auch "Kantine, 2 Uhr nachts" trennte die Zahl ab (Lehre 35) – umgestellt auf "Kantine um 2 Uhr nachts".
+

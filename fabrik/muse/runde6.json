@@ -37,7 +37,7 @@
  {
   "name": "k50-kantine",
   "roh": 150,
-  "hook": "Kantine, 2 Uhr nachts",
+  "hook": "Kantine um 2 Uhr nachts",
   "frage": "Wer war zuerst da?",
   "prompt": "High-end Pixar-style 3D animation, grainy night-vision feel, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of a dark school cafeteria at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the red bell pepper boy with sunglasses sneaks to the big fridge, opens it slowly, a light shines out. Inside sits the principal, a tall carrot man with grey mustache, brown jacket and tie in pajamas eating pudding with a spoon. They stare at each other. the principal, a tall carrot man with grey mustache, brown jacket and tie says in German: \"Du hast nichts gesehen.\" 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
  },
