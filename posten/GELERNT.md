@@ -178,14 +178,31 @@ Reparatur pro Video in fabrik/muse/korrektur-<name>.json:
 - Wort an fester Stelle einfuegen: {"_zusatz": [[6.7, 8.1, "Entschuldigung."]]}.
 - Zwei Teile eines Worts zusammenhalten: beide Teile auf dasselbe Wort setzen ("KI-Sprachmodell").
 Summen ("Hm", "Mhm") und fremde Schriftzeichen filtert wortuntertitel.py selbst heraus.
+- Fasst der Filter mehrere Woerter zu einem langen Stueck zusammen ("68." von 6,3 bis 7,6 s),
+  alle Woerter dieses Stuecks mit Zeiten aus dem Lauf ohne Filter neu setzen. Sonst stimmt die
+  Reihenfolge nicht ("68. Seite" statt "Seite 68."). Danach die "Erkannt:"-Zeile lesen.
+- Namen pruefen: Whisper schreibt "Pepo", richtig ist "Peppo".
 
 ## 33. Ueberwachungskamera-Clips auf Farbe pruefen
 Muse faellt in Schwarz-Weiss-Szenen manchmal fuer einen Moment in Farbe zurueck (k31: 0,6 s).
 Pruefen: Saettigung pro Bild messen. Reparatur: ganzen Clip mit ffmpeg "hue=s=0" grau machen –
 das veraendert nur die Farbe, nicht die Szene.
+Auch ein leichter Farbstich zaehlt (k42: Saettigung bis 33 in jedem Bild) – ebenfalls grau machen.
 
 ## 34. Erinnerungen kommen nur an, wenn die Sitzung frei ist
 Die Posting-Erinnerungen (18:13 und 20:13 Uhr) laufen in dieser Sitzung. Arbeitet Claude zu der Zeit
 gerade, wartet die Erinnerung – am 20.12. kam sie deshalb erst am naechsten Tag an, viel zu spaet fuer beide Posts.
 Darum: lange Arbeiten vor 18 Uhr beenden. Verspaetete Erinnerungen werden nicht mehr gepusht,
 verpasste Videos rutschen auf den naechsten freien Platz.
+
+## 35. Hook-Umbruch im ersten Bild lesen
+wortuntertitel.py teilt Hook und Frage in der Zeichenmitte. Dabei kann eine Zahl von ihrem Wort
+getrennt werden: "SCHULHOF, 3 / UHR NACHTS" (k42). Deshalb im Kontaktbogen das erste und letzte Bild
+lesen und notfalls den Text umstellen ("Schulhof um 3 Uhr nachts" ergibt "SCHULHOF UM / 3 UHR NACHTS").
+Eine feste Regel im Skript ("Zeile 1 endet nie mit einer Zahl") wurde an 101 alten Hooks getestet:
+einer wurde besser, einer schlechter ("NACHTS UM / 2 IN DER MENSA"). Darum bleibt es beim Lesen.
+
+## 36. Posting-Zentrale: Platz pro Version
+Eine Version darf hoechstens 256 MiB Dateien haben, ein Hochladen hoechstens 64 MB.
+Stand 21.12. nach k33–k44: etwa 195 MB. Vor der uebernaechsten Runde zuerst bereits gepostete
+Videos aus der Zentrale entfernen (beim Veroeffentlichen den Pfad auf null setzen).

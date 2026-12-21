@@ -76,10 +76,11 @@
   {
    "roh": 142,
    "name": "k42-schneemann",
-   "hook": "Schulhof, 3 Uhr nachts",
+   "hook": "Schulhof um 3 Uhr nachts",
    "frage": "Was machen die da drin?",
    "extra": [],
-   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of a snowy schoolyard at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: a big snowman with a pebble nose and a scarf stands alone in the middle of the yard, snow falling. Slowly its head turns and it looks straight into the camera. Then it waddles to the school entrance and knocks three times. The door opens: the principal, the tall carrot man with grey mustache, wearing striped pajamas and holding a mug, looks at the snowman and says in German: \"Du bist spät.\" He lets it in and the door closes. 9:16 vertical. No on-screen text, no subtitles, no logos."
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of a snowy schoolyard at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: a big snowman with a pebble nose and a scarf stands alone in the middle of the yard, snow falling. Slowly its head turns and it looks straight into the camera. Then it waddles to the school entrance and knocks three times. The door opens: the principal, the tall carrot man with grey mustache, wearing striped pajamas and holding a mug, looks at the snowman and says in German: \"Du bist spät.\" He lets it in and the door closes. 9:16 vertical. No on-screen text, no subtitles, no logos.",
+   "hinweis": "Rohclip leicht getoent (SATMAX bis 33). Vor dem Fertigstellen grau machen: ffmpeg -i 142.mp4 -vf hue=s=0 -c:a copy 142g.mp4"
   },
   {
    "roh": 143,
