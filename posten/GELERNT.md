@@ -278,3 +278,14 @@ Belegte Ideen fuer weitere Folgen:
   Der Hausmeister in Tennessee ist schwerhoerig: nicht "taub" schreiben.
 - Virality Predictor nimmt hoechstens 16 s. Anfangsszene k70: Hook 31, gesamt 44. Also nicht besser als unsere Vlog-Videos (31).
 - Untertitel bei zusammengeschnittenen Szenen: Die Erkennung setzt Woerter an falsche Stellen ("Danke!" 9 s zu frueh). Jede Szene einzeln messen.
+
+## 43. Profil-Zahlen vom 22.12., 18:49 Uhr (drei Screenshots, nicht alle Videos sichtbar)
+- Alle sichtbaren Videos liegen zwischen 187 und 686 Aufrufen. Keins kam ueber diese Stufe hinaus.
+- Deutsche Geschichten mit Gefuehl im Pixar-Look (Papas Werkstatt, Regenschirme-Beerdigung, Faesser, Sohn 20 Jahre spaeter):
+  588-672, Median 639. Deutsche Wissensvideos (Papier falten, Zwei-Minuten-Regel, Unerledigtes): 658-686.
+- Weiss auf Schwarz mit englischem Text: Median 222 (190-611). Teil-2-Folgen: 266 und 266. "970 darf nicht luegen": 250. "Test morgen": 221.
+- "Alle Ferien" (neuer Stil): 326 nach rund drei Stunden, also noch nicht vergleichbar. "Lauter, bitte", "Weihnachtsmann", "Lehrerzimmer" waren nicht im Bild.
+- Schluss: Deutsch und echte Geschichte oder echtes Wissen schlagen englische Motivationstafeln und Gag-Folgen. Aufrufe allein erklaeren
+  nicht, warum: dafuer braucht es Wiedergabezeit pro Video.
+- Kanalname "Disziplin" passt nicht zu den Kartoffel-Geschichten. Dasselbe STOP-Video steht vier Mal im Profil.
+- Das alte Video "Test morgen" zeigt noch die "88" gross auf der Paprika -> Richard gebeten, es auf privat zu stellen.
