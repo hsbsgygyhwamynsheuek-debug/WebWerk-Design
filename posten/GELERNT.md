@@ -235,7 +235,9 @@ Verliebt -> Abfuhr -> alle lachen -> allein und traurig -> Freund hilft -> Train
 Was wir uebernehmen: Demuetigung in den ersten Sekunden, Helfer, Training, Zeitsprung, Staunen, Gerechtigkeit.
 Was wir NICHT uebernehmen: Witze uebers Gewicht oder Aussehen, Marken im Bild (Auto, Kleidung), Dialoge,
 echt wirkende Menschen. Unsere Fassung loest auf, statt mit Cliffhanger zu enden (keine Teil-Videos).
-Erster Versuch: k66 "Ein Klimmzug" (35 s, 4 Szenen, 60 Credits, weil zwei Szenen neu mussten). Laeuft am 23.12. um 20:30.
+Erster Versuch: k66 "Ein Klimmzug" (35 s, 6 Generierungen; angekuendigt 60 Credits, abgebucht 0). Laeuft am 23.12. um 20:30.
 Prompt-Fallen: "tracksuit" ergibt drei Streifen am Aermel (Marke) - schreibe "plain sweater without stripes".
 Das Referenzbild bringt manchmal eine schwebende Zahl mit - schreibe "no numbers floating above heads".
 Mit den Zahlen der 10-Sekunden-Videos vergleichen: Lohnen sich 35 s Geschichte?
+Credits: Am 21.12. und 22.12. wurden manche Muse-Videos mit 0 statt 10 Credits gebucht. Vermutlich ein
+taegliches Gratis-Kontingent, die Regel ist nicht bestaetigt. Nach jeder Runde in "transactions" nachsehen.
