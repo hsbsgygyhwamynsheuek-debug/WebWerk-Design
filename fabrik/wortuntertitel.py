@@ -15,6 +15,8 @@ korrektur.json (optional): {"falsch": "richtig", ...} – ersetzt falsch erkannt
 --zeile "…"  optionale zweite Zeile darunter.
 --frage "Und du?"  zeigt die Frage an die Zuschauer groß und gelb in den letzten 2,5 Sekunden.
 --ende "Teil 2 folgt"  dunkelt die letzten 2,5 Sekunden ab und zeigt den Text groß in der Mitte.
+--ton roh.mp4 --versatz 0.8  Wörter im ungekürzten Original erkennen und um 0,8 s vorziehen
+  (gekürzter Ton führt sonst zu Erkennungsfehlern).
 --marke "TAG 1@2.5-4"  (mehrfach) zeigt einen großen weißen Zwischentitel im angegebenen Zeitraum.
 """
 import json
@@ -91,7 +93,7 @@ def main():
     breite, hoehe = 1080, 1920  # TikTok-Standard; 720p wirkt auf dem Handy weich
     # "_zusatz": [[start, ende, "Wort"], ...] ergänzt Wörter, die die Erkennung verschluckt (z. B. Schreie)
     zusatz = korrektur.pop("_zusatz", [])
-    liste = woerter(ein)
+    liste = woerter(option("--ton") or ein)
     for eintrag in liste:
         # Fremdzeichen aus Erkennungsfehlern entfernen (z. B. chinesische Zeichen)
         wort = "".join(z for z in eintrag[2] if z.isascii() or z in "äöüÄÖÜß„“…–")
@@ -99,6 +101,8 @@ def main():
     # leere Korrektur = Wort weglassen; Summen ("Hm", "Mhm") wird nie als Untertitel gezeigt
     liste = [e for e in liste if e[2] and not re.fullmatch(r"[HhMm]+[.,!?…]*", e[2])]
     liste = sorted(liste + [list(z) for z in zusatz])
+    versatz = float(option("--versatz") or 0)
+    liste = [[max(0, a - versatz), b - versatz, t] for a, b, t in liste if b - versatz > 0.15]
     print("Erkannt:", " ".join(t for _, _, t in liste))
 
     tmp = Path(tempfile.mkdtemp())
@@ -167,8 +171,8 @@ def main():
         filter_.append(f"[v{i}][{i + n}:v]overlay=(W-w)/2:H*0.74-h/2:"
                        f"enable='between(t,{start:.3f},{min(ende, ende_ab if option('--ende') else ende):.3f})'[v{i + 1}]")
     befehl = ["ffmpeg", "-v", "error", "-y", *eingaben, "-filter_complex", ";".join(filter_),
-              "-map", f"[v{len(liste)}]", "-map", "0:a?", "-c:v", "libx264", "-crf", "18",
-              "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+              "-map", f"[v{len(liste)}]", "-map", "0:a?", "-c:v", "libx264", "-crf", "15",
+              "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
               "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-movflags", "+faststart", aus]
     subprocess.run(befehl, check=True)
     print("Fertig:", aus)

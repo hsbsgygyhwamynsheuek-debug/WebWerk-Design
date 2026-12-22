@@ -215,3 +215,15 @@ Beim Erzeugen des Schnitt-Skripts mit json.dumps immer ensure_ascii=False setzen
 Video "H\u00e4nde" statt "Hände" (passiert bei k45, k49, k52, k56, k63 – vor dem Hochladen bemerkt).
 Auch "Kantine, 2 Uhr nachts" trennte die Zahl ab (Lehre 35) – umgestellt auf "Kantine um 2 Uhr nachts".
 
+
+## 38. Alle Videos nachgeschaerft (22.12.)
+- Hook macht neugierig, statt das Thema zu nennen: "Das hätte er nie sehen dürfen" statt "Lehrerzimmer, nachts".
+  Neue Hooks auf 32 Videos, YouTube-Titel passend dazu.
+- Ruhigen Anfang wegschneiden (0,8 s und mehr) hat im Virality Predictor NICHT geholfen. Alt gegen neu, Gesamtwert:
+  k55 45/43, k26 47/46, k62 47/46. Nur neuer Hook ohne Schnitt: k51 45/46. Alles kleine Unterschiede.
+  Deshalb grosse Schnitte zurueckgenommen, nur kleine (unter 0,8 s, nicht getestet) sind geblieben.
+- Der Predictor reagiert kaum auf Text. Ob die Hooks wirklich besser sind, zeigen nur echte Zahlen.
+- Hoechstens 2 Predictor-Auftraege gleichzeitig, etwa 7 bis 20 Minuten pro Paar.
+- Nach einem Schnitt die Woerter immer am ungeschnittenen Clip erkennen (--ton, --versatz),
+  sonst erfindet die Erkennung Text ("Copyright WDR 2020").
+- Datumsgebundene Hooks pruefen: "Der schlimmste Tag des Jahres" gehoert auf den ersten Schultag (4.1.).
