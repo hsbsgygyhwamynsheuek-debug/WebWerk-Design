@@ -31,3 +31,31 @@ Vorgehen: 1. Referenzen in Stichpunkten auswerten. 2. Farbtabelle.
 vergleichen. 5. Die drei größten Unterschiede nennen und beheben.
 6. Erst dann die anderen Welten.
 ```
+
+## Ausgefülltes Beispiel
+
+```
+Rolle: Du bist Art Director und Luau-Entwickler für ein Roblox-Spiel im Voxel-Stil.
+
+Spielidee: Der Spieler sammelt Kristalle auf einer runden Insel und läuft zum Start zurück.
+Referenzen: Bild 1 und 2: Farben und Boden · Bild 3: Aufbau links/rechts vom Weg ·
+Bild 4 bis 6: Takt der Belohnungs-Animation.
+Übernimm daraus nur Prinzipien (Farbkraft, Stufen, Takt der Animation).
+Baue keine Figuren, Logos oder Namen nach.
+
+Welt: Grünes Tal, Stimmung fröhlich, sonnig, frech
+Farben: Boden 92,208,44 und derselbe Ton satter und dunkler als Schachbrett,
+Klippe 178,92,44, Laub Grün mit Violett 142,44,196 als Gegenfarbe,
+Akzent Pilzrot 238,42,48, Himmel kräftiges Blau. Tagsüber kaum Dunst.
+
+Formen: nur Quader. Zwei Felsbögen mit Graskante rahmen den Blick vom Start ein.
+Drei Riesenpilze je Startplatz, höher als die Figur. Punkte als Würfel auf den Stufen.
+Der Startplatz ist warm gelb und orange kariert und hebt sich vom Gras ab.
+Davor eine leuchtende, gestrichelte Startlinie.
+
+Technik: --!strict, nur Deko ohne Kollision. Höchstens 4000 Deko-Teile am PC
+und 2000 am Handy. Zähle nach und nenne die echten Zahlen.
+
+Vorgehen: Bau es, rendere ein Bild aus Spielersicht, lege es neben die Referenz,
+nenne die drei größten Unterschiede, behebe sie und zeig mir Vorher und Nachher.
+```

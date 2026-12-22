@@ -26,7 +26,12 @@ jeder Block eine klare Farbe, eine klare Kante und einen Grund hat.
 - Jede höhere Lage eines Objekts wird 6–8 % heller. Das zeichnet die Kanten,
   auch ohne Schatten.
 - Sammelbares hat eine Farbe, die in der Landschaft nicht vorkommt.
-- Wenig Dunst (`Atmosphere.Density` unter 0,2). Dunst frisst Sättigung.
+- Tagsüber kaum Dunst (`Atmosphere.Density` um 0,07). Dunst frisst Sättigung,
+  und die Ferne wird grau. Nur nachts darf es mehr sein.
+- **Gegenfarbe ins Laub:** Violett auf Gras, Türkis auf Sand. Ein Teil der Pflanzen
+  reicht, sonst ist die Welt nur grün auf grün.
+- **Schachbrett aus einer Farbe:** Der zweite Ton ist derselbe Farbton, nur satter
+  (+0,13) und dunkler (× 0,86). Grau dazumischen macht den Boden schmutzig.
 
 ## Form
 
@@ -38,6 +43,13 @@ jeder Block eine klare Farbe, eine klare Kante und einen Grund hat.
   Zapfen in verschiedenen Längen. Dazu einzelne vorstehende Steine.
 - Drei Größen mischen: ein großes Wahrzeichen, mittlere Bäume, kleine Pilze und
   Blumen. Nur mittlere Teile wirken leer.
+- **Blick einrahmen:** Links und rechts vom Start steht etwas Hohes (Felsbogen,
+  Mauer), dazwischen liegt das Ziel. Eine offene Wiese wirkt sonst leer.
+- **Etwas Großes nah an die Kamera:** Ein Pilz, der höher ist als die Figur, zeigt
+  den Maßstab. Lauter Kleinkram in der Ferne tut das nicht.
+- Punkte und Verzierungen stehen als kleine Würfel auf den Stufen. Flach an der
+  Wand sehen sie aus wie Fenster.
+- Große glatte Mauern mit einzelnen vorstehenden Ziegeln aufbrechen.
 - Objekte in 90°-Schritten drehen. Beliebige Winkel sehen nach Unfall aus.
 
 ## Leistung (Handy zuerst)
