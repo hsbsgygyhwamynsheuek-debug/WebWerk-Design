@@ -241,3 +241,15 @@ Das Referenzbild bringt manchmal eine schwebende Zahl mit - schreibe "no numbers
 Mit den Zahlen der 10-Sekunden-Videos vergleichen: Lohnen sich 35 s Geschichte?
 Credits: Am 21.12. und 22.12. wurden manche Muse-Videos mit 0 statt 10 Credits gebucht. Vermutlich ein
 taegliches Gratis-Kontingent, die Regel ist nicht bestaetigt. Nach jeder Runde in "transactions" nachsehen.
+
+## 40. Vorbild "Die Neue" (71 s, von Richard am 22.12. geschickt)
+Aufbau: Lehrerin stellt die Neue vor -> Spott, die Klasse lacht -> im Flur bedraengt -> sie bleibt ruhig und
+kontert -> einer hilft ihr -> Eifersucht -> Schluss mitten im Drama. Alles mit Dialog, 2-3 Saetze pro Szene.
+Uebernehmen: neue Figur als Anlass, klarer Fiesling, Helfer, ruhiger Konter.
+NICHT uebernehmen: sexy angezogene Schuelerinnen, Marken, Drohungen mit "Klapse", offenes Ende.
+Unsere Fassung k67: Die Neue ist eine Zwiebel. Wer sie aergert, muss weinen (Karma aus der Figur selbst).
+k67 ist fertig (28 s, 3 Szenen, 0 Credits abgebucht), laeuft am 25.12. um 20:30.
+Neue Figuren gleich halten: Szene 1 nur mit Text erzeugen, Standbild der Figur ausschneiden, hochladen und ab
+Szene 2 als zweites Referenzbild mitgeben (Zoe: 8fdd590b-a360-4856-be0e-3187bd7c326d). Klappt sehr gut.
+Die Spracherkennung laesst Schluchzen und Ausrufe weg: Untertitel immer gegen den Prompt pruefen.
+Die Posting-Zentrale ist voll (256 MiB). Neue Videos erst hochladen, wenn gepostete heraus sind.
