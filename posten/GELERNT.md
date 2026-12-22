@@ -227,3 +227,15 @@ Auch "Kantine, 2 Uhr nachts" trennte die Zahl ab (Lehre 35) – umgestellt auf "
 - Nach einem Schnitt die Woerter immer am ungeschnittenen Clip erkennen (--ton, --versatz),
   sonst erfindet die Erkennung Text ("Copyright WDR 2020").
 - Datumsgebundene Hooks pruefen: "Der schlimmste Tag des Jahres" gehoert auf den ersten Schultag (4.1.).
+
+## 39. Vorbild "Glow-up" (74 s, von Richard am 22.12. geschickt)
+Aufbau, etwa 8 Sekunden pro Szene, jede Szene ein Ort:
+Verliebt -> Abfuhr -> alle lachen -> allein und traurig -> Freund hilft -> Training (2 Szenen)
+-> "9 Monate spaeter" -> alle staunen "Wer ist das?" -> Schluss, BEVOR man ihn sieht (alle fragen nach Teil 2).
+Was wir uebernehmen: Demuetigung in den ersten Sekunden, Helfer, Training, Zeitsprung, Staunen, Gerechtigkeit.
+Was wir NICHT uebernehmen: Witze uebers Gewicht oder Aussehen, Marken im Bild (Auto, Kleidung), Dialoge,
+echt wirkende Menschen. Unsere Fassung loest auf, statt mit Cliffhanger zu enden (keine Teil-Videos).
+Erster Versuch: k66 "Ein Klimmzug" (35 s, 4 Szenen, 60 Credits, weil zwei Szenen neu mussten). Laeuft am 23.12. um 20:30.
+Prompt-Fallen: "tracksuit" ergibt drei Streifen am Aermel (Marke) - schreibe "plain sweater without stripes".
+Das Referenzbild bringt manchmal eine schwebende Zahl mit - schreibe "no numbers floating above heads".
+Mit den Zahlen der 10-Sekunden-Videos vergleichen: Lohnen sich 35 s Geschichte?
