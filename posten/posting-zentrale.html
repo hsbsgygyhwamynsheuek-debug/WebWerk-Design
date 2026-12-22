@@ -84,7 +84,8 @@ h1{font-stretch:112%;font-weight:800;font-size:clamp(34px,6vw,52px);line-height:
     <div><h3>1. Erinnerung kommt</h3><p>Dein iPhone-Kalender meldet sich 15 Minuten vorher. Dazu schreibt dir Claude im Chat.</p></div>
     <div><h3>2. Video speichern</h3><p>„Video speichern" tippen. Klappt das nicht: „Video öffnen", dann Teilen-Symbol und „Video sichern".</p></div>
     <div><h3>3. Posten</h3><p>In TikTok das Video wählen, Beschreibung einfügen, unter „Weitere Optionen" „KI-generierte Inhalte" einschalten.</p></div>
-    <div><h3>4. Abhaken</h3><p>„Gepostet" ankreuzen. Claude sieht das und macht rechtzeitig Nachschub.</p></div>
+    <div><h3>4. YouTube</h3><p>Dasselbe Video als Short hochladen, YouTube-Titel einfügen. „Nein, nicht speziell für Kinder", „Veränderte oder synthetische Inhalte: Ja", Sichtbarkeit „Öffentlich".</p></div>
+    <div><h3>5. Abhaken</h3><p>„Gepostet" ankreuzen. Claude sieht das und macht rechtzeitig Nachschub.</p></div>
   </div>
 </section>
 
@@ -131,8 +132,10 @@ function render(){
         '<div class="time">' + esc(r.time) + '</div><div>' +
         '<p class="ttl">' + esc(r.title) + '</p>' +
         (late ? '<p class="note">Verpasst? Einfach jetzt posten, dann abhaken.</p>' : '') +
-        (r.file ? '<p class="cap">' + esc(r.caption) + '</p><div class="acts">' +
+        (r.file ? '<p class="cap">' + esc(r.caption) + '</p>' +
+            (r.yt ? '<p class="cap"><b>YouTube:</b> ' + esc(r.yt) + '</p>' : '') + '<div class="acts">' +
             '<button class="b main" data-act="copy">Text kopieren</button>' +
+            (r.yt ? '<button class="b" data-act="copyyt">YouTube-Titel kopieren</button>' : '') +
             (dl ? '<button class="b" data-act="save">Video speichern</button>' : '') +
             '<a class="b" href="' + esc(r.file) + '">Video öffnen</a>' +
             '<label class="chk"><input type="checkbox" data-act="posted"' + (r.posted ? ' checked' : '') + '> Gepostet</label></div>'
@@ -149,6 +152,11 @@ $('#plan').addEventListener('click', async e => {
     try { await navigator.clipboard.writeText(r.caption); el.textContent = 'Kopiert ✓'; }
     catch { el.textContent = 'Bitte Text lange drücken'; }
     setTimeout(() => { el.textContent = 'Text kopieren'; }, 2200);
+  }
+  if (el.dataset.act === 'copyyt') {
+    try { await navigator.clipboard.writeText(r.yt); el.textContent = 'Kopiert ✓'; }
+    catch { el.textContent = 'Bitte Text lange drücken'; }
+    setTimeout(() => { el.textContent = 'YouTube-Titel kopieren'; }, 2200);
   }
   if (el.dataset.act === 'save') {
     el.textContent = 'Lädt …';

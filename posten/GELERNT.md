@@ -264,3 +264,17 @@ Laeuft am 26.12. um 20:30.
 Belegte Ideen fuer weitere Folgen:
 - Tennessee 2018: Kindergartenkinder lernen Gebaerdensprache und gratulieren dem gehoerlosen Hausmeister (GMA, CBS, Time).
 - Texas 2023: Schueler sammeln ueber 200.000 Dollar, damit der 80-jaehrige Hausmeister in Rente gehen kann (CBS, ABC).
+
+## 42. Warum noch nichts viral ging, zweite Auswertung (22.12.)
+- 12 Videos sind gepostet. 8 davon sind alter Stil (Standbild-Look oder lange Gags), nur 4 sind neuer Stil (seit 21.12.).
+  Fuer diese 4 liegen noch keine Zahlen vor. Alte Zahlen siehe 25: rund 60 % wischen in 2 s weg, 2-6 % sehen das Ende.
+- Unterschied zu Richards viralen Vorbildern: Dort traegt ein Gefuehl die Geschichte (Mitleid -> gute Tat -> Umarmung),
+  bei uns war es fast immer nur ein Gag. Gags schaut man, Geschichten schickt man weiter. Das ist unsere Vermutung, kein Messwert.
+- Auf TikTok gibt es extrem viel KI-Video: laut Kapwing-Studie (Juni 2026) rund 59 % der Videos bei neuen Konten.
+  Ein austauschbarer KI-Gag faellt dort nicht auf. (Kapwing verkauft selbst KI-Videotools.)
+- Folge: 20:30 Uhr ist jetzt der Platz fuer Geschichten (30 s, wahr, mit Umarmung), 18:30 Uhr fuer kurze Gags.
+- Neue feste Figur: der alte Auberginen-Hausmeister, Referenz 8d6d678d-f3c7-411c-b903-08941c4c41d8.
+- k69 "80 und er putzt noch" (27.12. 20:30), k70 "Die stille Ueberraschung" (24.12. 20:30). Belegt durch CBS u. a., frei erzaehlt.
+  Der Hausmeister in Tennessee ist schwerhoerig: nicht "taub" schreiben.
+- Virality Predictor nimmt hoechstens 16 s. Anfangsszene k70: Hook 31, gesamt 44. Also nicht besser als unsere Vlog-Videos (31).
+- Untertitel bei zusammengeschnittenen Szenen: Die Erkennung setzt Woerter an falsche Stellen ("Danke!" 9 s zu frueh). Jede Szene einzeln messen.
