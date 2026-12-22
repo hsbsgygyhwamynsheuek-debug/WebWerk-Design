@@ -253,3 +253,14 @@ Neue Figuren gleich halten: Szene 1 nur mit Text erzeugen, Standbild der Figur a
 Szene 2 als zweites Referenzbild mitgeben (Zoe: 8fdd590b-a360-4856-be0e-3187bd7c326d). Klappt sehr gut.
 Die Spracherkennung laesst Schluchzen und Ausrufe weg: Untertitel immer gegen den Prompt pruefen.
 Die Posting-Zentrale ist voll (256 MiB). Neue Videos erst hochladen, wenn gepostete heraus sind.
+
+## 41. Vorbild "Regenschirme" (Instagram, rund 1,9 Mio. Likes, von Richard am 22.12. geschickt)
+Aufbau: kleine gute Tat -> Gegenueber macht etwas daraus -> Wiedersehen, Dank, Umarmung. 25 s, Pixar-Look, wenig Text.
+Richards Idee: Geschichten "nach einer wahren Begebenheit". Regel: "wirklich passiert" nur, wenn mindestens zwei
+unabhaengige Quellen es belegen. Keine echten Namen oder Gesichter, Ort und Jahr reichen. Keine fremden Echtaufnahmen.
+k68 "Das rosa Shirt": Pink Shirt Day, Nova Scotia (Kanada) 2007. Belegt durch Wikipedia "Pink Shirt Day",
+pinkshirtday.ca und museum.novascotia.ca. Frei erzaehlt: im Original kauften aeltere Schueler die 50 Shirts, nicht eine Zwiebel.
+Laeuft am 26.12. um 20:30.
+Belegte Ideen fuer weitere Folgen:
+- Tennessee 2018: Kindergartenkinder lernen Gebaerdensprache und gratulieren dem gehoerlosen Hausmeister (GMA, CBS, Time).
+- Texas 2023: Schueler sammeln ueber 200.000 Dollar, damit der 80-jaehrige Hausmeister in Rente gehen kann (CBS, ABC).
