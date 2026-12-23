@@ -1,0 +1,351 @@
+[
+ {
+  "nr": 13,
+  "name": "m13-handys",
+  "datum": "2026-12-20",
+  "zeit": "18:30",
+  "rede": [
+   "K: Ich hab zwei Handys."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, classroom, the teacher shouts that all phones must go on the desk, everyone slowly puts one phone down, potato 970 calmly puts down two phones.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich hab zwei Handys.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n7.png"
+ },
+ {
+  "nr": 14,
+  "name": "m14-witz",
+  "datum": "2026-12-20",
+  "zeit": "20:30",
+  "rede": [
+   "P: Ich hab einen Witz.",
+   "K: Noch einen."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, school yard, peach 67 nervously tells potato 970 a joke, 970 has never laughed in his life.\nShot 2 (2-5 s): close-up, peach 67 says in German, high, nervous boy voice: \"Ich hab einen Witz.\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Noch einen.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n5.png"
+ },
+ {
+  "nr": 21,
+  "name": "m21-geheimnis",
+  "datum": "2026-12-25",
+  "zeit": "18:30",
+  "rede": [
+   "X: Niemand hat ihn je ankommen sehen."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, dark empty school hallway at dawn, potato 970 is already standing there alone, nobody saw him arrive, slow eerie push-in, other kids peek around the corner.\nShot 2 (2-6 s): close-up, an off-screen narrator says in German, deep, calm, mysterious voice: \"Niemand hat ihn je ankommen sehen.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, narrator voice-over, no lip-sync needed. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh/szene4.png"
+ },
+ {
+  "nr": 27,
+  "name": "m27-letzte-stunde",
+  "datum": "2026-12-28",
+  "zeit": "18:30",
+  "rede": [
+   "P: Ist hier noch jemand?",
+   "K: Ich bin immer hier."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, empty classroom after the last lesson, lights flickering, peach 67 comes back for his bag, suddenly potato 970 is sitting in the dark corner.\nShot 2 (2-5 s): close-up, peach 67 says in German, high, nervous boy voice: \"Ist hier noch jemand?\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich bin immer hier.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n8.png"
+ },
+ {
+  "nr": 28,
+  "name": "m28-woche",
+  "datum": "2026-12-28",
+  "zeit": "20:30",
+  "rede": [
+   "P: Warum ist erst Donnerstag?"
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, peach 67 slumps at his desk, exhausted, the wall calendar flips day after day but it is only Thursday.\nShot 2 (2-6 s): close-up, peach 67 says in German, high, nervous boy voice: \"Warum ist erst Donnerstag?\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh/szene3.png"
+ },
+ {
+  "nr": 32,
+  "name": "m32-armdruecken",
+  "datum": "2026-12-30",
+  "zeit": "20:30",
+  "rede": [
+   "K: Bist du dir sicher?",
+   "N: Nein. Gar nicht."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, cafeteria table, the pineapple new kid challenges potato 970 to arm wrestling, the whole class gathers around.\nShot 2 (2-5 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Bist du dir sicher?\"\nShot 3 (5-8 s): close-up, the pineapple new kid says in German, cheerful voice: \"Nein. Gar nicht.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n2.png"
+ },
+ {
+  "nr": 33,
+  "name": "m33-silvester",
+  "datum": "2026-12-31",
+  "zeit": "18:30",
+  "rede": [
+   "K: Frohes neues Jahr, Pfirsich."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, New Year's Eve at midnight, fireworks outside the window, potato 970 stands stiffly next to peach 67.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Frohes neues Jahr, Pfirsich.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n1.png"
+ },
+ {
+  "nr": 34,
+  "name": "m34-schnee",
+  "datum": "2026-12-31",
+  "zeit": "20:30",
+  "rede": [
+   "P: Bauen wir einen Schneemann?",
+   "K: Aber einen großen."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, snowy school yard, potato 970 glares at the snow, peach 67 holds a snowball and asks him hopefully.\nShot 2 (2-5 s): close-up, peach 67 says in German, high, nervous boy voice: \"Bauen wir einen Schneemann?\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Aber einen großen.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n5.png"
+ },
+ {
+  "nr": 35,
+  "name": "m35-zahl-2027",
+  "datum": "2027-01-01",
+  "zeit": "18:30",
+  "rede": [
+   "P: Das ist doch unfair!"
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, peach 67 opens his New Year fortune card, reads it, and is outraged.\nShot 2 (2-6 s): close-up, peach 67 says in German, high, nervous boy voice: \"Das ist doch unfair!\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh/szene3.png"
+ },
+ {
+  "nr": 36,
+  "name": "m36-eltern",
+  "datum": "2027-01-01",
+  "zeit": "20:30",
+  "rede": [
+   "K: Meine sind stolz auf mich."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, classroom, the teacher announces she will call all parents today, every kid panics, only potato 970 sits relaxed and proud.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Meine sind stolz auf mich.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n7.png"
+ },
+ {
+  "nr": 37,
+  "name": "m37-bei-null",
+  "datum": "2027-01-02",
+  "zeit": "18:30",
+  "rede": [
+   "X: Jeden Morgen geht die Zahl runter.",
+   "X: Und keiner weiß, warum."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, dark classroom, a mysterious counter on the wall slowly ticks down, peach 67 watches it nervously, potato 970 stands in the shadow.\nShot 2 (2-5 s): close-up, an off-screen narrator says in German, deep, calm, mysterious voice: \"Jeden Morgen geht die Zahl runter.\"\nShot 3 (5-8 s): close-up, an off-screen narrator says in German, deep, calm, mysterious voice: \"Und keiner weiß, warum.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, narrator voice-over, no lip-sync needed. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh/szene5.png"
+ },
+ {
+  "nr": 38,
+  "name": "m38-geburtstag",
+  "datum": "2027-01-02",
+  "zeit": "20:30",
+  "rede": [
+   "K: Bitte. Keiner singt.",
+   "A: Zu spät. Wir singen."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, classroom, a birthday cake with candles is carried to potato 970, the kids take a breath to sing, 970 raises his hand.\nShot 2 (2-5 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Bitte. Keiner singt.\"\nShot 3 (5-8 s): close-up, pepper Peppo says in German, loud, excited voice: \"Zu spät. Wir singen.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n4.png"
+ },
+ {
+  "nr": 39,
+  "name": "m39-test-zurueck",
+  "datum": "2027-01-03",
+  "zeit": "18:30",
+  "rede": [
+   "K: Du hast eine Eins.",
+   "K: Ich hab dir geholfen."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, POV from a student's desk, potato 970 leans over and slowly hands back a graded test.\nShot 2 (2-5 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Du hast eine Eins.\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich hab dir geholfen.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n6.png"
+ },
+ {
+  "nr": 40,
+  "name": "m40-nachricht",
+  "datum": "2027-01-03",
+  "zeit": "20:30",
+  "rede": [
+   "K: Bist du noch wach?"
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, dark bedroom at 3 am, peach 67 wakes up to a glowing phone, then cut to potato 970 typing in the dark, face lit by the screen.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Bist du noch wach?\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n1.png"
+ },
+ {
+  "nr": 41,
+  "name": "m41-erster-tag",
+  "datum": "2027-01-04",
+  "zeit": "18:30",
+  "rede": [
+   "K: Ihr seid spät dran."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, first school day after the holidays, kids rush in late through the door, potato 970 is already sitting there, arms crossed.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ihr seid spät dran.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh/szene4.png"
+ },
+ {
+  "nr": 48,
+  "name": "m48-montagslaune",
+  "datum": "2027-01-04",
+  "zeit": "20:30",
+  "rede": [
+   "P: Ich will zurück ins Bett!"
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, Monday morning, peach 67 is pulled out of bed into class, hair messy, yawning, dramatic.\nShot 2 (2-6 s): close-up, peach 67 says in German, high, nervous boy voice: \"Ich will zurück ins Bett!\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh/szene3.png"
+ },
+ {
+  "nr": 43,
+  "name": "m43-referat",
+  "datum": "2027-01-05",
+  "zeit": "18:30",
+  "rede": [
+   "K: Ich mach das. Natürlich."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, classroom, the teacher asks who gives today's presentation, everyone hides behind books, potato 970 stands up confidently.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich mach das. Natürlich.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n7.png"
+ },
+ {
+  "nr": 44,
+  "name": "m44-entschuldigung",
+  "datum": "2027-01-05",
+  "zeit": "20:30",
+  "rede": [
+   "P: Du hast mein Brot gegessen.",
+   "K: Tut mir leid. Hier, zwei."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, school yard, peach 67 holds an empty lunchbox and looks at potato 970 with crumbs on his face.\nShot 2 (2-5 s): close-up, peach 67 says in German, high, nervous boy voice: \"Du hast mein Brot gegessen.\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Tut mir leid. Hier, zwei.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n5.png"
+ },
+ {
+  "nr": 45,
+  "name": "m45-aufpassen",
+  "datum": "2027-01-06",
+  "zeit": "18:30",
+  "rede": [
+   "P: Warum gehst du nie nach Hause?",
+   "K: Ich pass hier auf."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, empty school at dusk, potato 970 stands alone by the window as everyone leaves, peach 67 stops at the door.\nShot 2 (2-5 s): close-up, peach 67 says in German, high, nervous boy voice: \"Warum gehst du nie nach Hause?\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich pass hier auf.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n9.png"
+ },
+ {
+  "nr": 46,
+  "name": "m46-pommes",
+  "datum": "2027-01-06",
+  "zeit": "20:30",
+  "rede": [
+   "K: Die Schlange gehört mir.",
+   "A: Wir stehen seit acht Uhr."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, cafeteria, a long line for fries, potato 970 cuts to the front and stands there like a wall.\nShot 2 (2-5 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Die Schlange gehört mir.\"\nShot 3 (5-8 s): close-up, pepper Peppo says in German, loud, excited voice: \"Wir stehen seit acht Uhr.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n4.png"
+ },
+ {
+  "nr": 47,
+  "name": "m47-zu-spaet",
+  "datum": "2027-01-07",
+  "zeit": "18:30",
+  "rede": [
+   "K: Zehn Minuten zu spät.",
+   "K: Ich hab nichts gesehen."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, POV, you sneak late into class, potato 970 turns slowly and looks at the clock, then at you.\nShot 2 (2-5 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Zehn Minuten zu spät.\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich hab nichts gesehen.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n6.png"
+ },
+ {
+  "nr": 42,
+  "name": "m42-freunde",
+  "datum": "2027-01-07",
+  "zeit": "20:30",
+  "rede": [
+   "K: Du darfst neben mir sitzen.",
+   "N: Wirklich? Danke!"
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, classroom, the pineapple new kid stands alone with his tray, potato 970 pats the empty seat next to him.\nShot 2 (2-5 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Du darfst neben mir sitzen.\"\nShot 3 (5-8 s): close-up, the pineapple new kid says in German, cheerful voice: \"Wirklich? Danke!\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n3.png"
+ },
+ {
+  "nr": 49,
+  "name": "m49-klassenfahrt",
+  "datum": "2027-01-08",
+  "zeit": "18:30",
+  "rede": [
+   "K: Ich teile kein Zimmer."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, classroom, the teacher announces a class trip, everyone cheers, potato 970 crosses his arms.\nShot 2 (2-6 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Ich teile kein Zimmer.\"\nShot 3 (6-8 s): silent reaction of the other kids, big expressions\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n7.png"
+ },
+ {
+  "nr": 50,
+  "name": "m50-pausenbrot",
+  "datum": "2027-01-08",
+  "zeit": "20:30",
+  "rede": [
+   "P: Willst du was abhaben?",
+   "K: Nur heute."
+  ],
+  "model": "muse_video_2_0",
+  "dauer": 10,
+  "format": "9:16",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces. Characters: 970 = a stern brown potato boy with tiny glasses, 67 = a shy round peach kid, Peppo = an energetic red bell pepper kid. Keep characters exactly as in the reference image. 9:16 vertical.\nShot 1 (0-2 s): instant conflict, fast push-in, school yard bench, peach 67 offers potato 970 half of his sandwich, 970 hesitates.\nShot 2 (2-5 s): close-up, peach 67 says in German, high, nervous boy voice: \"Willst du was abhaben?\"\nShot 3 (5-8 s): close-up, potato 970 says in German, deep, calm, slightly threatening voice: \"Nur heute.\"\nShot 4 (8-10 s): silent punchline, potato 970 stares straight into the camera.\nOnly these German lines are spoken, clearly lip-synced. No on-screen text, no subtitles, no logos.",
+  "referenz": "/tmp/claude-0/-home-user-WebWerk-Design/21ce08ea-274b-522f-8718-d96f1cd65571/scratchpad/film/neu/roh2/n5.png"
+ }
+]

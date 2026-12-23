@@ -1,0 +1,53 @@
+{
+ "tag": "GELD-GESCHICHTE",
+ "akzent": "#ffd23f",
+ "cta": "Tim oder Jonas? Schreib es unten!",
+ "stimmung": "hell",
+ "tempo": 0.9,
+ "pink": [
+  "hundert",
+  "nichts",
+  "hundertsiebzehntausend",
+  "sechsunddreißigtausend",
+  "Zinseszins",
+  "Jonas"
+ ],
+ "saetze": [
+  {
+   "text": "Zwei Freunde, beide sechzehn. Jeder bekommt hundert Euro im Monat.",
+   "h": "2 Freunde · 100 € im Monat"
+  },
+  {
+   "text": "Tim gibt alles aus. Essen, Klamotten, Spiele.",
+   "h": "Tim gibt alles aus"
+  },
+  {
+   "text": "Jonas steckt die hundert Euro jeden Monat in einen ETF und lässt sie liegen.",
+   "h": "Jonas legt an"
+  },
+  {
+   "text": "Dreißig Jahre später hat Tim davon nichts mehr übrig.",
+   "h": "30 Jahre später",
+   "typ": "zahl",
+   "gross": "0 €"
+  },
+  {
+   "text": "Jonas hat rund hundertsiebzehntausend Euro. Eingezahlt hat er nur sechsunddreißigtausend.",
+   "h": "Jonas",
+   "typ": "zahl",
+   "von": 0,
+   "bis": 116945,
+   "nach": " €"
+  },
+  {
+   "text": "Der Rest ist Zinseszins. Gerechnet mit sieben Prozent im Jahr, garantiert ist das nicht.",
+   "h": "Zinseszins",
+   "typ": "zahl",
+   "gross": "+81.000 €"
+  },
+  {
+   "text": "Und du? Bist du Tim oder Jonas?",
+   "h": "Tim oder Jonas?"
+  }
+ ]
+}

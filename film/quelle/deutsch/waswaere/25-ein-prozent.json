@@ -1,0 +1,64 @@
+{
+ "tag": "WAS WÄRE, WENN #25",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 88,
+ "pink": [
+  "prozent",
+  "besser",
+  "siebenunddreißig",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du jeden Tag nur ein Prozent besser wirst?",
+   "typ": "zahl",
+   "h": "1 % BESSER?",
+   "gross": "1 %",
+   "m": "ruhig"
+  },
+  {
+   "text": "Nach einem Jahr kommt eine Zahl raus, die fast keiner glaubt.",
+   "typ": "punkt",
+   "h": "NACH 1 JAHR",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Ein Prozent klingt nach nichts. Ein bisschen mehr lernen, ein bisschen mehr trainieren.",
+   "typ": "zahl",
+   "h": "KLEIN",
+   "gross": "1 %"
+  },
+  {
+   "text": "Aber eins Komma null eins hoch dreihundertfünfundsechzig sind siebenunddreißig Komma acht.",
+   "typ": "zahl",
+   "h": "NACH 1 JAHR",
+   "gross": "37,8×",
+   "m": "peak"
+  },
+  {
+   "text": "Andersrum: Jeden Tag ein Prozent schlechter, und nach einem Jahr bleibt fast nichts übrig.",
+   "typ": "zahl",
+   "h": "1 % SCHLECHTER",
+   "gross": "0,03×"
+  },
+  {
+   "text": "Kleine Schritte entscheiden also alles.",
+   "typ": "graph",
+   "h": "KLEINE SCHRITTE",
+   "zeige": "treppe",
+   "t2": "DU",
+   "x1": "TAG 1",
+   "x2": "TAG 365"
+  },
+  {
+   "text": "Worin willst du ein Prozent besser werden? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN 1 %?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

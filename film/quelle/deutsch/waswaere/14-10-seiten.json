@@ -1,0 +1,75 @@
+{
+ "tag": "WAS WÄRE, WENN #14",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 96,
+ "pink": [
+  "zehn",
+  "seiten",
+  "bücher",
+  "jahr",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du jeden Tag nur zehn Seiten liest?",
+   "typ": "zahl",
+   "h": "10 SEITEN AM TAG?",
+   "gross": "10",
+   "m": "ruhig"
+  },
+  {
+   "text": "Klingt nach nichts. Aber nach einem Jahr kommt eine Zahl raus, die dich schockt.",
+   "typ": "punkt",
+   "h": "NACH 1 JAHR",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Zehn Seiten dauern ungefähr fünfzehn Minuten.",
+   "typ": "uhr",
+   "h": "15 MINUTEN",
+   "liste": [
+    "5 MIN",
+    "10 MIN",
+    "15 MIN"
+   ]
+  },
+  {
+   "text": "Zehn Seiten mal dreihundertfünfundsechzig Tage sind dreitausendsechshundertfünfzig Seiten.",
+   "typ": "zahl",
+   "h": "IN EINEM JAHR",
+   "gross": "0",
+   "von": 0,
+   "bis": 3650,
+   "nach": " S."
+  },
+  {
+   "text": "Das sind ungefähr zwölf Bücher. Mehr als die meisten in mehreren Jahren lesen.",
+   "typ": "zahl",
+   "h": "BÜCHER PRO JAHR",
+   "gross": "0",
+   "von": 0,
+   "bis": 12,
+   "nach": " BÜCHER",
+   "m": "peak"
+  },
+  {
+   "text": "Kleine Schritte, jeden Tag, schlagen große Pläne.",
+   "typ": "graph",
+   "h": "KLEINE SCHRITTE",
+   "zeige": "treppe",
+   "t2": "DU",
+   "x1": "TAG 1",
+   "x2": "TAG 365"
+  },
+  {
+   "text": "Welches Buch würdest du zuerst lesen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN BUCH?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

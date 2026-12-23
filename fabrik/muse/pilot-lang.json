@@ -1,0 +1,22 @@
+[
+ {
+  "nr": 61,
+  "name": "p61-tafeldienst",
+  "hook": "Wer hat Tafeldienst?",
+  "model": "muse_video_2_0",
+  "dauer": 30,
+  "format": "9:16",
+  "referenz": "n7",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces, rich sound effects, fast pacing with a new camera angle every 2-3 seconds. Characters: 970 = a stern brown potato boy with tiny glasses, deadpan and overly perfect; 67 = a shy round peach kid; Peppo = an energetic red bell pepper kid; the teacher = a tired tall carrot man in a brown cardigan (only voice when off-screen). Keep 970, 67 and Peppo exactly as in the reference image. 9:16 vertical. The video starts IN THE MIDDLE of the action, frame 1 already moving. All dialogue in German, short sentences, clear lip-sync. 0-2s: frame 1: Peppo smears the blackboard with a dripping sponge, a huge chalk cloud explodes. Tired male teacher voice off-screen: \"Wer hat heute Tafeldienst?\" 2-5s: 970 stands up stiffly, deadpan: \"Ich. Mach ich.\" 5-10s: 970 scrubs the blackboard so hard it turns into a shining mirror, the whole class sees their reflection, 67 gasps. 10-15s: 970 polishes the classroom floor on his knees, it shines like ice. 970: \"Mach ich.\" 15-20s: Peppo runs in and slides across the shiny floor through the whole room screaming, crashes softly into a pile of backpacks. 20-25s: 970 polishes 67's round head until it sparkles, 67 whispers: \"Warum?\" 970: \"Mach ich.\" 25-30s: the teacher opens the door, steps on the floor, slides backwards straight out of the room. Silence. 970 looks into the camera: \"Morgen mache ich die Turnhalle.\""
+ },
+ {
+  "nr": 62,
+  "name": "p62-aufsicht",
+  "hook": "Fünf Minuten allein",
+  "model": "muse_video_2_0",
+  "dauer": 30,
+  "format": "9:16",
+  "referenz": "n7",
+  "prompt": "Pixar-style 3D animation, warm soft light, expressive faces, rich sound effects, fast pacing with a new camera angle every 2-3 seconds. Characters: 970 = a stern brown potato boy with tiny glasses, deadpan and overly perfect; 67 = a shy round peach kid; Peppo = an energetic red bell pepper kid; the teacher = a tired tall carrot man in a brown cardigan (only voice when off-screen). Keep 970, 67 and Peppo exactly as in the reference image. 9:16 vertical. The video starts IN THE MIDDLE of the action, frame 1 already moving. All dialogue in German, short sentences, clear lip-sync. 0-2s: frame 1: total chaos in the classroom, paper planes flying, Peppo standing on a desk screaming. Tired male teacher voice off-screen: \"970, du passt fünf Minuten auf.\" 2-5s: 970 adjusts his glasses, deadpan: \"Mach ich.\" The door closes. 5-11s: 970 claps once. Everyone freezes mid-air. He silently sorts all kids by size into a perfect line. 11-17s: he re-sorts them by color into a rainbow, Peppo (red) at the front, 67 (peach) next. Peppo whispers: \"Ist das Kunst?\" 970: \"Ordnung.\" 17-24s: he sorts the pencils, the backpacks and even the fish in the aquarium by color. 67 whispers: \"Er macht alles.\" 24-30s: the teacher comes back, sees the whole class sitting in a perfect silent rainbow, drops his coffee. Peppo slowly raises his hand: \"Dürfen wir atmen?\" 970 looks into the camera: \"Einmal.\""
+ }
+]

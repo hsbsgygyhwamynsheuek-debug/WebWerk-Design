@@ -1,0 +1,80 @@
+{
+ "tag": "TAG 2/30",
+ "tonart": "dunkel",
+ "pink": [
+  "unglücklicher",
+  "ziel",
+  "24",
+  "sechs",
+  "drei",
+  "dreißig",
+  "eins"
+ ],
+ "saetze": [
+  {
+   "text": "Mehr Auswahl macht dich unglücklicher.",
+   "typ": "gruppe",
+   "h": "MEHR AUSWAHL?",
+   "modus": "zaehlen",
+   "m": "ruhig"
+  },
+  {
+   "text": "Und genau das blockiert dein größtes Ziel. Warum, zeig ich dir am Ende.",
+   "typ": "punkt",
+   "h": "DEIN ZIEL",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "In einem Supermarkt gab es einen Probierstand mit Marmelade.",
+   "typ": "allein",
+   "h": "DER TEST"
+  },
+  {
+   "text": "Einmal mit vierundzwanzig Sorten, einmal mit nur sechs.",
+   "typ": "zweiwege",
+   "h": "24 ODER 6 SORTEN",
+   "t1": "24",
+   "t2": "6"
+  },
+  {
+   "text": "Bei vierundzwanzig Sorten kauften nur drei Prozent.",
+   "typ": "zahl",
+   "h": "24 SORTEN",
+   "gross": "0",
+   "von": 0,
+   "bis": 3,
+   "nach": "%"
+  },
+  {
+   "text": "Bei sechs Sorten waren es dreißig Prozent.",
+   "typ": "zahl",
+   "h": "6 SORTEN",
+   "gross": "0",
+   "von": 0,
+   "bis": 30,
+   "nach": "%",
+   "m": "peak"
+  },
+  {
+   "text": "Zu viele Möglichkeiten lähmen dich.",
+   "typ": "kreis",
+   "h": "GELÄHMT",
+   "t1": "ZU VIEL",
+   "eng": true
+  },
+  {
+   "text": "Deshalb: Hör auf, zehn Ziele gleichzeitig zu jagen. Nimm eins.",
+   "typ": "zahl",
+   "h": "NUR EIN ZIEL",
+   "gross": "1",
+   "m": "end"
+  },
+  {
+   "text": "Was ist dein eins? Schreib es in die Kommentare.",
+   "typ": "handy",
+   "h": "DEIN EINES ZIEL?",
+   "gross": "1",
+   "t1": "KOMMENTARE"
+  }
+ ]
+}

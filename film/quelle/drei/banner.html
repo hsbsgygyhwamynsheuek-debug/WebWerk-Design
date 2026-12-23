@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Banner</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}#w{position:relative;width:1080px;height:1920px}canvas{display:block}
+#hook{position:absolute;top:210px;left:60px;right:60px;text-align:center;font:900 66px "Inter Display",Inter,Arial;color:#fff;line-height:1.1;text-shadow:0 4px 24px rgba(0,0,0,.9)}
+#chat{position:absolute;left:90px;right:90px;top:760px;background:#1d1b19;border:2px solid #3a3632;border-radius:34px;padding:36px 40px;font:500 44px Inter,Arial;color:#f1ece4;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+#chat .k{font:700 30px Inter,Arial;color:#d97757;letter-spacing:.06em;margin-bottom:18px}#cur{display:inline-block;width:4px;height:48px;background:#d97757;vertical-align:-8px;margin-left:4px}
+#dots{font:600 34px Inter,Arial;color:#a8a29a;margin-top:22px}</style></head><body>
+<div id="w"><canvas id="c" width="1080" height="1920"></canvas>
+<div id="hook">Ich hab Claude gebeten,<br>mir ein Banner zu bauen</div>
+<div id="chat"><div class="k">PROMPT</div><span id="txt"></span><span id="cur"></span><div id="dots"></div></div></div>
+<script src="three.min.js"></script><script>
+/* 15.000 Lichtpartikel: Galaxie -> Schriftzug -> 3D-Welle. Alles aus t berechnet (Bild fuer Bild renderbar). */
+const D=12; window.FILM_DAUER=D; const WORT='WEBWERK', PROMPT='make me a banner that looks insane';
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,preserveDrawingBuffer:true});
+r.setPixelRatio(1); r.setSize(1080,1920,false);
+const sz=new THREE.Scene(); sz.background=new THREE.Color(0x000000); sz.fog=new THREE.FogExp2(0x000000,0.035);
+const cam=new THREE.PerspectiveCamera(50,1080/1920,0.1,200);
+/* Zufallsgenerator mit festem Startwert */
+let seed=7; const rnd=()=>{seed=(seed*1664525+1013904223)>>>0; return seed/4294967296;};
+/* Zielpunkte des Schriftzugs aus einer Canvas abtasten */
+const tc=document.createElement('canvas'); tc.width=900; tc.height=640; const tg=tc.getContext('2d');
+tg.fillStyle='#fff'; tg.font='900 270px Inter, Arial'; tg.textAlign='center'; tg.textBaseline='middle'; tg.fillText('WEB',450,170); tg.fillText('WERK',450,470);
+const pix=tg.getImageData(0,0,900,640).data, ziele=[];
+for(let y=0;y<640;y+=3) for(let x=0;x<900;x+=3) if(pix[(y*900+x)*4+3]>128) ziele.push([(x-450)/900*4.15,-(y-320)/640*3.0,0]);
+const N=15000, P=new Float32Array(N*3), C=new Float32Array(N*3);
+const pt=[]; for(let i=0;i<N;i++){ const z=ziele[Math.floor(rnd()*ziele.length)];
+  pt.push({rad:0.25+Math.pow(rnd(),0.8)*3.4, arm:Math.floor(rnd()*3), off:(rnd()-.5)*0.9, h:(rnd()-.5)*0.5, sp:0.4+rnd()*0.8, d:rnd(),
+    tx:z[0]+(rnd()-.5)*0.04, ty:z[1]+(rnd()-.5)*0.04, tz:(rnd()-.5)*0.25, gx:(i%120)/120*8-4, gz:Math.floor(i/120)/125*12-9}); }
+const geo=new THREE.BufferGeometry(); geo.setAttribute('position',new THREE.BufferAttribute(P,3)); geo.setAttribute('color',new THREE.BufferAttribute(C,3));
+const gc=document.createElement('canvas'); gc.width=gc.height=64; const gg=gc.getContext('2d'); const rg=gg.createRadialGradient(32,32,0,32,32,32);
+rg.addColorStop(0,'rgba(255,255,255,1)'); rg.addColorStop(.3,'rgba(255,255,255,.6)'); rg.addColorStop(1,'rgba(255,255,255,0)'); gg.fillStyle=rg; gg.fillRect(0,0,64,64);
+const mat=new THREE.PointsMaterial({size:.11,map:new THREE.CanvasTexture(gc),vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending});
+const punkte=new THREE.Points(geo,mat); sz.add(punkte);
+const kl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, mix=(a,b,f)=>a+(b-a)*f;
+const col=new THREE.Color();
+window.render=function(t){
+  /* Chatfenster: Prompt tippt sich ein, dann "Claude baut ..." */
+  const chat=document.getElementById('chat'), n=Math.floor(kl((t-0.15)/1.3)*PROMPT.length);
+  document.getElementById('txt').textContent=PROMPT.slice(0,n); document.getElementById('cur').style.opacity=(Math.floor(t*3)%2||n<PROMPT.length)?1:0;
+  document.getElementById('dots').textContent = t>1.5 ? 'Claude baut'+'.'.repeat(1+Math.floor(t*5)%3) : '';
+  const co=1-kl((t-2.05)/0.3); chat.style.opacity=co; chat.style.transform=`scale(${0.92+0.08*co}) translateY(${(1-co)*-40}px)`;
+  document.getElementById('hook').style.opacity = t<9.6 ? 1 : 1-kl((t-9.6)/0.5);
+  /* Phasen: Ausbruch (2.2) -> Galaxie -> Schriftzug (ab 4.6, sitzt bei 6.3) -> Welle (ab 9.4) */
+  const ausbruch=eIO(kl((t-2.2)/0.9)), aufbau=t-4.6, welle=eIO(kl((t-9.4)/1.6));
+  const blitz=Math.exp(-Math.max(0,t-6.3)*3)*(t>=6.3?1:0);
+  for(let i=0;i<N;i++){ const p=pt[i];
+    const a=p.arm*2.094+p.rad*0.55+t*p.sp*(1.6/(p.rad+0.6))+p.off, gr=p.rad*ausbruch;
+    let x=Math.cos(a)*gr, y=p.h*ausbruch+Math.sin(a*2+t)*0.05, z=Math.sin(a)*gr*0.55;
+    const f=eIO(kl((aufbau-p.d*0.9)/1.0));
+    const wob=Math.sin(p.tx*1.3+t*3)*0.06*(t>6.3?1:0);
+    x=mix(x,p.tx,f); y=mix(y,p.ty+wob,f); z=mix(z,p.tz,f);
+    const wy=Math.sin(p.gx*0.9+t*2.4)*0.55+Math.cos(p.gz*0.7+t*1.7)*0.4-1.4;
+    const fw=eIO(kl((welle-p.d*0.4)/0.6)); x=mix(x,p.gx,fw); y=mix(y,wy,fw); z=mix(z,p.gz,fw);
+    P[i*3]=x; P[i*3+1]=y; P[i*3+2]=z;
+    /* Farbe: Verlauf ueber den Schriftzug, wandert mit der Zeit; heller Blitz beim Einrasten */
+    const fz=eIO(kl((aufbau-p.d*0.9)/1.0)); const hue=(mix(0.5+p.rad/3.6*0.45, 0.55+(y+2)/4*0.35, fz) + t*0.03)%1; col.setHSL(hue,0.9,0.55+0.35*blitz);
+    if(t<2.2){ col.setRGB(0,0,0); }
+    C[i*3]=col.r; C[i*3+1]=col.g; C[i*3+2]=col.b; }
+  geo.attributes.position.needsUpdate=true; geo.attributes.color.needsUpdate=true;
+  mat.size=0.075+0.05*blitz;
+  /* Kamera: fliegt durch die Galaxie, steht vor dem Schriftzug, kreist, kippt fuer die Welle nach oben */
+  const ka=t*0.22, schrift=eIO(kl((t-4.6)/1.8)), oben=eIO(kl((t-9.4)/1.8));
+  const ab=mix(8.5-1.5*eIO(kl((t-2.2)/2.4)), 7.6, schrift);
+  cam.position.set(Math.sin(ka*(1-schrift)+0.25*Math.sin(t*0.6)*schrift)*ab, mix(mix(6.5,0.6,schrift),5.0,oben), Math.cos(ka*(1-schrift)+0.25*Math.sin(t*0.6)*schrift)*ab);
+  cam.lookAt(0,mix(0,-1,oben),0);
+  r.render(sz,cam);
+};
+window.render(0); window.bereit=true;
+</script></body></html>

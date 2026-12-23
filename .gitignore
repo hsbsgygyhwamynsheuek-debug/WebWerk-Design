@@ -13,3 +13,4 @@ schule/
 # Hilfsmittel, gehoeren nicht ins Repository
 node_modules/
 package*.json
+__pycache__/

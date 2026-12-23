@@ -1,0 +1,76 @@
+{
+ "tag": "WAS WÄRE, WENN #5",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 88,
+ "pink": [
+  "bienen",
+  "drei",
+  "viertel",
+  "obst",
+  "gemüse",
+  "schokolade",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn alle Bienen verschwinden?",
+   "typ": "zahl",
+   "h": "KEINE BIENEN?",
+   "gross": "0",
+   "m": "ruhig"
+  },
+  {
+   "text": "Was danach auf deinem Teller fehlen würde, wird dich überraschen. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DEIN TELLER",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Rund drei Viertel der wichtigsten Nutzpflanzen profitieren von Bestäubern wie Bienen.",
+   "typ": "zahl",
+   "h": "BESTÄUBUNG",
+   "gross": "0",
+   "von": 0,
+   "bis": 75,
+   "nach": "%"
+  },
+  {
+   "text": "Erstens: Äpfel, Kirschen und viele Beeren würden viel seltener und teurer.",
+   "typ": "graph",
+   "h": "1. OBST WIRD KNAPP",
+   "zeige": "treppe",
+   "t2": "PREIS",
+   "x1": "HEUTE",
+   "x2": "SPÄTER"
+  },
+  {
+   "text": "Zweitens: Auch Gemüse wie Gurken und Kürbisse brauchen Bestäuber.",
+   "typ": "gruppe",
+   "h": "2. GEMÜSE",
+   "modus": "zaehlen"
+  },
+  {
+   "text": "Und drittens: Sogar Kakao wird von Insekten bestäubt. Schokolade würde zum Luxus.",
+   "typ": "zahl",
+   "h": "3. SCHOKOLADE",
+   "gross": "€€€",
+   "m": "peak"
+  },
+  {
+   "text": "Getreide wie Weizen würde bleiben, das bestäubt der Wind. Aber der Speiseplan wäre traurig.",
+   "typ": "kreis",
+   "h": "NUR NOCH BROT?",
+   "t1": "WEIZEN"
+  },
+  {
+   "text": "Worauf könntest du am wenigsten verzichten? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN FAVORIT?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

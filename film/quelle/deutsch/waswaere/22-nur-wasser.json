@@ -1,0 +1,73 @@
+{
+ "tag": "WAS WÄRE, WENN #22",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 92,
+ "pink": [
+  "zucker",
+  "kilo",
+  "wasser",
+  "monat",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du einen Monat lang nur Wasser statt Softdrinks trinkst?",
+   "typ": "zweiwege",
+   "h": "NUR WASSER?",
+   "t1": "COLA",
+   "t2": "WASSER",
+   "m": "ruhig"
+  },
+  {
+   "text": "Die Zahl am Ende wird dich schocken.",
+   "typ": "punkt",
+   "h": "DIE ZAHL",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Eine Dose Cola hat ungefähr fünfunddreißig Gramm Zucker.",
+   "typ": "zahl",
+   "h": "1 DOSE",
+   "gross": "0",
+   "von": 0,
+   "bis": 35,
+   "nach": " G"
+  },
+  {
+   "text": "Erstens: Viele merken schon nach ein paar Tagen, dass der Heißhunger auf Süßes weniger wird.",
+   "typ": "akku",
+   "h": "1. WENIGER HEISSHUNGER",
+   "von": 20,
+   "bis": 90
+  },
+  {
+   "text": "Zweitens: Dein Körper bekommt keine Zuckerspitzen mehr, und deine Energie wird gleichmäßiger.",
+   "typ": "graph",
+   "h": "2. STABILE ENERGIE",
+   "zeige": "treppe",
+   "t2": "ENERGIE",
+   "x1": "TAG 1",
+   "x2": "TAG 30"
+  },
+  {
+   "text": "Drittens: Wer sonst jeden Tag eine Dose trinkt, spart in einem Monat rund ein Kilo Zucker.",
+   "typ": "zahl",
+   "h": "3. IN 30 TAGEN",
+   "gross": "0",
+   "von": 0,
+   "bis": 1050,
+   "nach": " G",
+   "m": "peak"
+  },
+  {
+   "text": "Was ist dein Lieblingsgetränk? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN GETRÄNK?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

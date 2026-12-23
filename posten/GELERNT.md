@@ -1,0 +1,310 @@
+# Gelernt – vor jeder Auslieferung prüfen
+
+1. **Selbst testen, bevor Richard es sieht.** Seiten bei 390 px, 720 px und 1100 px
+   im hellen und dunklen Modus ansehen. (14.12.: Filmstreifen war bei 720 px gequetscht,
+   weil eine CSS-Regel beide Header-Blöcke traf.)
+2. **Datums-Logik mit alten Einträgen testen.** (14.12.: Ein verpasster Eintrag von
+   gestern wurde rot als „nächster" markiert.)
+3. **Klicks sofort sichtbar machen**, nicht erst auf den Server warten. (14.12.: Häkchen
+   „Gepostet" änderte die Anzeige nicht sofort.)
+4. **Nur sagen, was wirklich geht.** Push aufs Handy ist nicht garantiert, der
+   iPhone-Kalender schon.
+5. **Nichts ungefragt anheften, buchen oder posten.**
+6. **Teil 1 und Teil 2 nie am selben Abend.**
+7. **Untertitel nur mit Wörtern, die wirklich gesprochen werden.**
+8. Korrekturen gelten für jedes Vorkommen eines Wortes: nie kleine Füllwörter wie "die" ersetzen (ergab "dass Die Konkurrenz"). Nach jeder Korrektur die Zeile "Erkannt:" lesen.
+
+9. Piper spricht einsilbige Sätze („Meins.“, „Falsch. Alles.“) undeutlich. Lieber 3–5 Wörter
+   („Das ist meins.“, „Alles falsch. Wirklich alles.“) und danach per Whisper gegenprüfen.
+
+10. Ein Satz kann trotz sauberer Stimme verschwinden, wenn ein Effekt (Drop-Knall) genau
+    darauf liegt. Prüfen: Stimmdatei einzeln per Whisper. Ist sie dort korrekt, im fertigen
+    Video aber weg, liegt es an der Mischung. Fix im Baukasten: Bei einem Drop wird erst
+    0,6 s nach dem Knall gesprochen.
+11. End-Fragen mit langen Wörtern („Schneeballschlacht“) laufen über den Bildrand.
+    Höchstens etwa 12 Zeichen pro Zeile, und auf dem Prüfbogen das letzte Bild ansehen.
+12. Standbild-Videos aus dem kostenlosen Baukasten wirken billig. Echte Animation
+    (Muse Video 2) sieht deutlich besser aus. Rezept: fabrik/VIRAL-FORMEL.md.
+13. Richard will keine Auswertungen, Tabellen oder Berichte. Analysen nutze ich still, um die
+    Videos zu verbessern. Ihm sage ich nur kurz: was zu posten ist, wann, mit welchem Titel.
+
+## 14. Teil-Serien bremsen (19.12.2026)
+Die 30-s-Teil-Videos verlieren die Haelfte der Zuschauer in der ersten Sekunde,
+Teil 2 am staerksten. Nur noch kurze Einzelvideos mit Konflikt in Sekunde 1.
+
+## 15. Nur noch Higgsfield-Videos (19.12.2026)
+Richard: Selbstgebaute Videos (Standbilder + Schnitt) sehen schlecht aus. Ab jetzt kommt
+jedes Video aus Higgsfield (Muse Video 2.0). Selbst baue ich nur noch die Untertitel drauf.
+Kein Termin in der Posting-Zentrale darf ein selbstgebautes Video haben.
+
+## 16. Die erste Sekunde entscheidet (19.12.2026)
+Richard: Die Videos laufen auf der For You Page, werden aber sofort weggewischt.
+Grund: Bei den Muse-Folgen stehen die Figuren in Sekunde 0-1 nur ruhig da.
+Ab jetzt gilt für jeden Prompt (aus den drei Vorbild-Videos abgeleitet):
+- Bild 1 zeigt schon den verrücktesten Moment in Bewegung (Stuhl bricht, Kuchen fliegt).
+  Keine Einleitung, keine Totale, kein Herumstehen.
+- Erster Satz in der ersten Sekunde, provokant oder nachvollziehbar.
+- Eine offene Frage, die erst am Ende aufgelöst wird (Auflösung in Sekunde 8-10).
+- Oben steht die Hook-Frage als Text (fertig.sh, drittes Argument).
+- Keine Teil-Videos: Die Spannung löst sich im selben Video auf.
+- Aus Richards 18 Vorbild-Videos (vorbild1-18, nochmal komplett angesehen):
+  Hook-Frage groß, fett, gelb oder weiß mitten oben in Sekunde 0 (vorbild18 "DIESE VIDEOS
+  MACHT CLAUDE?!"), "Was wäre, wenn …"-Fragen, Gegensatz-Paare (Ich vs. Bro, Aufschieber vs.
+  Planer, Obsession vs. Disziplin), Countdown als offene Schleife (30 → 1 Tag), steile
+  Behauptung im ersten Satz (vorbild12 "Das Kind mit dem meisten Ärger wird am reichsten").
+  vorbild17 nennt 5 Regeln: Hook in 2 s, Open Loop, ein Bild pro Satz, kurze Sätze/Tempo,
+  am Ende auflösen + Frage für die Kommentare.
+  Wichtig: Vorher immer erst die gespeicherten Vorbilder ansehen, nicht nur Transkripte.
+
+## 17. Das 200k-Vorbild: Eskalation statt Einzelwitz
+Das Video mit 200.000 Likes ist 89 Sekunden lang und folgt einem festen Muster:
+- In Sekunde 0 sieht man schon etwas Seltsames, und ab 1,5 s fällt der erste Satz.
+- Es gibt einen Konflikt, den jeder kennt (Vater und Sohn).
+- Alle 3–5 Sekunden wird es absurder.
+- Ein Running Gag wird dreimal wiederholt.
+- Am Ende kommt ein Teaser ("Morgen macht er die Garage").
+
+Test: zwei 30-Sekunden-Piloten im Muse-Format ("Tafeldienst" und "Fünf Minuten allein") am 23.12.
+
+## 18. Vorbild "Vier Babys" (115k Likes): Aufzählung mit Knick + Karma
+- Satz 1: "Drei sind besonders … und der Letzte ist nur …". Die Aufzählung mit Knick ist der Hook.
+- Der Außenseiter wird ausgelacht, bekommt Hilfe (Hexe, Trank), verwandelt sich und kommt zurück. Die Lacher staunen: Karma.
+- Ein Teil der Reichweite kommt von einer echten bekannten Person (Riton) und ihrem Song. Das machen wir NICHT: keine echten Personen und kein Gesicht von jemand anderem, auch nicht als KI. Stattdessen eigene Figuren, die man wiedererkennt.
+- Einen Trend-Sound legt Richard bei Bedarf selbst in der TikTok-App leise drunter. Dort ist er lizenziert, in unserer Datei nicht.
+- Umgesetzt: p63 "Und der Dritte?" (67 wird golden).
+
+## 19. Vorbild "Doku-Stil" (politisches Erklärvideo)
+- Hook mit zwei Seiten: "Für die einen ein Held. Für die anderen ein Albtraum." Jeder hat sofort eine Meinung, und genau dazu wird kommentiert.
+- Ein Schlagwort pro Sekunde, groß und fett. Zahlen und Daten in Stakkato-Sätzen.
+- Eine durchgehende Farbe (rot) und ein Trommelschlag bei jedem Schnitt.
+- Schlusssatz mit Spannung: "Und ganz Deutschland schaut zu."
+- Politik und echte Politiker machen wir NICHT: echte Personen, Streit, Risiko. Wir nehmen nur die Form.
+- Umgesetzt: p65 "Genie oder Albtraum?" als Mini-Doku über die 970.
+
+## 20. Kanal "the_right_eye" (4 Vorbilder): Doku-Format mit echten Personen
+- Alle vier haben denselben Aufbau: Rot, Foto oder Silhouette einer echten Person, ein Schlagwort pro Sekunde, Zahlen, Daten, am Ende eine Frage ("Und du?").
+- Die Reichweite kommt vom Thema (Politik, Milliardäre, Skandale) und von bekannten Gesichtern.
+- Das bauen wir NICHT nach:
+  - Pressefotos sind urheberrechtlich geschützt.
+  - Falsche Behauptungen über echte Menschen sind üble Nachrede.
+  - Politik ist zu riskant für einen 14-Jährigen.
+  - Ein zweites Thema auf dem 970-Kanal verwirrt den Algorithmus.
+- Wenn überhaupt: eigener Kanal, Themen ohne echte Personen, nur prüfbare Fakten mit Quelle und eigene oder KI-erzeugte Bilder.
+
+## 21. Immer eine Frage am Ende (Richards Idee)
+Alle Vorbilder enden mit einer Frage an die Zuschauer ("Und du?"). Seit dem 20.12. zeigt jedes Video in den letzten 2,5 Sekunden eine große gelbe Frage, die zum Kommentieren einlädt (`fertig.sh roh name "Hook" "Frage"`). Kommentare sind für TikTok ein starkes Signal.
+Ehrlich bleiben: Noch keines der neuen Videos (Hook ab Bild 1, 30-Sekunden-Eskalation, Frage am Ende) war online. Erst nach dem 23.12. lässt sich sagen, ob sie besser laufen. Messen mit "Durchschnittliche Wiedergabezeit" und "Anteil, der das ganze Video sieht".
+
+## 22. Richards eigener Muse-Clip (20.12.) – der neue Look
+Richard hat Teil 1 von "970 darf nicht mehr luegen" selbst in Higgsfield erzeugt (ohne Referenzbild).
+Ergebnis sah deutlich hochwertiger aus: echte Pixar-Optik, Kino-Licht, Unschaerfe im Hintergrund.
+Aber: 16:9 statt 9:16 und nur 20 s. Darum ab jetzt:
+- Referenz = Standbilder aus seinem Clip (neuer-look-referenz.jpg, media 289961da-...).
+- Figuren im neuen Look: 970 Kartoffel mit Brille und Hoodie, 67 Maedchen mit lila Bob,
+  eine Paprika mit Sonnenbrille (Arbeitsname Peppo, siehe 30), der Direktor als grosse Karotte.
+- Immer 9:16. Laenge: siehe 26. Creator Rewards gibt es erst ab 18 – kein Grund fuer lange Videos.
+- Prompt beginnt mit "High-end Pixar-style 3D animation, cinematic warm light, shallow depth of field".
+
+## 23. Hashtags in jeden Titel (Richard, 20.12.)
+TikTok-Beschreibung und YouTube-Titel bekommen immer Hashtags, z. B.
+#fyp #fürdich #kianimation #schule #970 – bei YouTube zusaetzlich #shorts.
+
+## 24. Virality Predictor
+Kostet keine Credits. Vor jedem Versand testen. "Der Stuhl" (roh): Hook 28, Halten 86.
+Der Anfang ist unser Schwachpunkt, nicht die Geschichte.
+
+## 25. Warum bisher nichts viral ging (Auswertung 20.12.)
+- Jedes Video bekommt eine Testgruppe (230–700 Aufrufe), 98,8 % davon aus "Fuer dich".
+  Das Konto ist also nicht gesperrt oder gedrosselt.
+- Aber rund 60 % wischen in den ersten 2 Sekunden weg, im Schnitt wird 4–8 s geschaut,
+  nur 2–6 % sehen das Ende. Darum gibt TikTok die Videos nicht an die naechste Gruppe weiter.
+- Gruende: 30–64 s fuer eine einzige Pointe, ruhiger Anfang, Idee musste erst erklaert werden,
+  Figuren sahen jedes Mal anders aus, die Frage am Ende sah fast niemand.
+- 200–700 Aufrufe sind fuer kleine Konten normal (Median laut Buffer 194–433). Viral geht nur,
+  was in der Testgruppe deutlich besser laeuft als der Durchschnitt.
+- Das KI-Label ist nicht der Grund: TikTok und YouTube sagen, es kostet keine Reichweite. Anlassen.
+
+## 26. Das neue Rezept (abgeschaut bei den erfolgreichsten KI-Videos)
+1. Bild 1 zeigt schon den Konflikt oder etwas Seltsames. Kein Vorspann, kein "Hallo".
+2. Bekanntes Format mit "falschen Darstellern": Ueberwachungskamera, Vlog, POV, Tag 1 vs. Tag 100,
+   "In dieser Schule ... ausser mir", Aura. Das Format erklaert sich selbst.
+3. 10 Sekunden, eine Pointe. Das Ende fuehrt zurueck an den Anfang (Loop).
+4. Feste Figuren mit fester Rolle: 970 trocken und Pechvogel, 67 schuechtern und ploetzlich laut,
+   Peppo angeberisch und bekommt Karma, der Direktor streng und heimlich albern.
+5. Ungerechtigkeit, dann Karma. Ohne Ton verstaendlich (Untertitel + Hook oben).
+6. Frage, bei der man Partei ergreift ("Team 67 oder Team 970?", "Welche Note war es wirklich?").
+7. Viel testen, nichts nachbessern: Der beste von 10 Versuchen zaehlt. Gewinner fortsetzen.
+Vorbild: "Fruit Love Island" (KI-Obst, ca. 300 Mio. Aufrufe) – Parodie eines bekannten Formats,
+taegliche Folgen, Cliffhanger, Zuschauer stimmen ab.
+Quellen: buffer.com/resources/longer-tiktoks-get-more-views-data (2025),
+vidiq.com/research/youtube-first-10-videos-study (2026), virlo.ai/data/how-long-should-a-youtube-short-be (2026),
+newsroom.tiktok.com (KI-Label, 2025/2026), blog.youtube/news-and-events/improving-ai-labels-viewers-creators (2026),
+news.designrush.com/tiktok-series-fruit-love-island-ai-format-risk (2026).
+
+## 27. Ueberwachungskamera ist unser staerkster Anfang
+Virality Predictor (Hook-Wert): Ueberwachungskamera 36, Vlog 31, unsere alten Videos 23–28.
+Auch weltweit: Fake-Ueberwachungsvideos (z. B. Hasen auf dem Trampolin) hatten ueber 200 Mio. Aufrufe.
+Prompt-Zusatz: "grainy black-and-white security camera footage, high corner angle, slight fisheye, no timestamp".
+
+## 28. Hashtags: TikTok hoechstens 5, YouTube 3
+TikTok erlaubt nur noch 5 Hashtags, YouTube zeigt hoechstens 3 ueber dem Titel (ab 60 ignoriert es alle).
+Konkrete Themen-Tags bringen mehr als #fyp (dafuer gibt es keinen Beleg).
+TikTok: #schule #lehrer #kianimation #970 + ein Thema. YouTube: Titel + #shorts #schule #lehrer.
+
+## 29. YouTube: jedes Mal auf "Oeffentlich" stellen
+- Uploads von Jugendlichen starten auf "Privat". Beim Hochladen immer "Oeffentlich" waehlen.
+- "Fuer Kinder?" ehrlich beantworten. Schulhumor fuer Jugendliche = "Nein, nicht speziell fuer Kinder".
+- Nie loeschen und neu hochladen (wirkt wie Spam). Immer die Originaldatei hochladen,
+  nie einen TikTok-Download mit Wasserzeichen.
+
+## 30. Die Paprika heisst nie "88"
+"88" ist ein bekannter Neonazi-Code. Die Paprika heisst darum Peppo (von Richard bestaetigt am 21.12.) –
+die Zahl kommt nirgends vor: nicht im Bild, nicht in Texten, nicht in Prompts.
+In Prompts Figuren immer beschreiben statt nummerieren ("the red bell pepper boy with sunglasses").
+
+## 31. Themen und Termine (Stand Dezember 2026)
+- Schulthemen mit Wiedererkennung: KI-Hausaufgaben, Handyverbot, Squishys, Muedigkeit, Noten.
+- Trends: "In dieser Schule haben alle ... ausser mir", "Aura", Adventskalender, Silvester-Konfetti.
+- Thueringen: letzter Schultag Di 22.12., Schule wieder Mo 4.1.2027.
+- Beste Zeit: 18–21 Uhr, Spitze gegen 20 Uhr, Samstag stark.
+- Kinderfreundlich bleiben: kein Schummeln als Vorbild, keine Gewalt, keine Klischees ueber Gruppen.
+
+## 32. Untertitel: Erkennung zweimal pruefen
+Die Spracherkennung mit Stille-Filter (VAD) verschluckt Rufe ("42!", "Aura!") und setzt Woerter
+manchmal an die falsche Stelle ("Entschuldigung" bei 0 s statt bei 7 s). Deshalb vor dem Fertigstellen
+jede Szene einmal mit und einmal ohne Filter transkribieren und die Zeiten vergleichen.
+Reparatur pro Video in fabrik/muse/korrektur-<name>.json:
+- Wort ersetzen: {"aura": "Aura!"}; leerer Wert loescht das Wort.
+- Wort an fester Stelle einfuegen: {"_zusatz": [[6.7, 8.1, "Entschuldigung."]]}.
+- Zwei Teile eines Worts zusammenhalten: beide Teile auf dasselbe Wort setzen ("KI-Sprachmodell").
+Summen ("Hm", "Mhm") und fremde Schriftzeichen filtert wortuntertitel.py selbst heraus.
+- Fasst der Filter mehrere Woerter zu einem langen Stueck zusammen ("68." von 6,3 bis 7,6 s),
+  alle Woerter dieses Stuecks mit Zeiten aus dem Lauf ohne Filter neu setzen. Sonst stimmt die
+  Reihenfolge nicht ("68. Seite" statt "Seite 68."). Danach die "Erkannt:"-Zeile lesen.
+- Namen pruefen: Whisper schreibt "Pepo", richtig ist "Peppo".
+
+## 33. Ueberwachungskamera-Clips auf Farbe pruefen
+Muse faellt in Schwarz-Weiss-Szenen manchmal fuer einen Moment in Farbe zurueck (k31: 0,6 s).
+Pruefen: Saettigung pro Bild messen. Reparatur: ganzen Clip mit ffmpeg "hue=s=0" grau machen –
+das veraendert nur die Farbe, nicht die Szene.
+Auch ein leichter Farbstich zaehlt (k42: Saettigung bis 33 in jedem Bild) – ebenfalls grau machen.
+
+## 34. Erinnerungen kommen nur an, wenn die Sitzung frei ist
+Die Posting-Erinnerungen (18:13 und 20:13 Uhr) laufen in dieser Sitzung. Arbeitet Claude zu der Zeit
+gerade, wartet die Erinnerung – am 20.12. kam sie deshalb erst am naechsten Tag an, viel zu spaet fuer beide Posts.
+Darum: lange Arbeiten vor 18 Uhr beenden. Verspaetete Erinnerungen werden nicht mehr gepusht,
+verpasste Videos rutschen auf den naechsten freien Platz.
+
+## 35. Hook-Umbruch im ersten Bild lesen
+wortuntertitel.py teilt Hook und Frage in der Zeichenmitte. Dabei kann eine Zahl von ihrem Wort
+getrennt werden: "SCHULHOF, 3 / UHR NACHTS" (k42). Deshalb im Kontaktbogen das erste und letzte Bild
+lesen und notfalls den Text umstellen ("Schulhof um 3 Uhr nachts" ergibt "SCHULHOF UM / 3 UHR NACHTS").
+Eine feste Regel im Skript ("Zeile 1 endet nie mit einer Zahl") wurde an 101 alten Hooks getestet:
+einer wurde besser, einer schlechter ("NACHTS UM / 2 IN DER MENSA"). Darum bleibt es beim Lesen.
+
+## 36. Posting-Zentrale: Platz pro Version
+Eine Version darf hoechstens 256 MiB Dateien haben, ein Hochladen hoechstens 64 MB.
+Stand 21.12. nach k33–k44: etwa 195 MB. Vor der uebernaechsten Runde zuerst bereits gepostete
+Videos aus der Zentrale entfernen (beim Veroeffentlichen den Pfad auf null setzen).
+Stand 21.12. abends nach k45–k65: etwa 252 MB. Fuenf Videos sind fertig, aber noch NICHT hochgeladen
+und noch nicht im Plan: k59, k56, k57, k48, k63 (Termine 20.–22.1., Texte in fabrik/muse/plan/).
+Zuerst gepostete Videos aus der Zentrale entfernen, dann diese fuenf hochladen und eintragen.
+
+## 37. Umlaute in Hook und Frage
+Beim Erzeugen des Schnitt-Skripts mit json.dumps immer ensure_ascii=False setzen. Sonst steht im
+Video "H\u00e4nde" statt "Hände" (passiert bei k45, k49, k52, k56, k63 – vor dem Hochladen bemerkt).
+Auch "Kantine, 2 Uhr nachts" trennte die Zahl ab (Lehre 35) – umgestellt auf "Kantine um 2 Uhr nachts".
+
+
+## 38. Alle Videos nachgeschaerft (22.12.)
+- Hook macht neugierig, statt das Thema zu nennen: "Das hätte er nie sehen dürfen" statt "Lehrerzimmer, nachts".
+  Neue Hooks auf 32 Videos, YouTube-Titel passend dazu.
+- Ruhigen Anfang wegschneiden (0,8 s und mehr) hat im Virality Predictor NICHT geholfen. Alt gegen neu, Gesamtwert:
+  k55 45/43, k26 47/46, k62 47/46. Nur neuer Hook ohne Schnitt: k51 45/46. Alles kleine Unterschiede.
+  Deshalb grosse Schnitte zurueckgenommen, nur kleine (unter 0,8 s, nicht getestet) sind geblieben.
+- Der Predictor reagiert kaum auf Text. Ob die Hooks wirklich besser sind, zeigen nur echte Zahlen.
+- Hoechstens 2 Predictor-Auftraege gleichzeitig, etwa 7 bis 20 Minuten pro Paar.
+- Nach einem Schnitt die Woerter immer am ungeschnittenen Clip erkennen (--ton, --versatz),
+  sonst erfindet die Erkennung Text ("Copyright WDR 2020").
+- Datumsgebundene Hooks pruefen: "Der schlimmste Tag des Jahres" gehoert auf den ersten Schultag (4.1.).
+
+## 39. Vorbild "Glow-up" (74 s, von Richard am 22.12. geschickt)
+Aufbau, etwa 8 Sekunden pro Szene, jede Szene ein Ort:
+Verliebt -> Abfuhr -> alle lachen -> allein und traurig -> Freund hilft -> Training (2 Szenen)
+-> "9 Monate spaeter" -> alle staunen "Wer ist das?" -> Schluss, BEVOR man ihn sieht (alle fragen nach Teil 2).
+Was wir uebernehmen: Demuetigung in den ersten Sekunden, Helfer, Training, Zeitsprung, Staunen, Gerechtigkeit.
+Was wir NICHT uebernehmen: Witze uebers Gewicht oder Aussehen, Marken im Bild (Auto, Kleidung), Dialoge,
+echt wirkende Menschen. Unsere Fassung loest auf, statt mit Cliffhanger zu enden (keine Teil-Videos).
+Erster Versuch: k66 "Ein Klimmzug" (35 s, 6 Generierungen; angekuendigt 60 Credits, abgebucht 0). Laeuft am 23.12. um 20:30.
+Prompt-Fallen: "tracksuit" ergibt drei Streifen am Aermel (Marke) - schreibe "plain sweater without stripes".
+Das Referenzbild bringt manchmal eine schwebende Zahl mit - schreibe "no numbers floating above heads".
+Mit den Zahlen der 10-Sekunden-Videos vergleichen: Lohnen sich 35 s Geschichte?
+Credits: Am 21.12. und 22.12. wurden manche Muse-Videos mit 0 statt 10 Credits gebucht. Vermutlich ein
+taegliches Gratis-Kontingent, die Regel ist nicht bestaetigt. Nach jeder Runde in "transactions" nachsehen.
+
+## 40. Vorbild "Die Neue" (71 s, von Richard am 22.12. geschickt)
+Aufbau: Lehrerin stellt die Neue vor -> Spott, die Klasse lacht -> im Flur bedraengt -> sie bleibt ruhig und
+kontert -> einer hilft ihr -> Eifersucht -> Schluss mitten im Drama. Alles mit Dialog, 2-3 Saetze pro Szene.
+Uebernehmen: neue Figur als Anlass, klarer Fiesling, Helfer, ruhiger Konter.
+NICHT uebernehmen: sexy angezogene Schuelerinnen, Marken, Drohungen mit "Klapse", offenes Ende.
+Unsere Fassung k67: Die Neue ist eine Zwiebel. Wer sie aergert, muss weinen (Karma aus der Figur selbst).
+k67 ist fertig (28 s, 3 Szenen, 0 Credits abgebucht), laeuft am 25.12. um 20:30.
+Neue Figuren gleich halten: Szene 1 nur mit Text erzeugen, Standbild der Figur ausschneiden, hochladen und ab
+Szene 2 als zweites Referenzbild mitgeben (Zoe: 8fdd590b-a360-4856-be0e-3187bd7c326d). Klappt sehr gut.
+Die Spracherkennung laesst Schluchzen und Ausrufe weg: Untertitel immer gegen den Prompt pruefen.
+Die Posting-Zentrale ist voll (256 MiB). Neue Videos erst hochladen, wenn gepostete heraus sind.
+
+## 41. Vorbild "Regenschirme" (Instagram, rund 1,9 Mio. Likes, von Richard am 22.12. geschickt)
+Aufbau: kleine gute Tat -> Gegenueber macht etwas daraus -> Wiedersehen, Dank, Umarmung. 25 s, Pixar-Look, wenig Text.
+Richards Idee: Geschichten "nach einer wahren Begebenheit". Regel: "wirklich passiert" nur, wenn mindestens zwei
+unabhaengige Quellen es belegen. Keine echten Namen oder Gesichter, Ort und Jahr reichen. Keine fremden Echtaufnahmen.
+k68 "Das rosa Shirt": Pink Shirt Day, Nova Scotia (Kanada) 2007. Belegt durch Wikipedia "Pink Shirt Day",
+pinkshirtday.ca und museum.novascotia.ca. Frei erzaehlt: im Original kauften aeltere Schueler die 50 Shirts, nicht eine Zwiebel.
+Laeuft am 26.12. um 20:30.
+Belegte Ideen fuer weitere Folgen:
+- Tennessee 2018: Kindergartenkinder lernen Gebaerdensprache und gratulieren dem gehoerlosen Hausmeister (GMA, CBS, Time).
+- Texas 2023: Schueler sammeln ueber 200.000 Dollar, damit der 80-jaehrige Hausmeister in Rente gehen kann (CBS, ABC).
+
+## 42. Warum noch nichts viral ging, zweite Auswertung (22.12.)
+- 12 Videos sind gepostet. 8 davon sind alter Stil (Standbild-Look oder lange Gags), nur 4 sind neuer Stil (seit 21.12.).
+  Fuer diese 4 liegen noch keine Zahlen vor. Alte Zahlen siehe 25: rund 60 % wischen in 2 s weg, 2-6 % sehen das Ende.
+- Unterschied zu Richards viralen Vorbildern: Dort traegt ein Gefuehl die Geschichte (Mitleid -> gute Tat -> Umarmung),
+  bei uns war es fast immer nur ein Gag. Gags schaut man, Geschichten schickt man weiter. Das ist unsere Vermutung, kein Messwert.
+- Auf TikTok gibt es extrem viel KI-Video: laut Kapwing-Studie (Juni 2026) rund 59 % der Videos bei neuen Konten.
+  Ein austauschbarer KI-Gag faellt dort nicht auf. (Kapwing verkauft selbst KI-Videotools.)
+- Folge: 20:30 Uhr ist jetzt der Platz fuer Geschichten (30 s, wahr, mit Umarmung), 18:30 Uhr fuer kurze Gags.
+- Neue feste Figur: der alte Auberginen-Hausmeister, Referenz 8d6d678d-f3c7-411c-b903-08941c4c41d8.
+- k69 "80 und er putzt noch" (27.12. 20:30), k70 "Die stille Ueberraschung" (24.12. 20:30). Belegt durch CBS u. a., frei erzaehlt.
+  Der Hausmeister in Tennessee ist schwerhoerig: nicht "taub" schreiben.
+- Virality Predictor nimmt hoechstens 16 s. Anfangsszene k70: Hook 31, gesamt 44. Also nicht besser als unsere Vlog-Videos (31).
+- Untertitel bei zusammengeschnittenen Szenen: Die Erkennung setzt Woerter an falsche Stellen ("Danke!" 9 s zu frueh). Jede Szene einzeln messen.
+
+## 43. Profil-Zahlen vom 22.12., 18:49 Uhr (drei Screenshots, nicht alle Videos sichtbar)
+- Alle sichtbaren Videos liegen zwischen 187 und 686 Aufrufen. Keins kam ueber diese Stufe hinaus.
+- Deutsche Geschichten mit Gefuehl im Pixar-Look (Papas Werkstatt, Regenschirme-Beerdigung, Faesser, Sohn 20 Jahre spaeter):
+  588-672, Median 639. Deutsche Wissensvideos (Papier falten, Zwei-Minuten-Regel, Unerledigtes): 658-686.
+- Weiss auf Schwarz mit englischem Text: Median 222 (190-611). Teil-2-Folgen: 266 und 266. "970 darf nicht luegen": 250. "Test morgen": 221.
+- "Alle Ferien" (neuer Stil): 326 nach rund drei Stunden, also noch nicht vergleichbar. "Lauter, bitte", "Weihnachtsmann", "Lehrerzimmer" waren nicht im Bild.
+- Schluss: Deutsch und echte Geschichte oder echtes Wissen schlagen englische Motivationstafeln und Gag-Folgen. Aufrufe allein erklaeren
+  nicht, warum: dafuer braucht es Wiedergabezeit pro Video.
+- Kanalname "Disziplin" passt nicht zu den Kartoffel-Geschichten. Dasselbe STOP-Video steht vier Mal im Profil.
+- Das alte Video "Test morgen" zeigt noch die "88" gross auf der Paprika -> Richard gebeten, es auf privat zu stellen.
+
+## 44. Tutorial "He kept his promise" (von Richard am 23.12. geschickt, 27,8 Tsd. Likes)
+Richard will die Videos nach diesem Ablauf. Der Prompt aus dem Video, soweit lesbar:
+"Using Higgsfield Happy Wan and this screenshot as inspiration, make 3 original skits for YouTube Shorts. Original characters and stories,
+no real brands, logos or famous characters. Cute 3D animated movie style, vertical 9:16, 30 to 45 seconds each. Hook in the first 2 seconds,
+a twist, a funny payoff. Pitch me the 3 stories first, then show me the characters. Give me a credit estimate before generating anything."
+- Aufbau der Geschichte: Not (leerer Geldbeutel gross im Bild) -> jemand hilft -> Versprechen -> Wiedersehen, Umarmung -> Ueberraschung am Ende.
+- Menschen statt Gemuese, Gesichter fast bildfuellend, ein Wort pro Einblendung in der Mitte.
+- Happy Wan (happy_wan) kann bis 45 s am Stueck mit Ton. Schaetzung fuer 30 s: 480p 30, 720p 60, 1080p 120 Credits. Vorher Richard fragen.
+  Muse kostet laut Schaetzung 10 Credits fuer 10 s, abgebucht wurden am 22. und 23.12. jeweils 0. Muse kann auch 15 s.
+- Vorsicht: Das Video wirbt fuer Higgsfield. Die Verdienst-Tabelle ist seine Angabe, nicht geprueft.
+- k71 "Zwanzig Cent" ist die erste eigene Geschichte danach (24.12. 20:30). Frei erfunden, also nie als "wahre Geschichte" bezeichnen.
+- Bei Fehlern an den Haenden hilft Naeherschneiden ans Gesicht (Handschuh-Fehler in Szene 1).
+
+## 45. Credits-Reserve und Kuendigung (Richard, 23.12.)
+- Richard will zehn Videos selbst machen: 150 Credits bleiben unangetastet (Muse laut Schaetzung 10 Credits je 10 s, 15 s also 15).
+  Stand 23.12.: 176,8. Kein Happy-Wan-Test (60 Credits), solange er nicht ausdruecklich zustimmt.
+- Plus-Abo: Gutschrift am 19.12.2026. Kuendigung am 23.12. vom Support bestaetigt: laeuft bis 19.01.2027, 19:54 Uhr, keine Verlaengerung.
+- Laut Hilfeseite verfallen Abo-Credits am Ende des bezahlten Zeitraums. Vorher aufbrauchen.

@@ -1,0 +1,64 @@
+{
+ "tag": "WAS WÄRE, WENN #17",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 92,
+ "pink": [
+  "regen",
+  "jahr",
+  "wasser",
+  "ernte",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn es in Deutschland ein Jahr lang nicht regnet?",
+   "typ": "zahl",
+   "h": "1 JAHR KEIN REGEN?",
+   "gross": "0 MM",
+   "m": "ruhig"
+  },
+  {
+   "text": "Das Schlimmste wäre nicht die Hitze. Was es ist, gleich.",
+   "typ": "punkt",
+   "h": "DAS SCHLIMMSTE",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Erstens: Flüsse würden so niedrig, dass Schiffe nicht mehr fahren können.",
+   "typ": "graph",
+   "h": "1. FLÜSSE LEER",
+   "zeige": "treppe",
+   "t2": "PEGEL",
+   "x1": "JAN",
+   "x2": "DEZ"
+  },
+  {
+   "text": "Zweitens: Wälder würden austrocknen. Die Gefahr von Waldbränden steigt stark.",
+   "typ": "allein",
+   "h": "2. WALDBRAND"
+  },
+  {
+   "text": "Drittens, das Schlimmste: Ernten würden ausfallen und Essen teurer werden.",
+   "typ": "zahl",
+   "h": "3. ERNTE",
+   "gross": "€€€",
+   "m": "peak"
+  },
+  {
+   "text": "Jeder Tropfen Regen ist also wichtiger, als wir denken.",
+   "typ": "ende",
+   "h": "REGEN IST WERTVOLL"
+  },
+  {
+   "text": "Magst du Regen oder hasst du ihn? Schreib es in die Kommentare.",
+   "typ": "zweiwege",
+   "h": "REGEN?",
+   "t1": "HASSE",
+   "t2": "MAG",
+   "m": "end"
+  }
+ ]
+}

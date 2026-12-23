@@ -1,0 +1,64 @@
+{
+ "tag": "WAS WÄRE, WENN #31",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "hell",
+ "bpm": 90,
+ "pink": [
+  "asteroid",
+  "dinosaurier",
+  "kilometer",
+  "millionen",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn ein Asteroid wie bei den Dinosauriern die Erde trifft?",
+   "typ": "zahl",
+   "h": "ASTEROID?",
+   "gross": "☄",
+   "m": "ruhig"
+  },
+  {
+   "text": "Am gefährlichsten wäre nicht der Einschlag selbst. Dazu gleich.",
+   "typ": "punkt",
+   "h": "DAS GEFÄHRLICHSTE",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Vor etwa sechsundsechzig Millionen Jahren schlug ein rund zehn Kilometer großer Asteroid ein.",
+   "typ": "zahl",
+   "h": "VOR 66 MIO JAHREN",
+   "gross": "10 KM"
+  },
+  {
+   "text": "Erstens: Es gab riesige Flutwellen und Brände.",
+   "typ": "graph",
+   "h": "1. FLUTWELLEN",
+   "zeige": "welle",
+   "t1": "WELLEN",
+   "x1": "TAG 1",
+   "x2": "TAG 2"
+  },
+  {
+   "text": "Zweitens, das Gefährlichste: Staub verdunkelte den Himmel, Pflanzen wuchsen kaum noch.",
+   "typ": "allein",
+   "h": "2. KEIN LICHT",
+   "m": "peak"
+  },
+  {
+   "text": "Drittens: Die meisten Dinosaurier starben aus. Kleine Säugetiere überlebten.",
+   "typ": "gruppe",
+   "h": "3. DIE KLEINEN BLIEBEN",
+   "modus": "du"
+  },
+  {
+   "text": "Gute Nachricht: Die NASA beobachtet solche Asteroiden. Welches Szenario als Nächstes? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN SZENARIO?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}
