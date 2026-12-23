@@ -306,5 +306,5 @@ a twist, a funny payoff. Pitch me the 3 stories first, then show me the characte
 ## 45. Credits-Reserve und Kuendigung (Richard, 23.12.)
 - Richard will zehn Videos selbst machen: 150 Credits bleiben unangetastet (Muse laut Schaetzung 10 Credits je 10 s, 15 s also 15).
   Stand 23.12.: 176,8. Kein Happy-Wan-Test (60 Credits), solange er nicht ausdruecklich zustimmt.
-- Plus-Abo: Gutschrift am 19.12.2026. Kuendigung am 23.12. per E-Mail an den Support geschickt, Bestaetigung steht aus.
+- Plus-Abo: Gutschrift am 19.12.2026. Kuendigung am 23.12. vom Support bestaetigt: laeuft bis 19.01.2027, 19:54 Uhr, keine Verlaengerung.
 - Laut Hilfeseite verfallen Abo-Credits am Ende des bezahlten Zeitraums. Vorher aufbrauchen.
