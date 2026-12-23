@@ -302,3 +302,9 @@ a twist, a funny payoff. Pitch me the 3 stories first, then show me the characte
 - Vorsicht: Das Video wirbt fuer Higgsfield. Die Verdienst-Tabelle ist seine Angabe, nicht geprueft.
 - k71 "Zwanzig Cent" ist die erste eigene Geschichte danach (24.12. 20:30). Frei erfunden, also nie als "wahre Geschichte" bezeichnen.
 - Bei Fehlern an den Haenden hilft Naeherschneiden ans Gesicht (Handschuh-Fehler in Szene 1).
+
+## 45. Credits-Reserve und Kuendigung (Richard, 23.12.)
+- Richard will zehn Videos selbst machen: 150 Credits bleiben unangetastet (Muse laut Schaetzung 10 Credits je 10 s, 15 s also 15).
+  Stand 23.12.: 176,8. Kein Happy-Wan-Test (60 Credits), solange er nicht ausdruecklich zustimmt.
+- Plus-Abo: Gutschrift am 19.12.2026. Kuendigung am 23.12. per E-Mail an den Support geschickt, Bestaetigung steht aus.
+- Laut Hilfeseite verfallen Abo-Credits am Ende des bezahlten Zeitraums. Vorher aufbrauchen.
