@@ -289,3 +289,16 @@ Belegte Ideen fuer weitere Folgen:
   nicht, warum: dafuer braucht es Wiedergabezeit pro Video.
 - Kanalname "Disziplin" passt nicht zu den Kartoffel-Geschichten. Dasselbe STOP-Video steht vier Mal im Profil.
 - Das alte Video "Test morgen" zeigt noch die "88" gross auf der Paprika -> Richard gebeten, es auf privat zu stellen.
+
+## 44. Tutorial "He kept his promise" (von Richard am 23.12. geschickt, 27,8 Tsd. Likes)
+Richard will die Videos nach diesem Ablauf. Der Prompt aus dem Video, soweit lesbar:
+"Using Higgsfield Happy Wan and this screenshot as inspiration, make 3 original skits for YouTube Shorts. Original characters and stories,
+no real brands, logos or famous characters. Cute 3D animated movie style, vertical 9:16, 30 to 45 seconds each. Hook in the first 2 seconds,
+a twist, a funny payoff. Pitch me the 3 stories first, then show me the characters. Give me a credit estimate before generating anything."
+- Aufbau der Geschichte: Not (leerer Geldbeutel gross im Bild) -> jemand hilft -> Versprechen -> Wiedersehen, Umarmung -> Ueberraschung am Ende.
+- Menschen statt Gemuese, Gesichter fast bildfuellend, ein Wort pro Einblendung in der Mitte.
+- Happy Wan (happy_wan) kann bis 45 s am Stueck mit Ton. Schaetzung fuer 30 s: 480p 30, 720p 60, 1080p 120 Credits. Vorher Richard fragen.
+  Muse kostet laut Schaetzung 10 Credits fuer 10 s, abgebucht wurden am 22. und 23.12. jeweils 0. Muse kann auch 15 s.
+- Vorsicht: Das Video wirbt fuer Higgsfield. Die Verdienst-Tabelle ist seine Angabe, nicht geprueft.
+- k71 "Zwanzig Cent" ist die erste eigene Geschichte danach (24.12. 20:30). Frei erfunden, also nie als "wahre Geschichte" bezeichnen.
+- Bei Fehlern an den Haenden hilft Naeherschneiden ans Gesicht (Handschuh-Fehler in Szene 1).
