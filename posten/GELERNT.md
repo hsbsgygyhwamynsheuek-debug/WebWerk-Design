@@ -308,3 +308,20 @@ a twist, a funny payoff. Pitch me the 3 stories first, then show me the characte
   Stand 23.12.: 176,8. Kein Happy-Wan-Test (60 Credits), solange er nicht ausdruecklich zustimmt.
 - Plus-Abo: Gutschrift am 19.12.2026. Kuendigung am 23.12. vom Support bestaetigt: laeuft bis 19.01.2027, 19:54 Uhr, keine Verlaengerung.
 - Laut Hilfeseite verfallen Abo-Credits am Ende des bezahlten Zeitraums. Vorher aufbrauchen.
+
+## 46. Alle 32 geschickten Videos nochmal angesehen (26.12.) - das gemeinsame Muster
+Richard: "Mach bessere Videos und schau dir alles an." Ergebnis ueber alle Drama-Vorbilder (Haus und Schaukel, Maske und
+Befoerderung, Glow-up, Die Neue, Vier Babys, Regenschirme, Hosen-Challenge):
+1. Laenge 60-120 s (Regenschirme 25 s), 6 bis 12 Szenen, jede an einem anderen Ort. Unsere: meist 10 s, ein Raum, ein Gag.
+2. Der erste Satz tut weh oder macht neugierig ("Du bist ein Versager", "haelt er mich fuer die haesslichste").
+   Nie "Hallo", nie Erklaerung.
+3. Ein klarer Fiesling und ein guter Mensch, der nichts dafuer kann. Man will Gerechtigkeit sehen.
+4. Familie, Liebe, Geld, Aussehen, Scham. Nicht nur Schule.
+5. Es wird fast ohne Pause geredet: alle 2-4 s ein neuer Satz. Jeder Satz macht es schlimmer oder besser.
+6. Menschen im Pixar-Look oder Koerper mit Gegenstand-Kopf, warmes Abendlicht, Gesichter gross im Bild.
+7. Der Titel ist der verletzende Satz, nicht das Thema.
+Folge: keine neuen 10-Sekunden-Gags mehr. Neue Videos sind Geschichten mit mindestens 3 Orten.
+Im Plan stehen Geschichten jetzt vorn, Aura/Unsichtbar/Direktor tanzt sind auf den 25./26.1. verschoben.
+- Muse Video 2.0 kann bis 30 s am Stueck. Schaetzung 10 Credits je 10 s.
+- Guthaben 26.12.: 34,8. Am 24.12. zwischen 7:07 und 7:23 Uhr wurden 142 Credits fuer 3D-Figuren (Drachen, Fantasietiere)
+  ausgegeben - nicht aus dieser Sitzung.
