@@ -338,3 +338,6 @@ Vier Szenen zu je 9 s, zusammen rund 36 s:
 - Reserve fuer Richard: 25 Credits (fuenf eigene Videos). Muse hat am 26.12. 0 Credits abgebucht.
 - Noch nicht bewiesen: Erst die Zahlen dieser vier Videos zeigen, ob das Muster traegt.
 - Speicher der Posting-Zentrale ist fast voll: gepostete Videos zuerst herausnehmen.
+- 26.12., 16 Uhr: Alle 68 fertigen Videos liegen jetzt in der Posting-Zentrale (Plan bis 28.1.). Gags dafuer mit
+  x264 crf 28.5 verkleinert (SSIM mindestens 0,984, kein sichtbarer Unterschied). Der Ordner plan/ ist leer.
+  Platz: rund 2 MB frei. Vor neuen Videos erst gepostete aus der Zentrale nehmen, Originale bleiben in fabrik/fertig.
