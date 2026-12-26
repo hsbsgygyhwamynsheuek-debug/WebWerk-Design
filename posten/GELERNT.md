@@ -325,3 +325,16 @@ Im Plan stehen Geschichten jetzt vorn, Aura/Unsichtbar/Direktor tanzt sind auf d
 - Muse Video 2.0 kann bis 30 s am Stueck. Schaetzung 10 Credits je 10 s.
 - Guthaben 26.12.: 34,8. Am 24.12. zwischen 7:07 und 7:23 Uhr wurden 142 Credits fuer 3D-Figuren (Drachen, Fantasietiere)
   ausgegeben - nicht aus dieser Sitzung.
+
+## 47. Bauplan fuer die Geschichten (26.12., k72-k75)
+Vier Szenen zu je 9 s, zusammen rund 36 s:
+1. Der verletzende Satz, Gesicht gross, ab dem ersten Bild in Bewegung.
+2. Der gute Mensch oder das heimliche Opfer.
+3. Der Wendepunkt an einem neuen Ort.
+4. Die Pointe: Der Satz vom Anfang kommt umgedreht zurueck
+   ("Der ist zu alt" -> "Nee. Sie sind mir zu alt." / "Keine Zeit, Oma" -> "Keine Zeit!").
+- Kurze Saetze, hoechstens zwei bis drei je Szene, dann spricht Muse sauber deutsch.
+- Zeitspruenge mit --marke einblenden, sonst versteht man sie nicht.
+- Reserve fuer Richard: 25 Credits (fuenf eigene Videos). Muse hat am 26.12. 0 Credits abgebucht.
+- Noch nicht bewiesen: Erst die Zahlen dieser vier Videos zeigen, ob das Muster traegt.
+- Speicher der Posting-Zentrale ist fast voll: gepostete Videos zuerst herausnehmen.
