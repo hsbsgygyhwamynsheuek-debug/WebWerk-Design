@@ -1,9 +1,10 @@
 /* Baut angebot.pdf (fuer den Betrieb) und telefonzettel.pdf (fuer Richard).
-   Aufruf: node vorfuehrung/angebot.js <Ausgabeordner> ["<Firma>"]
+   Aufruf: node vorfuehrung/angebot.js <Ausgabeordner> ["<Firma>" <Kuerzel>]
+   Mit Kuerzel wird vorschau-<Kuerzel>.jpg und bild-<Kuerzel>.png aus dem Ordner genommen (siehe entwurf.js).
    Der Firmenname kommt nur in die PDF, nie ins Repo. */
 const {chromium}=require('playwright'),path=require('path'),fs=require('fs');
-const aus=path.resolve(process.argv[2]||'.'),firma=process.argv[3]||'',U='https://claude.ai/artifact/KZSJQu5y4ry5sBZJWS49HS';
-const e=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const aus=path.resolve(process.argv[2]||'.'),firma=process.argv[3]||'',n0=process.argv[4]||'',U='https://claude.ai/artifact/KZSJQu5y4ry5sBZJWS49HS';
+const e=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/'/g,'’');
 const P='file://'+path.join(__dirname,'autopflege')+'/';
 const css=`@font-face{font-family:Archivo;src:url(${P}archivo.woff2);font-weight:100 900;font-stretch:62% 125%}
 @page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font:11.5pt/1.5 Archivo;color:#10151f}
@@ -21,16 +22,16 @@ h1{font-size:25pt}.k p{margin-top:3mm;max-width:150mm}
 .pr strong{display:block;font-weight:800;font-stretch:112%;font-size:25pt;line-height:1.1}.pr p{color:#4a5568;margin-top:1mm}
 .f{background:#1450c8;color:#fff;border-radius:5mm;padding:6mm 8mm;display:flex;justify-content:space-between;align-items:center;gap:8mm}.f b{font-weight:800;font-stretch:112%;font-size:15pt;line-height:1.2;display:block}
 .kl{font-size:8.5pt;line-height:1.45;color:#4a5568}</style>
-<div class="s"><div class="k"><h1>${firma?e(firma)+': so':'So'} könnte Ihre Website aussehen</h1>
-<p>Ich bin Richard, 14, aus Jena, und baue Websites für Betriebe aus der Gegend. Für eine erfundene Autopflege habe ich gezeigt, was geht. Tippen Sie auf die Bilder.</p></div>
-<a class="web" href="${U}"><img src="${P}sauber.webp"><div>Beim Scrollen wird das Auto gewaschen<span class="kn">Website öffnen</span></div></a>
-<div class="g"><a href="${U}#clip"><div class="b" style="background:#07090c"><img src="${P}clip.webp" style="object-position:50% 45%"></div><b>Werbeclip ansehen</b><span>10 Sekunden, hochkant</span></a>
+<div class="s"><div class="k"><h1>${firma?e(firma)+', neu im Netz':'So könnte Ihre Website aussehen'}</h1>
+<p>Ich bin Richard, 14, aus Jena, und baue Websites für Betriebe aus der Gegend. ${n0?'Das ist mein Entwurf für Sie, er steht nicht im Netz. Was sich bewegt, sehen Sie auf meiner Musterseite: einfach auf die Bilder tippen.':'Für eine erfundene Autopflege habe ich gezeigt, was geht. Tippen Sie auf die Bilder.'}</p></div>
+${n0?`<a class="web" href="${U}"><img src="file://${aus}/vorschau-${n0}.jpg" style="left:0;top:0;right:auto;width:100%;height:auto"><span class="kn" style="position:absolute;right:6mm;bottom:6mm">Wasch-Effekt ansehen</span></a>`:`<a class="web" href="${U}"><img src="${P}sauber.webp"><div>Beim Scrollen wird das Auto gewaschen<span class="kn">Website öffnen</span></div></a>`}
+<div class="g"><a href="${U}#clip"><div class="b" style="background:#07090c"><img src="${n0?`file://${aus}/bild-${n0}.png`:P+"clip.webp"}" style="object-position:50% 45%"></div><b>Werbeclip ansehen</b><span>10 Sekunden, hochkant</span></a>
 <a href="${U}#beweis"><div class="b"><img src="${P}felge.webp"></div><b>Vorher und nachher</b><span>Mit Ihren eigenen Fotos</span></a>
 <a href="${U}#otto"><div class="b"><img src="${P}otter.webp" style="object-position:50% 0"></div><b>Maskottchen</b><span>Eigene Figur für Ihren Betrieb</span></a></div>
 <div class="pr"><div><strong>250 €</strong><b>Website</b><p>Fertig in einer Woche, mit Impressum und Datenschutz. Änderungen im ersten Monat kostenlos.</p></div>
 <div><strong>380 €</strong><b>Website, Werbeclip und Maskottchen</b><p>Alles zusammen, ein Preis. Der Clip gehört Ihnen und passt für Instagram und WhatsApp.</p></div></div>
 <div class="f"><b>Passt Ihnen diese Woche ein kurzes Gespräch?</b><div><a href="tel:+4915172678183"><b>0151 72678183</b></a><a href="mailto:richardbaumgart65@gmail.com">richardbaumgart65@gmail.com</a></div></div>
-<p class="kl">Einmalige Preise. Domain und Hosting zahlen Sie selbst, ungefähr 15 € im Jahr. Bezahlt wird erst, wenn Ihnen die Seite gefällt. Ich bin minderjährig, deshalb unterschreiben meine Eltern mit. Alle Bilder und der Clip sind mit künstlicher Intelligenz erzeugt, der gezeigte Betrieb ist erfunden. Richard Baumgart, Illmitzer Dorfstraße 9, 07751 Jena.</p></div>`;
+<p class="kl">Einmalige Preise. Domain und Hosting zahlen Sie selbst, ungefähr 15 € im Jahr. Bezahlt wird erst, wenn Ihnen die Seite gefällt. Ich bin minderjährig, deshalb unterschreiben meine Eltern mit. Alle Bilder und der Clip sind mit künstlicher Intelligenz erzeugt, ${n0?'der Betrieb auf der Musterseite ist erfunden.':'der gezeigte Betrieb ist erfunden.'} Richard Baumgart, Illmitzer Dorfstraße 9, 07751 Jena.</p></div>`;
 const zettel=`<style>${css}
 .s{width:210mm;height:297mm;padding:15mm 17mm;display:flex;flex-direction:column;justify-content:space-between}
 h1{font-size:25pt}h2{font-size:14pt;letter-spacing:0;margin-bottom:2mm}q{quotes:"„" "“"}
@@ -50,6 +51,6 @@ ol{margin:0;padding-left:5mm}li{margin-bottom:1.2mm}.m{border:.4mm solid #7d8aa3
 <div class="m" style="margin-top:3mm"><p><b>Betreff: Die Musterseite von eben</b></p><p>Guten Tag Frau/Herr …,</p><p>danke für das nette Gespräch. Wie besprochen kommt hier das Angebot, eine Seite zum Durchtippen. Am besten öffnen Sie zuerst die Website und scrollen langsam nach unten.</p>
 <p>Wenn Sie mögen, baue ich einen Entwurf mit Ihren Fotos und Preisen. Passt Ihnen ein kurzer Anruf am Donnerstag?</p><p>Viele Grüße<br>Richard Baumgart, 0151 72678183</p></div></div></div>`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage();
-for(const [n,h] of [['angebot',angebot],['telefonzettel',zettel]]){const t=path.join(__dirname,'.tmp.html');fs.writeFileSync(t,'<!doctype html><html lang="de"><meta charset="utf-8"><title>'+(n==='angebot'?'Angebot WebWerk Design':'Telefonzettel')+'</title>'+h);
+for(const [n,h] of n0?[['angebot-'+n0,angebot]]:[['angebot',angebot],['telefonzettel',zettel]]){const t=path.join(__dirname,'.tmp'+n+'.html');fs.writeFileSync(t,'<!doctype html><html lang="de"><meta charset="utf-8"><title>'+(n!=='telefonzettel'?'Angebot WebWerk Design':'Telefonzettel')+'</title>'+h);
  await p.goto('file://'+t);await p.waitForTimeout(400);const o=await p.evaluate(()=>{const s=document.querySelector('.s');return s.scrollHeight-s.clientHeight});if(o>0)console.log(n,'laeuft ueber',o);
  await p.pdf({path:path.join(aus,n+'.pdf'),preferCSSPageSize:true,printBackground:true,tagged:true});fs.unlinkSync(t)}await b.close()})();
