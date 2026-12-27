@@ -341,3 +341,14 @@ Vier Szenen zu je 9 s, zusammen rund 36 s:
 - 26.12., 16 Uhr: Alle 68 fertigen Videos liegen jetzt in der Posting-Zentrale (Plan bis 28.1.). Gags dafuer mit
   x264 crf 28.5 verkleinert (SSIM mindestens 0,984, kein sichtbarer Unterschied). Der Ordner plan/ ist leer.
   Platz: rund 2 MB frei. Vor neuen Videos erst gepostete aus der Zentrale nehmen, Originale bleiben in fabrik/fertig.
+
+## 48. Erster Durchbruch: "Zwanzig Cent" (Screenshots vom 27.12., 17:12 Uhr)
+- k71: 5.138 Aufrufe, 322 Likes, 17 Kommentare, 21 gespeichert nach rund einem Tag. Alle anderen sichtbaren Videos: 228 bis 401.
+- Im selben Profil laufen die wahren Geschichten mit Gemuese-Figuren schwach ("Warum hoert er sie nicht?": 228).
+  Es liegt also nicht nur an der Geschichte: Menschen im Pixar-Look + Not + Dank ziehen. Ein einzelnes Video, noch kein Beweis.
+- Kommentare: mehrere wollen "Teil 2", eine Person lobt die schoenen Gesichter.
+- Fortsetzungen deshalb nur, wenn die Leute danach fragen, und immer so, dass das Video allein verstaendlich ist (ersetzt die alte Regel aus 14).
+- Muse kostet seit dem 27.12. wieder 1 Credit je Sekunde. Die kostenlose Zeit galt laut Higgsfield nur 7 Tage nach dem Kauf (19.12.).
+  Darum VOR jeder Szene transactions und show_usage_limits ansehen, nicht vom Vortag ausgehen.
+- Bei Figuren pruefen, was ein Satz zusammen mit dem Aussehen bedeutet: "Raus hier!" zu einem Kind mit dunkler Haut wirkt fremdenfeindlich.
+  In k76 wird dieser Teil weggeschnitten (Start bei 0,96 s, dann nur "Du hast kein Geld!").

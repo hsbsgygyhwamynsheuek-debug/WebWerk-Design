@@ -1,0 +1,13 @@
+{
+ "_hinweis": "Fortsetzung von k71, auf Wunsch aus den Kommentaren. Szene 1 fertig (9 Credits, 27.12.). Szenen 2 und 3 erst nach Richards Ja, weil sie seine 25er-Reserve anbrechen.",
+ "k76-zwanzig-cent-2": {
+  "hook": "Du hast kein Geld!",
+  "frage": "Hättest du ihm geholfen?",
+  "jobs": ["1e958959-e024-494e-9752-b09529beb4fd"],
+  "szenen": [
+   "FERTIG: Reicher Mann 'Du hast kein Geld!' (Start 0,96 s), Maedchen 'Ich hab nur zwanzig Cent.', Baeckerin geruehrt",
+   "Baeckerin gibt das Broetchen 'Zahl, wenn du gross bist.'; am selben Abend: Mann im Schneesturm neben dem kaputten Auto 'Mein Geld ist weg!'",
+   "Mann verschneit in der Baeckerei 'Ich hab solchen Hunger.'; Maedchen teilt ihr Broetchen 'Zahl, wenn du gross bist.'; er weint, alle lachen"
+  ]
+ }
+}
