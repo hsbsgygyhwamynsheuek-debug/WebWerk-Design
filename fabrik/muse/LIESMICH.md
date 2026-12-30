@@ -15,3 +15,12 @@ Vor dem ersten Video (aus dem Merkzettel):
 0. Charakterbogen 970/67/Peppo im Serienstil erzeugen (Bildmodell, ~2 Credits/Bild),
    bestes Bild als feste Referenz speichern. Danach immer dieses Bild verwenden.
 Nach jedem Video: Pruef-Durchgang (Kontaktbogen ansehen, Whisper, Text) – erst dann in die Zentrale.
+
+## Dicht schneiden und prüfen (ab 30.12.2026)
+
+1. Rohszenen laden (Job-Nummern stehen in `runde*.json` oder als `_jobs` im Schnittplan) und als `k75-1.mp4`, `k75-2.mp4` … ablegen.
+2. Satzanfänge messen: `python3 fabrik/muse/messen.py anfang <szene> <von> <bis>`
+3. Schnittplan in `fabrik/muse/dicht/` schreiben und bauen: `python3 fabrik/muse/straffen.py <plan> <roh-ordner> <ausgabe>`
+4. Prüfen: `messen.py dicht` (Text, Lautheit), `messen.py tempo` (Stille), `messen.py bild` (TikTok-Oberfläche darüber)
+
+Warum: GELERNT 50.

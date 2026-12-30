@@ -372,7 +372,9 @@ Vier Vorbilder gegen fuenf eigene, gleiche Messung (Stille = Pausen ueber 0,7 s,
 - Unsere k71 bis k75: 55 bis 84 Woerter je Minute, 46 bis 61 % Stille.
 - Stummer Nachlauf am Ende: k72 bis k75 2,8 bis 3,6 s, unser bestes Video k71 nur 1,7 s. In den dichten Fassungen gibt es keinen mehr.
 - Ehrlich: Auch unser bestes Video (k71, 5.138 Aufrufe) hatte 61 %. Tempo ist ein Hebel, kein Beweis.
-  Test: k75 (30.12.), k74 (31.12.), k76 (1.1.), k73 (2.1.) laufen dicht geschnitten. Nach je 24 Stunden mit k72 und k71 vergleichen.
+- Noch stiller waren die zwei 970-Geschichten im Plan: k67 63 %, k69 71 %. Auch sie sind jetzt dicht (17 s mit 19 %, 14 s mit 51 % - k69 lebt vom Bild).
+  Test: k75 (30.12.), k74 (31.12.), k76 (1.1.), k73 (2.1.), k67 (3.1.), k69 (5.1.) laufen dicht geschnitten, jede allein um 18:30 Uhr.
+  Nach je 24 Stunden mit k72 und k71 vergleichen.
 Dichter Schnitt ohne Credits: `fabrik/muse/straffen.py` mit den Plaenen in `fabrik/muse/dicht/`. Aus rund 36 s wurden 19 bis 23 s, Stille 22 bis 30 % (k76: 13 s, 10 %).
 1. Satzanfaenge messen (`messen.py anfang`), nicht der Spracherkennung glauben: Sie lag bis zu 0,5 s daneben.
 2. Ein Wort nie ueber einen Schnitt stehen lassen, sonst klebt es auf dem naechsten Gesicht.
@@ -388,4 +390,7 @@ Vorbild "zwei Brueder, zwei Welten" (80 s, 245 Woerter je Minute, keine einzige 
 - Zwei Lager = jeder kommentiert, zu welchem er gehoert. Unsere Fassung: k78 "Team Oma oder Team Onkel?" (runde12, noch nicht erzeugt).
 - Nicht uebernehmen: echte Promis, Schimpfwoerter, Straftaten als Witz.
 Plan seit 30.12.: Geschichten auf 18:30 Uhr, Gags auf 20:30 Uhr oder ans Ende. Verpasste Videos werden verschoben, nicht an einem Abend nachgeholt.
+Mit dem Streit anfangen, nicht mit der Vorstellung: k67 beginnt jetzt mit "Iiih! Die riecht ja komisch!", erst danach "Das ist Zoe. Sie ist neu."
+Und das letzte Wort ("Taschentuch?") springt darauf zurueck. Vor dem Schnitt immer fragen: Welcher Satz tut am meisten weh? Der kommt zuerst.
+Lange Woerter hoechstens 74 % breit, sonst liegen sie unter den TikTok-Knoepfen. Zu leise Saetze: "db" im Schnittplan.
 Neue Fassung = neuer Dateiname (…-kurz.mp4), damit nicht versehentlich die alte vom Handy gepostet wird.

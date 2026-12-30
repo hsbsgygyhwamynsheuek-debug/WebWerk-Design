@@ -1,0 +1,19 @@
+{
+ "name": "k67-die-neue",
+ "hook": "Ärgere niemals|die Neue",
+ "frage": "Hat er das|verdient?",
+ "_jobs": {"k67-1": "3ea56b99-e66f-4307-bcdc-5ad6d9e31425", "k67-2": "2eb9dfdb-8ff7-4746-9196-b3686d63cded", "k67-3": "49c7b2b1-6eef-4c33-a704-1c163769145a"},
+ "stuecke": [
+  {"d": "k67-1", "von": 3.92, "bis": 6.6, "worthoehe": 0.74, "worte": [[3.95, 4.58, "Iiih!"], [4.8, 4.98, "Die"], [4.98, 5.18, "riecht"], [5.18, 5.37, "ja"], [5.39, 6.12, "komisch!"]]},
+  {"d": "k67-1", "von": 0.12, "bis": 2.56, "worthoehe": 0.5, "worte": [[0.17, 0.46, "Das"], [0.5, 0.76, "ist"], [0.86, 1.3, "Zoe."], [1.7, 1.88, "Sie"], [1.88, 2.07, "ist"], [2.08, 2.52, "neu."]]},
+  {"d": "k67-1", "von": 7.2, "bis": 7.9, "worte": []},
+  {"d": "k67-2", "von": 0.5, "bis": 2.42, "worthoehe": 0.76, "worte": [[0.7, 1.14, "Na,"], [1.28, 2.32, "Stinkezwiebel?"]]},
+  {"d": "k67-2", "von": 3.46, "bis": 4.05, "worte": []},
+  {"d": "k67-2", "von": 5.1, "bis": 6.2, "zoom": 1.22, "x": 0.45, "y": 0.4, "worthoehe": 0.4, "worte": [[5.18, 5.46, "Lass"], [5.48, 5.6, "sie"], [5.6, 5.71, "in"], [5.72, 6.14, "Ruhe!"]]},
+  {"d": "k67-2", "von": 6.95, "bis": 8.78, "worthoehe": 0.745, "worte": [[7.03, 7.2, "Ich"], [7.27, 7.5, "würde"], [7.5, 7.66, "mich"], [7.67, 7.98, "nicht"], [8.06, 8.7, "ärgern."]]},
+  {"d": "k67-3", "von": 0.45, "bis": 1.35, "worte": []},
+  {"d": "k67-3", "von": 2.7, "bis": 4.8, "worthoehe": 0.74, "worte": [[2.93, 3.12, "Ich"], [3.22, 3.7, "weine"], [3.78, 4.19, "gar"], [4.24, 4.65, "nicht!"]]},
+  {"d": "k67-3", "von": 5.33, "bis": 6.5, "worte": []},
+  {"d": "k67-3", "von": 7.65, "bis": 8.95, "worthoehe": 0.745, "worte": [[7.88, 8.58, "Taschentuch?"]]}
+ ]
+}

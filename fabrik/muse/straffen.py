@@ -7,11 +7,12 @@ gesprochen, in unseren Geschichten waren es 46 bis 61 % (GELERNT 50). Prüfen mi
 Aufruf:  python3 fabrik/muse/straffen.py fabrik/muse/dicht/k75.json <roh-ordner> <ausgabe.mp4>
 
 Bauplan (JSON):
-  hook     gelbe Zeile in den ersten 2 Sekunden
+  hook     gelbe Zeile in den ersten 2 Sekunden ("|" erzwingt den Zeilenumbruch, auch bei der Frage)
   frage    gelbe Frage über den letzten 1,8 Sekunden (keine eigene Tafel, kein Nachlauf)
   stuecke  Liste aus {"d": "k75-1", "von": 1.4, "bis": 4.2, "zoom": 1.0, "x": 0.5, "y": 0.4,
-                      "marke": "3 Monate später", "worthoehe": 0.66, "worte": [[1.71, 2.3, "Der"], ...]}
+                      "marke": "3 Monate später", "worthoehe": 0.66, "db": 0, "worte": [[1.71, 2.3, "Der"], ...]}
            Zeiten gelten in der ROHSZENE. zoom > 1 geht näher ans Gesicht (x, y = Mittelpunkt 0..1).
+           db macht ein zu leise gesprochenes Stück lauter (z. B. 6).
            Wörter stehen fest im Bauplan, darum kann hier keine Spracherkennung mehr danebenliegen.
 """
 import json
@@ -29,7 +30,9 @@ UEBER = 0.05  # Tonübergang zwischen zwei Stücken in Sekunden
 
 
 def zeilen(text):
-    """Teilt einen Text in höchstens zwei etwa gleich lange Zeilen."""
+    """Teilt einen Text in höchstens zwei etwa gleich lange Zeilen. "|" gibt den Umbruch vor."""
+    if "|" in text:
+        return [z.strip() for z in text.upper().split("|")]
     w = text.upper().split()
     if len(" ".join(w)) <= 14:
         return [" ".join(w)]
@@ -82,7 +85,7 @@ def main():
     for i, s in enumerate(stuecke):
         ein += ["-ss", f"{max(0, s['_von']):.4f}", "-t", f"{s['_dauer'] + (UEBER if i < k - 1 else 0):.4f}",
                 "-i", str(toene[s["d"]])]
-        filt.append(f"[{k + i}:a]aresample=48000,asetpts=PTS-STARTPTS[a{i}]")
+        filt.append(f"[{k + i}:a]volume={s.get('db', 0)}dB,aresample=48000,asetpts=PTS-STARTPTS[a{i}]")
     letzter = "a0"
     for i in range(1, k):
         filt.append(f"[{letzter}][a{i}]acrossfade=d={UEBER}:c1=tri:c2=tri[ax{i}]")
@@ -96,8 +99,9 @@ def main():
 
     def rein(name, text, anteil, farbe, y, a, b):
         p = tmp / f"{name}.png"
-        textbild(text, B, p, SCHRIFT, anteil, 0.90, farbe)
-        bilder.append((p, y, a, b))
+        # Umlautpunkte zählen nicht zur Zeilenhöhe, sonst rutscht „ÄRGERE“ in die Zeile darunter
+        punkte = textbild(text, B, p, SCHRIFT, anteil, 0.90, farbe)
+        bilder.append((p, y - punkte, a, b))
 
     for j, z in enumerate(zeilen(plan["hook"])):
         rein(f"hook{j}", z, 0.10, GELB, int(H * (0.102 + j * 0.056)), 0, 2.0)
@@ -115,7 +119,7 @@ def main():
         anfang = j == 0 or worte[j - 1][2].endswith((".", "!", "?", "…"))
         wichtig = (w[:1].isupper() and not anfang) or w[:1].isdigit() or w.endswith(("!", "?"))
         p = tmp / f"w{j}.png"
-        textbild(w.upper(), B, p, SCHRIFT, 0.10, 0.86, GELB if wichtig else "white")
+        textbild(w.upper(), B, p, SCHRIFT, 0.10, 0.74, GELB if wichtig else "white")  # rechts liegen die TikTok-Knöpfe
         bilder.append((p, f"H*{hoehe}-h/2", a, b))
 
     basis = 2 * k

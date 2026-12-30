@@ -1,0 +1,18 @@
+{
+ "name": "k69-rente",
+ "hook": "Er ist 80|und putzt noch",
+ "frage": "Hättest du|gespendet?",
+ "_jobs": {"k69-1": "0f63d46d-c5b4-48d4-9c19-6ab9d0afcbba", "k69-2": "629a84ca-1bb6-4282-8c98-1e8d91125694", "k69-3": "549fbb84-a2c2-4c17-85a6-3b0271f46260"},
+ "stuecke": [
+  {"d": "k69-1", "von": 0.3, "bis": 1.15, "worte": []},
+  {"d": "k69-1", "von": 2.3, "bis": 3.8, "worthoehe": 0.66, "worte": [[2.44, 2.78, "Warum"], [2.78, 3.3, "arbeitest"], [3.38, 3.48, "du"], [3.48, 3.74, "noch?"]]},
+  {"d": "k69-1", "von": 5.65, "bis": 7.12, "db": 6, "marke": "USA, 2023", "worthoehe": 0.72, "worte": [[5.74, 5.9, "Die"], [5.9, 6.4, "Miete,"], [6.42, 6.66, "mein"], [6.67, 7.06, "Junge."]]},
+  {"d": "k69-2", "von": 0.25, "bis": 2.1, "worthoehe": 0.7, "worte": [[0.33, 0.58, "Für"], [0.58, 0.95, "unseren"], [0.97, 1.99, "Hausmeister!"]]},
+  {"d": "k69-2", "von": 2.9, "bis": 3.7, "worte": []},
+  {"d": "k69-2", "von": 5.2, "bis": 6.1, "worte": []},
+  {"d": "k69-2", "von": 7.3, "bis": 8.7, "marke": "Über 200.000 Dollar", "worte": []},
+  {"d": "k69-3", "von": 1.85, "bis": 3.7, "worthoehe": 0.5, "worte": [[1.93, 2.07, "Du"], [2.07, 2.38, "darfst"], [2.39, 2.51, "dich"], [2.52, 2.72, "jetzt"], [2.8, 3.6, "ausruhen."]]},
+  {"d": "k69-3", "von": 3.9, "bis": 5.0, "worte": []},
+  {"d": "k69-3", "von": 6.9, "bis": 8.8, "worte": []}
+ ]
+}

@@ -56,7 +56,10 @@ def woerter(video: str):
 
 
 def textbild(text: str, breite: int, pfad: Path, schriftdatei: str, anteil: float, max_anteil=0.86, farbe="white"):
-    """Weiße Schrift mit feinem Rand und weichem Schatten – ruhig, filmisch, gut lesbar."""
+    """Weiße Schrift mit feinem Rand und weichem Schatten – ruhig, filmisch, gut lesbar.
+
+    Gibt zurück, wie viele Pixel Umlautpunkte über die Großbuchstaben hinausragen (ohne Umlaut 0).
+    """
     groesse = int(breite * anteil)
     schrift = ImageFont.truetype(schriftdatei, groesse)
     while schrift.getlength(text) > breite * max_anteil and groesse > 16:
@@ -75,6 +78,7 @@ def textbild(text: str, breite: int, pfad: Path, schriftdatei: str, anteil: floa
     ImageDraw.Draw(schatten).text((ox, oy), text, font=schrift, fill=farbe,
                                   stroke_width=rand, stroke_fill=(0, 0, 0, 230))
     schatten.save(pfad)
+    return max(0, schrift.getbbox("H", stroke_width=rand)[1] - box[1])
 
 
 def option(name):
