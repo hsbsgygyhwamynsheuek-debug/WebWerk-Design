@@ -10,9 +10,12 @@ Bauplan (JSON):
   hook     gelbe Zeile in den ersten 2 Sekunden ("|" erzwingt den Zeilenumbruch, auch bei der Frage)
   frage    gelbe Frage über den letzten 1,8 Sekunden (keine eigene Tafel, kein Nachlauf)
   stuecke  Liste aus {"d": "k75-1", "von": 1.4, "bis": 4.2, "zoom": 1.0, "x": 0.5, "y": 0.4,
-                      "marke": "3 Monate später", "worthoehe": 0.66, "db": 0, "worte": [[1.71, 2.3, "Der"], ...]}
+                      "marke": "3 Monate später", "worthoehe": 0.66, "db": 0, "ton": 1.4,
+                      "worte": [[1.71, 2.3, "Der"], ...]}
            Zeiten gelten in der ROHSZENE. zoom > 1 geht näher ans Gesicht (x, y = Mittelpunkt 0..1).
-           db macht ein zu leise gesprochenes Stück lauter (z. B. 6).
+           db macht ein zu leise gesprochenes Stück lauter (z. B. 6). gamma über 1 hellt ein dunkles Stück auf.
+           ton holt den Ton von einer anderen Stelle derselben Rohszene als das Bild (sonst weglassen). Die Zeiten
+           der Wörter gelten dann im Ton. So landet ein Satz, der zu früh gesprochen wird, auf dem richtigen Gesicht.
            Wörter stehen fest im Bauplan, darum kann hier keine Spracherkennung mehr danebenliegen.
 """
 import json
@@ -69,21 +72,24 @@ def main():
         zuschnitt = ""
         if z > 1:
             zuschnitt = (f"crop=iw/{z}:ih/{z}:(iw-iw/{z})*{s.get('x', 0.5)}:(ih-ih/{z})*{s.get('y', 0.35)},")
+        if s.get("gamma"):
+            zuschnitt += f"eq=gamma={s['gamma']},"
         filt.append(f"[{i}:v]fps={FPS},trim=end_frame={n},setpts=PTS-STARTPTS,{zuschnitt}"
                     f"scale={B}:{H}:flags=lanczos,setsar=1[v{i}]")
         vk += f"[v{i}]"
+        ton = s.get("ton", von)
         for a, b, w in s.get("worte", []):
-            worte.append([max(t, t + a - von), min(t + dauer, t + b - von), w, i, s.get("worthoehe", plan.get("worthoehe", 0.66))])
+            worte.append([max(t, t + a - ton), min(t + dauer, t + b - ton), w, i, s.get("worthoehe", plan.get("worthoehe", 0.66))])
         if s.get("marke"):
             marken.append((s["marke"], t, t + min(dauer, s.get("marke_s", 1.5))))
-        s["_t"], s["_n"], s["_von"], s["_dauer"] = t, n, von, dauer
+        s["_t"], s["_n"], s["_ton"], s["_dauer"] = t, n, ton, dauer
         t += dauer
     gesamt = t
 
     # 3) Ton: jedes Stück mit kurzem Überhang holen und überblenden (kein Knacken am Schnitt)
     k = len(stuecke)
     for i, s in enumerate(stuecke):
-        ein += ["-ss", f"{max(0, s['_von']):.4f}", "-t", f"{s['_dauer'] + (UEBER if i < k - 1 else 0):.4f}",
+        ein += ["-ss", f"{max(0, s['_ton']):.4f}", "-t", f"{s['_dauer'] + (UEBER if i < k - 1 else 0):.4f}",
                 "-i", str(toene[s["d"]])]
         filt.append(f"[{k + i}:a]volume={s.get('db', 0)}dB,aresample=48000,asetpts=PTS-STARTPTS[a{i}]")
     letzter = "a0"
