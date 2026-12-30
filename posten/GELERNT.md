@@ -352,3 +352,15 @@ Vier Szenen zu je 9 s, zusammen rund 36 s:
   Darum VOR jeder Szene transactions und show_usage_limits ansehen, nicht vom Vortag ausgehen.
 - Bei Figuren pruefen, was ein Satz zusammen mit dem Aussehen bedeutet: "Raus hier!" zu einem Kind mit dunkler Haut wirkt fremdenfeindlich.
   In k76 wird dieser Teil weggeschnitten (Start bei 0,96 s, dann nur "Du hast kein Geld!").
+
+## 49. Drei neue Vorbilder (30.12.): der Schluss entscheidet
+Angesehen: Restaurant-Clip (34 s, deutsch, 160.418 Likes, 797 Kommentare, 16.805 gespeichert, 18.348 geteilt),
+haesslicher Milliardaer (82 s) und 10-Millionen-Ehemann (80 s), beide englisch, Zahlen nicht sichtbar.
+1. Schleife: Der Restaurant-Clip endet auf seinem ersten Satz und Bild. Man merkt nicht, dass er neu anfaengt.
+2. Offenes Ende: Die beiden langen brechen Sekunden vor der Aufloesung ab ("Wie seh ich aus?", "Ihr kennt euch?").
+3. Der erste Satz ist schon das ganze Problem (Beleidigung, Angebot, Angeberei). Kein Vorlauf.
+4. Wer verurteilt wird, ist am Ende der Bessere. Deshalb wird geteilt und gespeichert.
+5. Ein Wort gross in Gelb oder Weiss, rund alle 1 bis 3 s ein neues Bild, Gesichter fast bildfuellend.
+Nicht uebernehmen: Religion als Aufhaenger, Schimpfwoerter und Sexsprueche, Figuren nach echten Promis.
+Folge: Jede neue Geschichte endet offen ODER springt auf den ersten Satz zurueck. Plan: k76 (runde10), k77 (runde11).
+Die Schlussfrage kommt dann in die Beschreibung oder als Text ueber das letzte Bild, nicht als eigene Tafel.
