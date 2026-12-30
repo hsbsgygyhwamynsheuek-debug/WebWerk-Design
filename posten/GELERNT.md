@@ -363,4 +363,29 @@ haesslicher Milliardaer (82 s) und 10-Millionen-Ehemann (80 s), beide englisch, 
 5. Ein Wort gross in Gelb oder Weiss, rund alle 1 bis 3 s ein neues Bild, Gesichter fast bildfuellend.
 Nicht uebernehmen: Religion als Aufhaenger, Schimpfwoerter und Sexsprueche, Figuren nach echten Promis.
 Folge: Jede neue Geschichte endet offen ODER springt auf den ersten Satz zurueck. Plan: k76 (runde10), k77 (runde11).
-Die Schlussfrage kommt dann in die Beschreibung oder als Text ueber das letzte Bild, nicht als eigene Tafel.
+Die Schlussfrage steht als Text ueber dem letzten Bild (war bei uns schon so, 2,5 s mit stummem Nachlauf). Neu: 1,8 s, waehrend noch gesprochen wird,
+damit die Schleife nicht stockt.
+
+## 50. Gemessen statt vermutet (30.12.): Unsere Geschichten sind zu still
+Vier Vorbilder gegen fuenf eigene, gleiche Messung (Stille = Pausen ueber 0,7 s, `fabrik/muse/messen.py tempo`):
+- Vorbilder: 127 bis 245 Woerter je Minute, 0 bis 33 % Stille.
+- Unsere k71 bis k75: 55 bis 84 Woerter je Minute, 46 bis 61 % Stille.
+- Stummer Nachlauf am Ende: k72 bis k75 2,8 bis 3,6 s, unser bestes Video k71 nur 1,7 s. In den dichten Fassungen gibt es keinen mehr.
+- Ehrlich: Auch unser bestes Video (k71, 5.138 Aufrufe) hatte 61 %. Tempo ist ein Hebel, kein Beweis.
+  Test: k75 (30.12.), k74 (31.12.), k76 (1.1.), k73 (2.1.) laufen dicht geschnitten. Nach je 24 Stunden mit k72 und k71 vergleichen.
+Dichter Schnitt ohne Credits: `fabrik/muse/straffen.py` mit den Plaenen in `fabrik/muse/dicht/`. Aus rund 36 s wurden 19 bis 23 s, Stille 22 bis 30 % (k76: 13 s, 10 %).
+1. Satzanfaenge messen (`messen.py anfang`), nicht der Spracherkennung glauben: Sie lag bis zu 0,5 s daneben.
+2. Ein Wort nie ueber einen Schnitt stehen lassen, sonst klebt es auf dem naechsten Gesicht.
+3. Ueberschrift zwischen TikTok-Leiste (bis rund 10 % der Hoehe) und Augen. Augen nie verdecken. Woerter bei 66 %, im Nahgesicht 74 %,
+   nie unter 78 % (dort steht der Kanalname). Immer mit `messen.py bild` pruefen, das legt eine TikTok-Oberflaeche darueber.
+4. Eine 9-Sekunden-Szene mit vier Einstellungen und je einem kurzen Satz klappt in Muse fehlerfrei (k76, Szene 2, Szene 1 als Videoreferenz).
+   Das ist billiger als vier einzelne Szenen und von Anfang an dicht. So bauen wir ab jetzt.
+5. Musik: Beim Restaurant-Clip laeuft durchgehend ein Song (leiseste Stellen nur 9 dB unter der Stimme), bei den drei anderen nur leiser Grundton.
+   Muse legt in manche Szenen selbst Musik. Darum keine zweite einbauen, das klingt schief. In neuen Prompts: Musik laeuft ohne Unterbrechung durch.
+Vorbild "zwei Brueder, zwei Welten" (80 s, 245 Woerter je Minute, keine einzige Pause):
+- Der erste Satz ist die ganze Geschichte: "Du gehst zu X, und du gehst zu Y." Danach immer abwechselnd, jede Szene ein neuer Gegensatz.
+- Offenes Ende: "Die Zeit ist um. Wie sind sie wohl geworden?" Schnitt, bevor man es sieht.
+- Zwei Lager = jeder kommentiert, zu welchem er gehoert. Unsere Fassung: k78 "Team Oma oder Team Onkel?" (runde12, noch nicht erzeugt).
+- Nicht uebernehmen: echte Promis, Schimpfwoerter, Straftaten als Witz.
+Plan seit 30.12.: Geschichten auf 18:30 Uhr, Gags auf 20:30 Uhr oder ans Ende. Verpasste Videos werden verschoben, nicht an einem Abend nachgeholt.
+Neue Fassung = neuer Dateiname (…-kurz.mp4), damit nicht versehentlich die alte vom Handy gepostet wird.

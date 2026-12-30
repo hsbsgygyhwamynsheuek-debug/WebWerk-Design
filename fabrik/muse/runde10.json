@@ -1,16 +1,19 @@
 {
- "_hinweis": "Fortsetzung von k71, auf Wunsch aus den Kommentaren. Szene 1 fertig (9 Credits, 27.12.). Szenen 2 und 3 erst nach Richards Ja, weil sie seine 25er-Reserve anbrechen.",
+ "_hinweis": "Fortsetzung von k71, auf Wunsch aus den Kommentaren. FERTIG am 30.12.: Szene 1 (9 Credits, 27.12.) und Szene 2 (9 Credits, 30.12., Richards Ja). Statt zwei weiterer Szenen eine dichte mit vier Einstellungen.",
  "k76-zwanzig-cent-2": {
-  "hook": "Du hast kein Geld!",
+  "hook": "Sie hatte nur 20 Cent",
   "frage": "Hättest du ihm geholfen?",
   "jobs": [
-   "1e958959-e024-494e-9752-b09529beb4fd"
+   "1e958959-e024-494e-9752-b09529beb4fd",
+   "82b59ba3-8592-4a30-a6dd-ff5578280e05"
   ],
   "szenen": [
-   "FERTIG: Reicher Mann 'Du hast kein Geld!' (Start 0,96 s), Maedchen 'Ich hab nur zwanzig Cent.', Baeckerin geruehrt",
-   "Baeckerin gibt dem Maedchen das Broetchen: \"Zahl, wenn du gross bist.\" Schnitt, Marke \"Am selben Abend\": Schneesturm, der reiche Mann steht verfroren in der Baeckereituer: \"Ich hab solchen Hunger.\"",
-   "Der Mann am Tisch, Schnee auf den Schultern. Das Maedchen bricht ihr Broetchen und schiebt ihm die groessere Haelfte hin. Er weint. Baeckerin ruhig: \"Haben Sie denn Geld?\" Er, fast bildfuellend, leise: \"Nein ...\" Harter Schnitt auf Bild 1."
+   "Reicher Mann 'Du hast kein Geld!' (Start 1,25 s), Maedchen 'Ich hab nur zwanzig Cent.', Baeckerin geruehrt",
+   "Marke 'Am selben Abend': Er steht im Schneesturm in der Tuer 'Bitte, ich hab kein Geld.' / Baeckerin 'Sie schon wieder?' / Maedchen schiebt die Muenze hin 'Ich zahle fuer ihn.' / sein Gesicht, Traene 'Warum hilfst du mir?'"
   ],
-  "schleife": "Letztes Wort \"Nein ...\" springt direkt auf den ersten Satz \"Du hast kein Geld!\""
+  "schleife": "Sein weinendes Gesicht springt auf sein wuetendes 'Du hast kein Geld!' - wirkt wie seine Erinnerung",
+  "prompt_szene_2": "siehe Erkenntnis in GELERNT 50: neun Sekunden, vier Einstellungen, je ein kurzer Satz, Szene 1 als Videoreferenz",
+  "schnittplan": "fabrik/muse/dicht/k76.json",
+  "datei": "fabrik/fertig/970-k76-zwanzig-cent-2.mp4"
  }
 }
