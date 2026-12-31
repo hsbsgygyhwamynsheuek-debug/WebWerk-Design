@@ -405,3 +405,20 @@ Richard hat die 16 Credits ausdruecklich freigegeben. Ergebnis: 14 s, 123 Woerte
    auf dem richtigen Bild. Darum bei jeder Szene pruefen: Passt das Gesicht zum Satz?
 4. Dunkle Szenen mit "gamma" 1.25 aufhellen, am Handy sieht man sonst nichts.
 5. Vor dem Erzeugen den Prompt Wort fuer Wort mit dem vergleichen, was Richard freigegeben hat (im Preis-Test hiess der Onkel noch anders).
+
+## 52. Kurs "KI-Serie in 48 Stunden" und der haessliche Milliardaer (beide von Richard am 31.12. geschickt)
+Richard postet nur noch auf TikTok und Instagram, YouTube ist gestrichen. Der Ablauf des Kurses, geprueft an seinen eigenen Zahlen:
+1. Muster aus den meistgesehenen Serien ziehen, nur den Aufbau uebernehmen, eigene Geschichte. Passend zur Jahreszeit.
+2. Erst Figurenboegen, dann Referenzbilder im selben Raum, dann EIN Clip von 30 s. Feste Plaetze, feste Blickrichtungen, pro Nahaufnahme spricht
+   nur die Person im Bild. Das verhindert die meisten Fehler.
+3. Schnitt genau VOR der Aufloesung. Der letzte Satz stellt die Frage, die Antwort kommt in Teil 2.
+4. Unter jedem Video steht, wo es weitergeht, und dort geht es auch wirklich weiter. Kein Hinweis auf etwas, das es noch nicht gibt.
+5. Weitere Teile erst, wenn Teil 1 laeuft. Spart Credits.
+Zahlen des Kurses: Teil 1 rund 83.000 Aufrufe, fast alles ueber Instagram, TikTok schwach. 99 Euro vor Gebuehren bei rund 50 Euro Kosten.
+Ein einzelner Fall mit Glueck dabei, das sagt der Kursleiter selbst. Kein Versprechen.
+Der haessliche Milliardaer (258.281 Likes): Alle sehen die Wahrheit, nur er nicht. Jede Szene ein neuer Hinweis, den er falsch versteht. Schnitt vor
+dem Spiegel. Figur, Ablauf und Saetze nicht nachbauen. Eigene Fassung: ein reicher Kiwi, der sich fuer den Schoensten haelt, 3 mal 8 s.
+Unsere Serie dazu: "Zimmer 7", fertig ausgearbeitet in `posten/SERIE.md`.
+Instagram: eigener Account nur fuer die Geschichten mit Menschen (k71 bis k78), keine Gemuese-Gags. Unter 16 ist ein Konto dort von Anfang an
+privat, oeffentlich nur mit Erlaubnis der Eltern. Ohne das sieht kein Fremder ein Reel.
+Muse Image 2.0 kostet 0,25 Credits je Bild (abgefragt am 31.12.).
