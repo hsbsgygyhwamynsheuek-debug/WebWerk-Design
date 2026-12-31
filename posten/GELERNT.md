@@ -422,3 +422,7 @@ Unsere Serie dazu: "Zimmer 7", fertig ausgearbeitet in `posten/SERIE.md`.
 Instagram: eigener Account nur fuer die Geschichten mit Menschen (k71 bis k78), keine Gemuese-Gags. Unter 16 ist ein Konto dort von Anfang an
 privat, oeffentlich nur mit Erlaubnis der Eltern. Ohne das sieht kein Fremder ein Reel.
 Muse Image 2.0 kostet 0,25 Credits je Bild (abgefragt am 31.12.).
+Figurenboegen fuer Zimmer 7 gelangen beim ersten Versuch (3 Bilder, 0,75 Credits). Der Prompt steht in `posten/SERIE.md`.
+Cliffhanger-Test ohne Credits: "Zwanzig Cent" laeuft auf Instagram als Teil 1 (12 s, Schnitt vor dem Schluessel) und Teil 2 (10,5 s).
+Vergleichen, ob Teil 1 dort mehr Aufrufe und Kommentare bringt als die ganzen Geschichten danach.
+Die Posting-Zentrale fasst hoechstens 256 MiB. Ist sie voll, zuerst laengst gepostete Videos herausnehmen (Kopien liegen in `fabrik/fertig/`).
