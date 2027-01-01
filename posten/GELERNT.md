@@ -438,3 +438,43 @@ Er laedt die Datei aus der Zentrale hoch, also ist die Zentrale der Master, nich
 3. Ehrlich bleiben: Das ist eine Politur, kein besseres Video. Die Weichheit steckt in der Quelle -
    laut `fabrik/muse/LIESMICH.md` werden die Muse-Clips nach dem Erzeugen erst lokal auf 1080x1920 hochskaliert.
    Wirklich schaerfer wird es nur durch Erzeugen in hoeherer Qualitaet, und das kostet Credits.
+
+## 54. Alle 19 Videos vom 1.1.2027 angesehen: Teilen ist der Hebel
+Was es wirklich war: 12 Teile eines einzigen YouTube-Tutorials (8270 bis 8281) und das PDF dazu (8300), dreimal derselbe
+haessliche Milliardaer (8193, 8194, 8195), der Restaurant-Clip (8211), "Vier Babys" mit Riton (7656) und neu: "Alles muss kuerzer" (7654).
+Also vier verschiedene virale Videos. Drei davon standen schon in 18, 49 und 52. Gelesen ueber Bilder und Untertitel, nicht ueber den Ton.
+
+Je 100 Likes (Zahlen aus den Aufnahmen):
+| Video | Likes | geteilt | gespeichert | Kommentare |
+|---|---|---|---|---|
+| Vier Babys (bekannte Person + Trend-Song) | 115.003 | 20,4 | 7,3 | 0,7 |
+| Restaurant (wer verurteilt, liegt falsch) | 160.268 | 11,4 | 10,5 | 0,5 |
+| Haesslicher Milliardaer (alle wissen es, nur er nicht) | 258.281 | 5,0 | 7,2 | 0,4 |
+| Alles muss kuerzer | nicht sichtbar | - | - | - |
+Richards Beobachtung passt dazu: Das Video mit bekannter Person und Trend-Song wird am haeufigsten weitergeschickt. Aber nur drei Videos, kein Beweis.
+Instagram nennt Wiedergabezeit, Likes und Weiterschicken als wichtigste Signale, Weiterschicken vor allem fuer Leute, die uns noch nicht folgen.
+
+Das gemeinsame Muster:
+1. Bild 1 zeigt den Widerspruch schon ohne Ton: haesslicher Mann zwischen schoenen Frauen, drei Zauberbabys und ein normales.
+2. Eine einzige Regel traegt das ganze Video und wird jedes Mal schlimmer (Rasen, Hecke, Papas Bart: "Alles muss kuerzer").
+3. Der Zuschauer weiss mehr als die Figur. Man wartet darauf, dass sie es merkt.
+4. Der Anfangssatz kommt am Ende zurueck ("Ich hab zu lange am PC gesessen") oder das Video springt auf Bild 1.
+5. Jeder kennt so jemanden. Vor dem Erzeugen fragen: Wem schickt man das, und mit welchem Satz? Keine Antwort = nicht erzeugen.
+Korrektur zu 50: "Alles muss kuerzer" hat nur rund 90 Woerter je Minute, aber rund alle 1,8 s ein neues Bild. Stille schadet nicht, wenn darin
+etwas Lustiges passiert. Schlecht ist nur Stille ohne Handlung.
+
+Bekannte Personen (Ronaldo, Weidel, Riton, GothamChess): bleibt bei 18 bis 20, nicht nachbauen.
+- Auch KI-Bilder fallen unter das Recht am eigenen Bild (Paragraph 22 KUG), die Stimme ist ebenfalls geschuetzt. Satire ist immer eine Abwaegung
+  im Einzelfall. TikTok testet ausserdem eine Erkennung, mit der Prominente KI-Videos von sich finden und melden.
+- Was wir stattdessen vom Trend nehmen: (a) den TYP statt der Person: erfundener Fussballstar, erfundener Schach-Streamer, ohne Gesicht, Namen,
+  Stimme, Trikot oder Spruch des Echten; (b) den Trend-Sound, direkt in der TikTok-App dazugelegt; (c) das Thema, ueber das gerade alle reden.
+- In 7656 zieht der Song mit: Im Suchfeld steht die Liedzeile. Trend immer am Posting-Tag in der App pruefen, hier ist das nicht moeglich.
+Nicht uebernehmen aus 7654: Drogenwitz am Anfang und Alkohol.
+
+Tutorial, was neu oder genauer ist als in 52:
+- Referenzbilder: 1 Totale, je Figur 1 Nahaufnahme mit klarer Blickrichtung, wichtiger Gegenstand einzeln. Jeder Shot nennt sein Bild.
+- Prompt-Reihenfolge: STYLE, ROOM AND POSITIONS, CHARACTERS, STRICT EYELINES, SHOTS mit Sekunden, AUDIO.
+  In k79 (runde13) sind feste Plaetze und Blickrichtungen seit dem 1.1. eingetragen.
+- Neuer Account wird erst "aufgewaermt": mehrmals aehnliche Serien ansehen und liken.
+- Seine Zahlen: Teil 1 83.238 Aufrufe, 32,7 % uebersprungen, 42 neue Follower. Viele Aufrufe bringen also wenig Follower.
+- Vorsicht: Das Video ist als Werbung fuer Higgsfield gekennzeichnet. "30 s unter 1 Euro" ist seine Angabe, bei uns sind es 30 Credits.
