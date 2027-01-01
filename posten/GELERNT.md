@@ -426,3 +426,15 @@ Figurenboegen fuer Zimmer 7 gelangen beim ersten Versuch (3 Bilder, 0,75 Credits
 Cliffhanger-Test ohne Credits: "Zwanzig Cent" laeuft auf Instagram als Teil 1 (12 s, Schnitt vor dem Schluessel) und Teil 2 (10,5 s).
 Vergleichen, ob Teil 1 dort mehr Aufrufe und Kommentare bringt als die ganzen Geschichten danach.
 Die Posting-Zentrale fasst hoechstens 256 MiB. Ist sie voll, zuerst laengst gepostete Videos herausnehmen (Kopien liegen in `fabrik/fertig/`).
+
+## 53. Die Zentrale darf nie eine verkleinerte Fassung zeigen (1.1.2027)
+Beim Neubau der Posting-Zentrale wurden die Videos auf 720x1280 und 1,0 Mbit/s verkleinert, damit die Seite klein bleibt.
+Die Originale haben 1080x1920 und 4,8 Mbit/s. Richard hat sofort gesagt, das seien "billige Videos" - und hatte recht.
+Er laedt die Datei aus der Zentrale hoch, also ist die Zentrale der Master, nicht eine Vorschau.
+1. In der Zentrale liegt immer die volle Aufloesung. Passt alles zusammen nicht in einen Upload (Grenze 64 MiB),
+   wird in zwei Schritten hochgeladen - die nicht genannten Dateien bleiben erhalten.
+2. Gratis-Politur: `fabrik/muse/politur.sh` (unsharp 5:5:0.8, eq contrast 1.06, saturation 1.10, crf 21).
+   Am Gesicht sichtbar: Schnurrbart, Lippenkante, Mantelnaht. Mehr Schaerfe wird kriselig.
+3. Ehrlich bleiben: Das ist eine Politur, kein besseres Video. Die Weichheit steckt in der Quelle -
+   laut `fabrik/muse/LIESMICH.md` werden die Muse-Clips nach dem Erzeugen erst lokal auf 1080x1920 hochskaliert.
+   Wirklich schaerfer wird es nur durch Erzeugen in hoeherer Qualitaet, und das kostet Credits.
