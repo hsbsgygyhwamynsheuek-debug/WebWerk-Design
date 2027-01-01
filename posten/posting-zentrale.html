@@ -27,6 +27,15 @@
   header{margin-bottom:48px}
   h1{font-size:28px; line-height:1.15; margin:0 0 8px; letter-spacing:-.01em}
   .datum{color:var(--still); margin:0}
+  .vorrat{
+    display:flex; align-items:center; gap:8px; flex-wrap:wrap;
+    margin-top:16px; padding:12px 16px; border-radius:12px;
+    background:var(--karte); border:1px solid var(--linie);
+    font-size:16px;
+  }
+  .vorrat b{font-variant-numeric:tabular-nums}
+  .vorrat.knapp{border-color:var(--akzent); border-left:4px solid var(--akzent)}
+  .vorrat .klein{color:var(--still); font-size:14px}
   .merke{
     margin-top:24px; padding:16px; border-radius:12px;
     background:var(--karte); border:1px solid var(--linie);
@@ -114,6 +123,7 @@
 <header>
   <h1>Posting-Zentrale</h1>
   <p class="datum" id="heute-datum">&nbsp;</p>
+  <div class="vorrat" id="vorrat"><span>&nbsp;</span></div>
   <div class="merke">
     <p><strong>Bei jedem Video:</strong> Weitere Optionen → „KI-generierte Inhalte" einschalten.
     Immer die Datei von hier hochladen, nie einen Download mit Wasserzeichen.</p>
@@ -262,8 +272,25 @@ function zeichne(){
   document.querySelectorAll("input[type=checkbox]").forEach(c => {
     c.addEventListener("change", () => {
       c.closest(".karte").classList.toggle("erledigt", c.checked);
+      vorrat();
     });
   });
+  vorrat();
+}
+
+function vorrat(){
+  const offen = VIDEOS.filter(v => {
+    const h = document.getElementById("ok-"+v.id);
+    return !(h && h.checked);
+  }).length;
+  const el = document.getElementById("vorrat");
+  const knapp = offen < 5;
+  el.classList.toggle("knapp", knapp);
+  el.innerHTML = knapp
+    ? `<span><b>Vorrat: ${offen} von 5</b></span>
+       <span class="klein">Es fehlen ${5-offen}. Sag mir Bescheid, dann fülle ich nach.</span>`
+    : `<span><b>Vorrat: ${offen} Videos bereit</b></span>
+       <span class="klein">Mindestens 5 sind das Ziel.</span>`;
 }
 zeichne();
 </script>
