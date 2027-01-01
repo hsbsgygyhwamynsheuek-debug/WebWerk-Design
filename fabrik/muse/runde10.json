@@ -1,6 +1,7 @@
 {
  "_hinweis": "Fortsetzung von k71, auf Wunsch aus den Kommentaren. FERTIG am 30.12.: Szene 1 (9 Credits, 27.12.) und Szene 2 (9 Credits, 30.12., Richards Ja). Statt zwei weiterer Szenen eine dichte mit vier Einstellungen.",
  "k76-zwanzig-cent-2": {
+  "titel": "Zwanzig Cent, Teil 2",
   "hook": "Sie hatte nur 20 Cent",
   "frage": "Hättest du ihm geholfen?",
   "jobs": [
@@ -14,6 +15,8 @@
   "schleife": "Sein weinendes Gesicht springt auf sein wuetendes 'Du hast kein Geld!' - wirkt wie seine Erinnerung",
   "prompt_szene_2": "siehe Erkenntnis in GELERNT 50: neun Sekunden, vier Einstellungen, je ein kurzer Satz, Szene 1 als Videoreferenz",
   "schnittplan": "fabrik/muse/dicht/k76.json",
-  "datei": "fabrik/fertig/970-k76-zwanzig-cent-2.mp4"
+  "datei": "fabrik/fertig/970-k76-zwanzig-cent-2.mp4",
+  "wann": "Freitag, 1.1.2027, 18:30 Uhr (TikTok, allein an diesem Abend)",
+  "tiktok": "Er hat das Mädchen mit zwanzig Cent ausgelacht. Am selben Abend stand er selbst ohne Geld in der Tür. ❄️ Hättest du ihm geholfen? 👇 #geschichte #karma #bäckerei #kurzgeschichte #kianimation"
  }
 }

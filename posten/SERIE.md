@@ -196,3 +196,18 @@ Ohne ganze Folge gibt es nichts zu verkaufen, und niemand soll fuer etwas zahlen
 Vorher mit den Eltern klaeren: Patreon verlangt unter 18 ihre Erlaubnis. Auf wessen Namen das Auszahlungskonto laeuft, steht nicht klar in
 der Hilfe, also dort nachfragen. Wer regelmaessig verkauft, betreibt ein Gewerbe; unter 18 braucht das die Eltern und eine Genehmigung
 des Familiengerichts (Paragraph 112 BGB). Dazu Impressum und Steuer. Erste Anlaufstelle: die IHK Ostthueringen.
+
+## Cliffhanger-Test auf Instagram: Texte (1.1.2027 geschrieben)
+
+Beide Dateien sind fertig geschnitten und liegen in `fabrik/fertig/`. Gepostet wird erst,
+wenn der Instagram-Account steht – den legt Richard mit seinen Eltern an. Bis dahin liegen
+die Texte hier bereit. Bei beiden: KI-Kennzeichnung einschalten, hoechstens fuenf Hashtags.
+
+| Wann | Datei | Beschreibung (kopieren) |
+|---|---|---|
+| Sa 2.1.2027 | `970-k71-zwanzig-cent-teil1.mp4` (12 s) | Er hatte nur zwanzig Cent. Sie gab ihm trotzdem das letzte Brötchen – „zahl, wenn du groß bist". 🥹 Was schenkt er ihr? 👇 #geschichte #kurzgeschichte #bäckerei #herz #kianimation |
+| So 3.1.2027 | `970-k71-zwanzig-cent-teil2.mp4` (10,5 s) | Fünfzehn Jahre später steht er wieder in ihrer Bäckerei. Diesmal hat er etwas dabei. 🥹🔑 Wem würdest du so danken? 👇 #geschichte #kurzgeschichte #bäckerei #danke #kianimation |
+
+Die Zeile „Teil 2 kommt morgen" steht bewusst nicht im Text von Teil 1: Sie kommt erst dazu,
+wenn Teil 2 wirklich hochgeladen ist (GELERNT 52, Punkt 4). Frei erfunden – nie als wahre
+Geschichte bezeichnen (GELERNT 44).
