@@ -201,3 +201,20 @@ nicht passen.
 Generiert wird ueber den Higgsfield-Connector (claude.ai). Die CLI `@higgsfield/cli`
 laesst sich in der Cloud-Sitzung nicht anmelden (Login braucht localhost-Rueckruf).
 Jede Generierung kostet Credits - vorher Kosten schaetzen und Richard fragen.
+
+## Vorrat und Credit-Reserve (Richard, 01.01.2027)
+
+Zwei feste Zahlen, die in jeder Planung eingehalten werden:
+
+1. **Immer mindestens fuenf fertige Videos im Vorrat.** In der Posting-Zentrale
+   muessen jederzeit fuenf Videos liegen, die Richard sofort posten kann. Faellt
+   der Vorrat darunter, ist das Nachfuellen die wichtigste Aufgabe - vor jeder
+   anderen Arbeit, und es wird ihm gesagt.
+2. **25 Credits bleiben unangetastet.** Das ist Richards Reserve fuer fuenf
+   eigene Videos, die er selbst in Higgsfield macht. Bei jeder Kostenrechnung
+   werden sie abgezogen, bevor etwas geplant wird. Sie werden nie verbraucht,
+   auch nicht fuer einen wichtigen Clip, ausser Richard sagt es ausdruecklich.
+
+Der Vorrat wird nicht mit schwachen Videos aufgefuellt, nur damit die Zahl
+stimmt. Ein taeglich schwaches Video schadet dem Konto mehr, als eine Luecke
+kostet. Reicht es nicht fuer fuenf gute, wird das gesagt, nicht kaschiert.
