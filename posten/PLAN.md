@@ -1,6 +1,7 @@
 # TikTok-Postingplan
 
-**Der aktuelle Plan mit Videos und Texten steht in der Posting-Zentrale:** https://claude.ai/artifact/P2EsD9a5cPnuqdJ3YyySYj
+**Der aktuelle Plan mit Videos und Texten steht in der Posting-Zentrale:** https://claude.ai/artifact/A6iqz6U2BxMy23SCgsJznZ
+(neu gebaut am 1.1.2027, Quelle liegt als `posten/posting-zentrale.html` im Repo. Die alte Zentrale war voll: https://claude.ai/artifact/P2EsD9a5cPnuqdJ3YyySYj)
 Diese Datei hier ist nur das Archiv.
 
 Regel: 2–3 Videos pro Tag, 16–21 Uhr. Teil 2 frühestens am nächsten Tag.
