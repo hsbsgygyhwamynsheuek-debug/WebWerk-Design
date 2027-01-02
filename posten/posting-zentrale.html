@@ -4,138 +4,71 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Posting-Zentrale</title>
-<meta name="claude:search" content="Posting-Zentrale für kurze Videos: zeigt Tag für Tag, welches fertige Video um welche Uhrzeit auf TikTok hochgeladen wird, dazu eine Liste für Instagram und fertige Drehbücher für die nächsten Videos. Video ansehen und speichern, Beschreibung kopieren, als gepostet abhaken, Aufrufe eintragen. Ein Redaktionsplan oder Content-Kalender.">
+<meta name="claude:search" content="Posting-Zentrale für kurze Videos auf einer einzigen Seite: Tag für Tag steht da, welches Video um welche Uhrzeit auf TikTok und Instagram gepostet wird. Video ansehen und speichern, TikTok-Text oder Instagram-Text kopieren, als gepostet abhaken. Ein Redaktionsplan oder Content-Kalender.">
 <style>
   :root{
     color-scheme:light dark;
     --bg:light-dark(#faf9f6,#111113); --karte:light-dark(#ffffff,#1b1b1f);
-    --linie:light-dark(#e3e1da,#2e2e34); --text:light-dark(#1a1a1b,#f2f2f0);
-    --still:light-dark(#5f5f66,#a0a0a8); --akzent:#ffd23f; --akzent-text:#1a1a14;
+    --linie:light-dark(#dcdad2,#34343b); --text:light-dark(#1a1a1b,#f2f2f0);
+    --still:light-dark(#5f5f66,#a8a8b0);
+    --tiktok:light-dark(#1a1a1b,#f2f2f0); --tiktok-text:light-dark(#ffffff,#1a1a1b);
+    --insta:#c1287a;
   }
   :root[data-theme=light]{color-scheme:light}
   :root[data-theme=dark]{color-scheme:dark}
   *{box-sizing:border-box}
   body{
     margin:0; background:var(--bg); color:var(--text);
-    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
-    font-size:16px; line-height:1.55;
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
     -webkit-text-size-adjust:100%;
   }
-  .huelle{max-width:44rem; margin:0 auto; padding:24px 16px 96px}
-  @media (min-width:700px){ .huelle{padding:48px 32px 96px} }
+  .huelle{max-width:64rem; margin:0 auto; padding:24px 16px 64px}
+  @media (min-width:700px){ .huelle{padding:48px 32px 64px} }
 
-  header{margin-bottom:48px}
-  h1{font-size:28px; line-height:1.15; margin:0 0 8px; letter-spacing:-.01em}
-  .datum{color:var(--still); margin:0}
-  .vorrat{
-    display:flex; align-items:center; gap:8px; flex-wrap:wrap;
-    margin-top:16px; padding:12px 16px; border-radius:12px;
-    background:var(--karte); border:1px solid var(--linie);
-    font-size:16px;
-  }
-  .vorrat b{font-variant-numeric:tabular-nums}
-  .vorrat.knapp{border-color:var(--akzent); border-left:4px solid var(--akzent)}
-  .vorrat .klein{color:var(--still); font-size:14px}
-  .merke{
-    margin-top:24px; padding:16px; border-radius:12px;
-    background:var(--karte); border:1px solid var(--linie);
-    border-left:4px solid var(--akzent);
-  }
-  .merke p{margin:0 0 8px; font-size:16px}
-  .merke p:last-child{margin:0}
-  .merke strong{color:var(--text)}
+  h1{font-size:28px; line-height:1.15; margin:0 0 16px}
+  h2{font-size:20px; line-height:1.2; margin:0 0 16px}
+  h3{font-size:20px; line-height:1.2; margin:0}
+  header ol{margin:0; padding-left:24px; max-width:60ch}
+  header li{margin-bottom:4px}
 
-  h2{font-size:20px; line-height:1.2; margin:32px 0 16px}
+  /* Ein Tag = ein Abschnitt. Was nicht im Bild ist, wird erst beim Scrollen aufgebaut. */
+  .tag{margin-top:48px; content-visibility:auto; contain-intrinsic-size:auto 1600px}
+  .reihe{display:grid; gap:16px; align-items:start; grid-template-columns:repeat(auto-fill,minmax(min(100%,288px),1fr))}
 
-  .karte{
-    background:var(--karte); border:1px solid var(--linie);
-    border-radius:16px; padding:16px; margin-bottom:16px;
-  }
-  @media (min-width:700px){ .karte{padding:24px} }
-  .karte.jetzt{border-color:var(--akzent)}
-  .karte.erledigt{opacity:.55}
-  article{scroll-margin-top:16px}
+  .karte{background:var(--karte); border:1px solid var(--linie); border-radius:16px; padding:16px}
+  .uhr{font-size:28px; line-height:1.15; font-weight:700; font-variant-numeric:tabular-nums; margin:0 0 4px}
+  .wo{margin:4px 0 0; color:var(--still)}
+  .hinweis{margin:12px 0 0; padding-left:12px; border-left:4px solid var(--insta)}
+  video{display:block; width:100%; height:400px; object-fit:contain; background:#000; border-radius:12px; margin:16px 0}
 
-  .kopf{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px}
-  .marke{
-    font-size:14px; font-weight:600; padding:4px 12px; border-radius:999px;
-    background:var(--linie); color:var(--text);
+  button,.offen{
+    display:flex; align-items:center; justify-content:center; width:100%; min-height:48px;
+    font:inherit; font-weight:600; text-decoration:none; cursor:pointer;
+    border:1px solid transparent; border-radius:12px; padding:8px 16px; margin-bottom:8px;
   }
-  .marke.heute{background:var(--akzent); color:var(--akzent-text)}
-  .zeit{font-size:14px; color:var(--still); font-variant-numeric:tabular-nums}
-
-  .inhalt{display:flex; flex-direction:column; gap:16px}
-  @media (min-width:560px){ .inhalt{flex-direction:row; align-items:flex-start} }
-  video{
-    width:100%; max-width:180px; aspect-ratio:9/16; object-fit:cover;
-    border-radius:12px; background:#000; display:block; border:1px solid var(--linie);
-  }
-  .rechts{flex:1; min-width:0}
-  h3{font-size:20px; line-height:1.2; margin:0 0 8px}
-  .unter{margin:0 0 16px; color:var(--still); font-size:14px}
-
-  .text{
-    background:var(--bg); border:1px solid var(--linie); border-radius:12px;
-    padding:12px; margin:0 0 12px; font-size:16px; white-space:pre-wrap;
-    word-break:break-word;
-  }
-  button{
-    font:inherit; font-weight:600; cursor:pointer;
-    background:var(--akzent); color:var(--akzent-text);
-    border:1px solid transparent; border-radius:10px;
-    padding:12px 20px; min-height:44px;
-  }
-  button:hover{filter:brightness(1.08)}
   button:active{transform:translateY(1px)}
-  button:focus-visible{outline:3px solid var(--text); outline-offset:2px}
+  button:disabled{cursor:progress}
+  .speichern,.offen{background:transparent; color:var(--text); border-color:var(--still)}
+  .tiktok{background:var(--tiktok); color:var(--tiktok-text)}
+  .instagram{background:var(--insta); color:#fff}
+  @media (hover:hover){ button:hover,.offen:hover{opacity:.85} }
+  :focus-visible{outline:3px solid var(--text); outline-offset:2px}
 
-  .fuss{
-    display:flex; flex-wrap:wrap; gap:16px; align-items:center;
-    margin-top:16px; padding-top:16px; border-top:1px solid var(--linie);
-  }
-  label.hak{display:flex; align-items:center; gap:8px; min-height:44px; cursor:pointer}
-  input[type=checkbox]{width:24px; height:24px; accent-color:var(--akzent); cursor:pointer}
-  .auf{display:flex; align-items:center; gap:8px; font-size:14px; color:var(--still)}
-  input[type=number]{
-    font:inherit; width:7rem; min-height:44px; padding:8px 12px;
-    background:var(--bg); color:var(--text);
-    border:1px solid var(--linie); border-radius:10px;
-    font-variant-numeric:tabular-nums;
-  }
-  input:focus-visible{outline:3px solid var(--akzent); outline-offset:1px}
+  .kopiert{margin:8px 0 12px; padding:12px; background:var(--bg); border-radius:12px; white-space:pre-wrap; overflow-wrap:anywhere; -webkit-user-select:all; user-select:all}
+  .hak{display:inline-flex; align-items:center; gap:12px; min-height:48px; padding-right:16px; font-weight:600; cursor:pointer}
+  .hak input{width:24px; height:24px; margin:0; accent-color:var(--insta); cursor:inherit}
+  .hak:has(:disabled){color:var(--still); cursor:default}
 
-  .hinweis{
-    background:var(--karte); border:1px solid var(--linie);
-    border-left:4px solid var(--still);
-    border-radius:12px; padding:16px; margin-bottom:16px;
-  }
-  .hinweis p{margin:0 0 8px}
-  .hinweis p:last-child{margin:0}
-  .hinweis strong{color:var(--text)}
-  footer{margin-top:48px; color:var(--still); font-size:14px}
-  footer p{margin:0 0 8px}
+  /* Gepostet: nur noch eine schmale Zeile */
+  .fertig{display:flex; flex-wrap:wrap; align-items:center; gap:0 16px; padding:8px 16px}
+  .fertig .kopf{flex:1 1 160px}
+  .fertig .uhr{font-size:16px; font-weight:400; color:var(--still); margin:0}
+  .fertig h3{font-size:16px}
+  .fertig .hak{padding-right:0}
+  .fertig .wo,.fertig .hinweis,.fertig .mitte{display:none}
 
-  nav{display:flex; gap:8px; margin:24px 0 0}
-  nav button{flex:1; padding:12px 8px; background:var(--karte); color:var(--text); border-color:var(--linie)}
-  nav button[aria-pressed=true]{background:var(--akzent); color:var(--akzent-text); border-color:var(--akzent)}
-  .film{position:relative; flex:none; width:100%; max-width:180px; aspect-ratio:9/16; padding:0; border:0;
-    border-radius:12px; overflow:hidden; background:#000}
-  .film img{width:100%; height:100%; object-fit:cover; display:block}
-  .film span{position:absolute; left:50%; bottom:12px; transform:translateX(-50%); white-space:nowrap;
-    background:#000c; color:#fff; font-size:14px; padding:4px 12px; border-radius:999px}
-  .knoepfe{display:flex; flex-wrap:wrap; gap:8px}
-  .zweit,a.zweit{background:transparent; color:var(--text); border:1px solid var(--linie)}
-  a.zweit{display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:10px;
-    text-decoration:none; font-weight:600}
-  a.zweit:focus-visible{outline:3px solid var(--akzent); outline-offset:2px}
-  body:not(.sichern) [data-tu=sichern]{display:none}
-  .fuer{margin:0 0 4px; font-size:14px; font-weight:600}
-  .profil{display:flex; flex-wrap:wrap; gap:16px; margin-bottom:16px; align-items:center}
-  .profil img{width:120px; height:120px; border-radius:50%; display:block; flex:none}
-  .profil div{flex:1; min-width:12rem}
-  ol{padding-left:24px; margin:0 0 16px} li{margin-bottom:4px}
-  details{margin-top:32px} summary{cursor:pointer; min-height:44px; font-weight:600}
-  #meldung{position:sticky; top:8px; z-index:2}
+  #meldung{position:sticky; top:8px; z-index:2; margin:16px 0 0; padding:12px 16px; background:var(--text); color:var(--bg); border-radius:12px}
+  footer{margin-top:48px; color:var(--still)}
   [hidden]{display:none!important}
 </style>
 </head>
@@ -144,240 +77,152 @@
 
 <header>
   <h1>Posting-Zentrale</h1>
-  <p class="datum" id="heute-datum">&nbsp;</p>
-  <div class="vorrat" id="vorrat"><span>Wird geladen …</span></div>
-  <div class="merke">
-    <p id="merke-ki"></p>
-    <p>Die Hashtags stehen schon im Text, höchstens fünf und passend zur App. Du musst nichts dazuschreiben.</p>
-  </div>
-  <nav aria-label="Bereiche">
-    <button type="button" data-tab="tiktok">TikTok</button>
-    <button type="button" data-tab="instagram">Instagram</button>
-    <button type="button" data-tab="ideen">Drehbücher</button>
-  </nav>
+  <ol>
+    <li>Video speichern.</li>
+    <li>Text für die App kopieren und dort einfügen.</li>
+    <li>In der App „KI-generiert“ einschalten. Bei TikTok steht das unter „Weitere Optionen“.</li>
+    <li>Zur Uhrzeit posten und hier abhaken.</li>
+  </ol>
 </header>
 
-<p class="hinweis" id="meldung" role="status" hidden></p>
+<p id="meldung" role="status" hidden></p>
+<main id="plan"><p>Lädt …</p></main>
 
-<main>
-  <section id="tab-tiktok"></section>
-  <section id="tab-instagram" hidden>
-    <div class="hinweis">
-      <p><strong>Wartet auf den Account.</strong> Lege ihn mit deinen Eltern an. Unter 16 ist er sonst privat und kein Fremder sieht die Reels.</p>
-      <p>Dann der Reihe nach posten, eins pro Tag um 18:30 Uhr.</p>
-    </div>
-    <article class="karte" data-profil="1">
-      <h3>Dein Profil</h3>
-      <div class="profil">
-        <img src="profilbild.jpg" width="120" height="120" alt="Profilbild: ein Junge mit grüner Strickmütze schaut fragend nach oben">
-        <div>
-          <p class="unter">Passt auch für TikTok, dann erkennt man dich auf beiden.</p>
-          <div class="knoepfe">
-            <button type="button" data-tu="sichern">Bild speichern</button>
-            <a class="zweit" href="profilbild.jpg">Bild öffnen</a>
-          </div>
-        </div>
-      </div>
-      <p class="fuer">Name</p>
-      <p class="text" id="profil-name">Kurz vor Schluss | Geschichten</p>
-      <div class="knoepfe"><button type="button" class="zweit" data-tu="profil-name">Name kopieren</button></div>
-      <p class="fuer" style="margin-top:16px">Bio</p>
-      <p class="text" id="profil-bio">Kurze Geschichten. Das Beste kommt kurz vor Schluss. 🥹
-Mit KI animiert, frei erfunden.
-Wie hättest du entschieden?</p>
-      <div class="knoepfe"><button type="button" class="zweit" data-tu="profil-bio">Bio kopieren</button></div>
-    </article>
-    <div id="reels"></div>
-  </section>
-  <section id="tab-ideen" hidden>
-    <div class="hinweis">
-      <p><strong>Noch nicht gedreht.</strong> Jedes Video kostet rund 30 Credits. Dazu bleiben immer 25 als Reserve.</p>
-    </div>
-    <div id="ideen"></div>
-  </section>
-</main>
-
-<footer>
-  <p>Alle Videos sind mit KI erzeugt, alle Figuren sind erfunden.</p>
-</footer>
+<footer>Alle Videos sind mit KI erzeugt, alle Figuren sind erfunden.</footer>
 </div>
 
 <script>
 {
-const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let videos = [], ideen = [], bilder = {}, db = null, dl = null;
-const stand = {};            // id -> {posted, views} aus der Datenbank
+let videos = [], bilder = {}, db = null, dl = null;
+const stand = {};                 // id -> {posted, ...} aus der Datenbank
 let schlange = Promise.resolve(); // immer nur ein Speichervorgang gleichzeitig
-let bereit = false;          // erst abhaken lassen, wenn der gespeicherte Stand da ist
+let bereit = false;               // erst abhaken lassen, wenn der gespeicherte Stand da ist
+let gezeichnetAm = "";
 
 const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 function tagName(t){
   const [j,m,d] = t.split("-").map(Number), dt = new Date(j,m-1,d), morgen = new Date();
   morgen.setDate(morgen.getDate()+1);
-  const lang = TAGE[dt.getDay()]+", "+d+"."+m+".";
-  return t === iso(new Date()) ? "Heute, "+d+"."+m+"." : t === iso(morgen) ? "Morgen, "+d+"."+m+"." : lang;
+  const lang = dt.toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
+  return t === iso(new Date()) ? "Heute, "+lang : t === iso(morgen) ? "Morgen, "+lang : lang;
 }
 function melde(t){ $("meldung").textContent = t; $("meldung").hidden = !t; }
 
-const APP = {tiktok:"TikTok", instagram:"Instagram"};
-// Dasselbe Video in der anderen App, falls es dort auch gepostet wird
-const partner = v => videos.find(x => x.datei === v.datei && x.gruppe !== v.gruppe);
-
-function karte(v){
-  const s = stand[v.id] || {}, app = APP[v.gruppe], p = partner(v);
-  const wann = app+", "+(v.zeit ? v.zeit+" Uhr" : "Reel "+v.reihe);
-  const wo = (v.art === "gag" ? "Kurzer Gag" : "Geschichte")+(p ? ", auch für "+APP[p.gruppe] : v.gruppe === "tiktok" ? ", nur für TikTok" : "");
-  return `<article class="karte${s.posted ? " erledigt" : ""}" data-id="${esc(v.id)}">
-    <div class="kopf"><span class="marke">${esc(wann)}</span>
-      <span class="zeit">${esc(wo)}</span></div>
-    <div class="inhalt">
-      <button type="button" class="film" data-tu="ansehen" aria-label="${esc(v.titel)} ansehen">
-        <img ${bilder[v.datei] ? `src="${esc(bilder[v.datei])}"` : ""} data-bild="${esc(v.datei)}" alt="" width="360" height="640"><span>Ansehen</span></button>
-      <div class="rechts">
-        <h3>${esc(v.titel)}</h3>
-        <p class="fuer">Text für ${app}</p>
-        <p class="text">${esc(v.text)}</p>
-        <div class="knoepfe">
-          <button type="button" data-tu="text">${app}-Text kopieren</button>
-          <button type="button" class="zweit" data-tu="sichern">Video speichern</button>
-          <a class="zweit" href="${esc(v.datei)}">Video öffnen</a>
-          ${p ? `<button type="button" class="zweit" data-tu="partner">Zum ${APP[p.gruppe]}-Text</button>` : ""}
-        </div>
-        <div class="fuss">
-          <label class="hak"><input type="checkbox" id="ok-${esc(v.id)}" data-feld="posted" ${s.posted ? "checked" : ""} ${bereit ? "" : "disabled"}> Auf ${app} gepostet</label>
-          <span class="auf"><label for="auf-${esc(v.id)}">Aufrufe nach 24 h</label>
-            <input type="number" id="auf-${esc(v.id)}" data-feld="views" min="0" inputmode="numeric" placeholder="–" value="${esc(s.views)}" ${bereit ? "" : "disabled"}></span>
-        </div>
-      </div>
-    </div></article>`;
+function karte(v, vorbei){
+  const [,m,d] = v.datum.split("-").map(Number);
+  return `<article class="karte" data-id="${esc(v.id)}">
+    <div class="kopf">
+      <p class="uhr">${vorbei ? d+"."+m+". um " : ""}${esc(v.zeit)} Uhr</p>
+      <h3>${esc(v.titel)}</h3>
+      <p class="wo">${v.tiktok ? "TikTok und Instagram" : "Nur Instagram"}</p>
+      ${v.hinweis ? `<p class="hinweis">${esc(v.hinweis)}</p>` : ""}
+    </div>
+    <div class="mitte">
+      <video controls playsinline preload="none" src="${esc(v.datei)}" ${bilder[v.datei] ? `poster="${esc(bilder[v.datei])}"` : ""} aria-label="${esc(v.titel)}"></video>
+      <button type="button" class="speichern" data-tu="speichern" ${dl ? "" : "hidden"}>Video speichern</button>
+      <a class="offen" href="${esc(v.datei)}" ${dl ? "hidden" : ""}>Video öffnen</a>
+      ${v.tiktok ? `<button type="button" class="tiktok" data-tu="tiktok">TikTok-Text kopieren</button>` : ""}
+      <button type="button" class="instagram" data-tu="instagram">Instagram-Text kopieren</button>
+      <p class="kopiert" hidden></p>
+    </div>
+    <label class="hak"><input type="checkbox" disabled> Gepostet</label>
+  </article>`;
 }
 
 function zeichne(){
-  $("heute-datum").textContent = TAGE[new Date().getDay()]+", "+new Date().toLocaleDateString("de-DE");
-  const heute = iso(new Date()), tt = videos.filter(v => v.gruppe === "tiktok");
-  const offen = tt.filter(v => !(stand[v.id]||{}).posted), fertig = tt.filter(v => (stand[v.id]||{}).posted);
-  const auf = !!document.querySelector("#tab-tiktok details[open]");
-  const tage = {};
-  offen.forEach(v => (tage[v.datum < heute ? "alt" : v.datum] ||= []).push(v));
-  const reihe = Object.keys(tage).sort((a,b) => a === "alt" ? -1 : b === "alt" ? 1 : a.localeCompare(b));
-  $("tab-tiktok").innerHTML = reihe.map(t =>
-      `<h2>${t === "alt" ? "Schon vorbei: gepostet? Dann abhaken" : esc(tagName(t))}</h2>` + tage[t].map(karte).join("")).join("")
-    + (fertig.length ? `<details${auf ? " open" : ""}><summary>Gepostet (${fertig.length})</summary>${fertig.map(karte).join("")}</details>` : "");
-  $("reels").innerHTML = videos.filter(v => v.gruppe === "instagram").map(karte).join("");
-  const g = offen.filter(v => v.art === "geschichte").length;
-  $("vorrat").classList.toggle("knapp", g < 5);
-  $("vorrat").innerHTML = `<span><b>${offen.length} Videos für TikTok bereit</b></span>
-    <span class="klein">${g} ${g === 1 ? "Geschichte" : "Geschichten"} und ${offen.length-g} kurze Gags.${g < 5 ? " Ziel sind 5 Geschichten, "+(5-g === 1 ? "es fehlt 1." : "es fehlen "+(5-g)+".") : ""}</span>`;
+  const heute = gezeichnetAm = iso(new Date()), tage = {}, alt = [];
+  videos.forEach(v => v.datum < heute ? alt.unshift(v) : (tage[v.datum] ||= []).push(v));
+  const block = (name, liste, vorbei) => `<section class="tag"><h2>${esc(name)}</h2><div class="reihe">${liste.map(v => karte(v, vorbei)).join("")}</div></section>`;
+  $("plan").innerHTML = Object.keys(tage).sort().map(t => block(tagName(t), tage[t])).join("")
+    + (alt.length ? block("Schon vorbei", alt, true) : "");
+  haken();
 }
-
-function zeichneIdeen(){
-  $("ideen").innerHTML = ideen.map(x => `<article class="karte" data-idee="${esc(x.id)}">
-    <h3>${esc(x.titel)}</h3>
-    <p class="unter">Oben im Bild: „${esc(x.hook)}“ · Am Ende: „${esc(x.frage)}“ · ${Number(x.credits)} Credits</p>
-    <ol>${x.saetze.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
-    <p class="unter"><strong>Schluss:</strong> ${esc(x.ende)}</p>
-    <div class="knoepfe">${x.prompts.map((_,i) => `<button type="button" data-tu="prompt" data-nr="${i}">Prompt${x.prompts.length > 1 ? " Teil "+(i+1) : ""} kopieren</button>`).join("")}
-      <button type="button" class="zweit" data-tu="ideentext">TikTok-Text kopieren</button>
-      <button type="button" class="zweit" data-tu="ideeninsta">Instagram-Text kopieren</button></div>
-  </article>`).join("");
+// Nur die Haken auffrischen, damit ein laufendes Video und ein kopierter Text stehen bleiben
+function haken(){
+  document.querySelectorAll("article").forEach(a => {
+    const ja = !!(stand[a.dataset.id]||{}).posted, k = a.querySelector("input");
+    a.classList.toggle("fertig", ja); k.checked = ja; k.disabled = !bereit;
+    if (ja) a.querySelector("video").pause();
+  });
 }
 
 async function kopiere(knopf, text){
-  const alt = knopf.dataset.alt ||= knopf.textContent;
-  try { await navigator.clipboard.writeText(text); knopf.textContent = "Kopiert ✓"; }
-  catch { knopf.textContent = "Bitte von Hand markieren"; }
-  setTimeout(() => { knopf.textContent = alt; }, 2000);
+  const name = knopf.dataset.name ||= knopf.textContent, feld = knopf.closest("article").querySelector(".kopiert");
+  feld.textContent = text; feld.hidden = false;
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; }
+  catch { // Ausweg, falls die Zwischenablage gesperrt ist
+    const t = Object.assign(document.createElement("textarea"), {value:text, readOnly:true});
+    t.style.cssText = "position:fixed;top:0;opacity:0"; document.body.append(t); t.select();
+    try { ok = document.execCommand("copy"); } catch {}
+    t.remove();
+  }
+  knopf.textContent = ok ? "Kopiert ✓" : "Text unten antippen und kopieren";
+  setTimeout(() => { knopf.textContent = name; }, 2500);
 }
 
-document.querySelector("main").addEventListener("click", async e => {
-  const k = e.target.closest("[data-tu]"); if (!k) return;
-  const tu = k.dataset.tu, a = k.closest("article");
-  if (a.dataset.idee){
-    const x = ideen.find(i => i.id === a.dataset.idee);
-    return kopiere(k, tu === "prompt" ? x.prompts[+k.dataset.nr] : tu === "ideeninsta" ? x.text_instagram : x.text);
-  }
-  if (a.dataset.profil) return tu === "sichern" ? sichere(k, "profilbild.jpg") : kopiere(k, $(tu).textContent);
-  const v = videos.find(x => x.id === a.dataset.id);
-  if (tu === "text") return kopiere(k, v.text);
-  if (tu === "ansehen"){
-    document.querySelectorAll("video").forEach(o => o.pause());
-    const f = document.createElement("video");
-    Object.assign(f, {src:v.datei, controls:true, playsInline:true, autoplay:true});
-    f.setAttribute("aria-label", v.titel);
-    k.replaceWith(f); f.focus(); return;
-  }
-  if (tu === "partner"){
-    const p = partner(v); location.hash = p.gruppe; tab(p.gruppe);
-    const ziel = document.querySelector(`article[data-id="${p.id}"]`);
-    const zu = ziel.closest("details"); if (zu) zu.open = true;
-    ziel.scrollIntoView({block:"start"}); return;
-  }
-  if (tu === "sichern") return sichere(k, v.datei);
-});
-
-async function sichere(k, datei){
-  const alt = k.dataset.alt ||= k.textContent, was = alt.split(" ")[0]; // "Video" oder "Bild"
-  k.disabled = true; k.textContent = "Lädt …";
+async function speichere(knopf, datei){
+  const name = knopf.dataset.name ||= knopf.textContent;
+  knopf.disabled = true; knopf.textContent = "Lädt …";
   try {
     const r = await fetch(datei); if (!r.ok) throw new Error(r.status);
-    await dl.save({filename:datei, data:await r.blob()}); k.textContent = "Gespeichert ✓";
-  } catch (err){ k.textContent = err && err.code === "declined" ? alt : `Nimm „${was} öffnen“`; }
-  k.disabled = false;
-}
-
-// Haken und Aufrufe dauerhaft speichern. Nur das geaenderte Feld, damit nichts ueberschrieben wird.
-document.querySelector("main").addEventListener("change", async e => {
-  const el = e.target, feld = el.dataset.feld; if (!feld || !db) return;
-  const id = el.closest("article").dataset.id, vorher = stand[id];
-  const wert = feld === "posted" ? el.checked : (el.value === "" ? null : Math.max(0, Math.round(+el.value)));
-  stand[id] = {...vorher, [feld]:wert};
-  if (feld === "posted") zeichne();
-  const daten = {...stand[id], geaendert:new Date().toISOString()};
-  try {
-    await (schlange = schlange.catch(() => {}).then(() => db.doc("status/"+id).set(daten)));
-    melde("");
-  } catch { if (vorher) stand[id] = vorher; else delete stand[id]; zeichne(); melde("Speichern hat nicht geklappt. Bitte gleich noch einmal versuchen."); }
-});
-
-function tab(name){
-  for (const t of ["tiktok","instagram","ideen"]){
-    $("tab-"+t).hidden = t !== name;
-    document.querySelector(`[data-tab=${t}]`).setAttribute("aria-pressed", t === name);
+    await dl.save({filename:datei, data:await r.blob()}); knopf.textContent = "Gespeichert ✓";
+  } catch (f){
+    knopf.textContent = name;
+    if (!f || f.code !== "declined") knopf.nextElementSibling.hidden = false; // „Video öffnen“ als Ausweg
   }
-  $("merke-ki").innerHTML = name === "instagram"
-    ? "<strong>Bei jedem Reel:</strong> Vor dem Teilen die KI-Kennzeichnung einschalten."
-    : "<strong>Bei jedem TikTok:</strong> Weitere Optionen → „KI-generierte Inhalte“ einschalten.";
+  knopf.disabled = false;
 }
-const ausLink = () => tab(["instagram","ideen"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "tiktok");
-document.querySelector("nav").addEventListener("click", e => {
-  const t = e.target.dataset.tab; if (t){ location.hash = t; tab(t); }
+
+$("plan").addEventListener("click", e => {
+  const k = e.target.closest("[data-tu]"); if (!k) return;
+  const v = videos.find(x => x.id === k.closest("article").dataset.id);
+  k.dataset.tu === "speichern" ? speichere(k, v.datei) : kopiere(k, v[k.dataset.tu]);
 });
-addEventListener("hashchange", ausLink); ausLink();
+// Startet ein Video, halten alle anderen an
+$("plan").addEventListener("play", e => {
+  document.querySelectorAll("video").forEach(o => { if (o !== e.target) o.pause(); });
+}, true);
+
+$("plan").addEventListener("change", async e => {
+  if (!db) return;
+  const a = e.target.closest("article"), id = a.dataset.id, vorher = stand[id];
+  stand[id] = {...vorher, posted:e.target.checked};
+  haken(); a.scrollIntoView({block:"nearest"});
+  const daten = {...stand[id], geaendert:new Date().toISOString()};
+  try { await (schlange = schlange.catch(() => {}).then(() => db.doc("status/"+id).set(daten))); melde(""); }
+  catch { if (vorher) stand[id] = vorher; else delete stand[id]; haken(); melde("Speichern hat nicht geklappt. Bitte gleich noch einmal versuchen."); }
+});
+
+// Seite blieb über Nacht offen: „Heute“ neu bestimmen
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && videos.length && gezeichnetAm !== iso(new Date())) zeichne();
+});
 
 (async () => {
   const hol = async d => { const r = await fetch(d); if (!r.ok) throw new Error(d); return r.json(); };
-  try { [videos, ideen] = await Promise.all([hol("zentrale-videos.json"), hol("zentrale-drehbuecher.json")]); }
-  catch { $("vorrat").textContent = "Die Liste lädt gerade nicht. Bitte die Seite neu öffnen."; return; }
-  zeichne(); zeichneIdeen();
-  hol("bilder.json").then(b => { bilder = b; document.querySelectorAll("[data-bild]").forEach(i => { if (b[i.dataset.bild]) i.src = b[i.dataset.bild]; }); }, () => {});
+  try { videos = await hol("zentrale-videos.json"); }
+  catch { $("plan").textContent = "Die Liste lädt gerade nicht. Bitte die Seite neu öffnen."; return; }
+  zeichne();
+  hol("bilder.json").then(b => { bilder = b;
+    document.querySelectorAll("video").forEach(f => { const p = b[f.getAttribute("src")]; if (p) f.poster = p; }); }, () => {});
   const cl = window.claude;
   if (!cl || !cl.use){ melde("Abhaken geht nur, wenn du die Seite in Claude öffnest."); return; }
-  cl.use("downloads").then(x => { if (x){ dl = x; document.body.classList.add("sichern"); } }, () => {});
+  cl.use("downloads").then(x => { if (!x) return; dl = x;
+    document.querySelectorAll(".speichern").forEach(k => { k.hidden = false; k.nextElementSibling.hidden = true; }); }, () => {});
   const warte = setTimeout(() => { if (!bereit) melde("Deine Haken laden noch. Ansehen und Kopieren geht schon."); }, 10000);
+  const weg = () => { clearTimeout(warte); melde("Deine Haken sind gerade nicht erreichbar. Ansehen und Kopieren geht trotzdem."); };
   try { db = await cl.use("db"); } catch { db = null; }
-  if (!db){ clearTimeout(warte); melde("Deine Haken sind gerade nicht erreichbar. Ansehen und Kopieren geht trotzdem."); return; }
+  if (!db) return weg();
   db.collection("status").onSnapshot(s => {
     clearTimeout(warte);
-    const neu = Object.fromEntries(s.docs.map(d => [d.id, d.data()]));
-    const gleich = bereit && videos.every(v => !!(neu[v.id]||{}).posted === !!(stand[v.id]||{}).posted
-      && ((neu[v.id]||{}).views ?? null) === ((stand[v.id]||{}).views ?? null));
     for (const k in stand) delete stand[k];
-    Object.assign(stand, neu);
-    if (!s.metadata.fromCache){ bereit = true; melde(""); }
-    if (!gleich) zeichne();
-  }, () => { clearTimeout(warte); melde("Deine Haken sind gerade nicht erreichbar. Ansehen und Kopieren geht trotzdem."); });
+    s.docs.forEach(d => { stand[d.id] = d.data(); });
+    if (!s.metadata.fromCache && !bereit){ bereit = true; melde(""); }
+    haken();
+  }, weg);
 })();
 }
 </script>
