@@ -199,6 +199,8 @@ des Familiengerichts (Paragraph 112 BGB). Dazu Impressum und Steuer. Erste Anlau
 
 ## Cliffhanger-Test auf Instagram: Texte (1.1.2027 geschrieben)
 
+> Die aktuellen Texte stehen seit dem 2.1.2027 in der Posting-Zentrale (`posten/zentrale-videos.json`). Die Tabelle hier ist der alte Stand.
+
 Beide Dateien sind fertig geschnitten und liegen in `fabrik/fertig/`. Gepostet wird erst,
 wenn der Instagram-Account steht – den legt Richard mit seinen Eltern an. Bis dahin liegen
 die Texte hier bereit. Bei beiden: KI-Kennzeichnung einschalten, hoechstens fuenf Hashtags.

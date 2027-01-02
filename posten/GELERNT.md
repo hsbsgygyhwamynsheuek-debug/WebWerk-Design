@@ -489,3 +489,14 @@ Tutorial, was neu oder genauer ist als in 52:
   Gags in 1080x1920 mit x264 crf 27, preset slow (gemessen: SSIM rund 0,99). Nie die Aufloesung verkleinern (Lehre 53).
 - Der Vorrat zaehlt nur Geschichten gegen das Ziel von fuenf. Gags liefen bisher mit rund 200 bis 600 Aufrufen und fuellen nur den zweiten Platz am Tag.
 - Neue Drehbuecher nach dem Muster aus 54: `fabrik/muse/runde14.json` (k80, k82, k83). Noch nichts erzeugt.
+
+## 56. Immer dazuschreiben, fuer welche App (Richard, 2.1.2027)
+- Jeder Titel in der Posting-Zentrale zeigt die App ("TikTok, 18:30 Uhr" oder "Instagram, Reel 1") und ob das Video auch in die andere App kommt.
+- Jede App bekommt ihren eigenen fertigen Text mit eigenen Hashtags. Neue Videos und Drehbuecher immer gleich mit beiden Texten anlegen
+  (`text` und bei Drehbuechern `text_instagram`), ausser bei Gags: die sind nur fuer TikTok.
+- Beide Apps: hoechstens 5 Hashtags, konkrete Themen statt #fyp oder #reels, immer #kianimation. Slashes braucht es nirgends.
+  Instagram: das Thema steht im ersten Satz in normalen Worten, Hashtags in eigener Zeile. Laut Instagram-Chef helfen Hashtags
+  bei der Suche, bringen aber selbst kaum Reichweite. Die kommt vom Video und vom ersten Satz.
+- Zwanzig-Cent-Videos bekommen #zwanzigcent, damit Teil 1 und 2 zusammen gefunden werden.
+- Profilbild: `posten/profilbild.jpg`, gebaut mit `fabrik/profilbild.py` aus Teil 1 bei rund 2,5 s (dort ist das Bild ohne Schrift).
+  Benutzername `kurzvorschluss` ist auf Instagram vergeben. Anzeigename bleibt "Kurz vor Schluss | Geschichten".

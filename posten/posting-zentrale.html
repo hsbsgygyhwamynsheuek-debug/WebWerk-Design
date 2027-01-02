@@ -41,7 +41,8 @@
     background:var(--karte); border:1px solid var(--linie);
     border-left:4px solid var(--akzent);
   }
-  .merke p{margin:0; font-size:16px}
+  .merke p{margin:0 0 8px; font-size:16px}
+  .merke p:last-child{margin:0}
   .merke strong{color:var(--text)}
 
   h2{font-size:20px; line-height:1.2; margin:32px 0 16px}
@@ -53,6 +54,7 @@
   @media (min-width:700px){ .karte{padding:24px} }
   .karte.jetzt{border-color:var(--akzent)}
   .karte.erledigt{opacity:.55}
+  article{scroll-margin-top:16px}
 
   .kopf{display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-bottom:12px}
   .marke{
@@ -127,6 +129,10 @@
     text-decoration:none; font-weight:600}
   a.zweit:focus-visible{outline:3px solid var(--akzent); outline-offset:2px}
   body:not(.sichern) [data-tu=sichern]{display:none}
+  .fuer{margin:0 0 4px; font-size:14px; font-weight:600}
+  .profil{display:flex; flex-wrap:wrap; gap:16px; margin-bottom:16px; align-items:center}
+  .profil img{width:120px; height:120px; border-radius:50%; display:block; flex:none}
+  .profil div{flex:1; min-width:12rem}
   ol{padding-left:24px; margin:0 0 16px} li{margin-bottom:4px}
   details{margin-top:32px} summary{cursor:pointer; min-height:44px; font-weight:600}
   #meldung{position:sticky; top:8px; z-index:2}
@@ -141,7 +147,8 @@
   <p class="datum" id="heute-datum">&nbsp;</p>
   <div class="vorrat" id="vorrat"><span>Wird geladen …</span></div>
   <div class="merke">
-    <p><strong>Bei jedem Video:</strong> Weitere Optionen → „KI-generierte Inhalte" einschalten.</p>
+    <p id="merke-ki"></p>
+    <p>Die Hashtags stehen schon im Text, höchstens fünf und passend zur App. Du musst nichts dazuschreiben.</p>
   </div>
   <nav aria-label="Bereiche">
     <button type="button" data-tab="tiktok">TikTok</button>
@@ -159,6 +166,27 @@
       <p><strong>Wartet auf den Account.</strong> Lege ihn mit deinen Eltern an. Unter 16 ist er sonst privat und kein Fremder sieht die Reels.</p>
       <p>Dann der Reihe nach posten, eins pro Tag um 18:30 Uhr.</p>
     </div>
+    <article class="karte" data-profil="1">
+      <h3>Dein Profil</h3>
+      <div class="profil">
+        <img src="profilbild.jpg" width="120" height="120" alt="Profilbild: ein Junge mit grüner Strickmütze schaut fragend nach oben">
+        <div>
+          <p class="unter">Passt auch für TikTok, dann erkennt man dich auf beiden.</p>
+          <div class="knoepfe">
+            <button type="button" data-tu="sichern">Bild speichern</button>
+            <a class="zweit" href="profilbild.jpg">Bild öffnen</a>
+          </div>
+        </div>
+      </div>
+      <p class="fuer">Name</p>
+      <p class="text" id="profil-name">Kurz vor Schluss | Geschichten</p>
+      <div class="knoepfe"><button type="button" class="zweit" data-tu="profil-name">Name kopieren</button></div>
+      <p class="fuer" style="margin-top:16px">Bio</p>
+      <p class="text" id="profil-bio">Kurze Geschichten. Das Beste kommt kurz vor Schluss. 🥹
+Mit KI animiert, frei erfunden.
+Wie hättest du entschieden?</p>
+      <div class="knoepfe"><button type="button" class="zweit" data-tu="profil-bio">Bio kopieren</button></div>
+    </article>
     <div id="reels"></div>
   </section>
   <section id="tab-ideen" hidden>
@@ -193,24 +221,32 @@ function tagName(t){
 }
 function melde(t){ $("meldung").textContent = t; $("meldung").hidden = !t; }
 
+const APP = {tiktok:"TikTok", instagram:"Instagram"};
+// Dasselbe Video in der anderen App, falls es dort auch gepostet wird
+const partner = v => videos.find(x => x.datei === v.datei && x.gruppe !== v.gruppe);
+
 function karte(v){
-  const s = stand[v.id] || {}, wann = v.zeit ? v.zeit+" Uhr" : "Reel "+v.reihe;
+  const s = stand[v.id] || {}, app = APP[v.gruppe], p = partner(v);
+  const wann = app+", "+(v.zeit ? v.zeit+" Uhr" : "Reel "+v.reihe);
+  const wo = (v.art === "gag" ? "Kurzer Gag" : "Geschichte")+(p ? ", auch für "+APP[p.gruppe] : v.gruppe === "tiktok" ? ", nur für TikTok" : "");
   return `<article class="karte${s.posted ? " erledigt" : ""}" data-id="${esc(v.id)}">
     <div class="kopf"><span class="marke">${esc(wann)}</span>
-      <span class="zeit">${v.art === "gag" ? "Kurzer Gag" : "Geschichte"}</span></div>
+      <span class="zeit">${esc(wo)}</span></div>
     <div class="inhalt">
       <button type="button" class="film" data-tu="ansehen" aria-label="${esc(v.titel)} ansehen">
         <img ${bilder[v.datei] ? `src="${esc(bilder[v.datei])}"` : ""} data-bild="${esc(v.datei)}" alt="" width="360" height="640"><span>Ansehen</span></button>
       <div class="rechts">
         <h3>${esc(v.titel)}</h3>
+        <p class="fuer">Text für ${app}</p>
         <p class="text">${esc(v.text)}</p>
         <div class="knoepfe">
-          <button type="button" data-tu="text">Text kopieren</button>
+          <button type="button" data-tu="text">${app}-Text kopieren</button>
           <button type="button" class="zweit" data-tu="sichern">Video speichern</button>
           <a class="zweit" href="${esc(v.datei)}">Video öffnen</a>
+          ${p ? `<button type="button" class="zweit" data-tu="partner">Zum ${APP[p.gruppe]}-Text</button>` : ""}
         </div>
         <div class="fuss">
-          <label class="hak"><input type="checkbox" id="ok-${esc(v.id)}" data-feld="posted" ${s.posted ? "checked" : ""} ${bereit ? "" : "disabled"}> Gepostet</label>
+          <label class="hak"><input type="checkbox" id="ok-${esc(v.id)}" data-feld="posted" ${s.posted ? "checked" : ""} ${bereit ? "" : "disabled"}> Auf ${app} gepostet</label>
           <span class="auf"><label for="auf-${esc(v.id)}">Aufrufe nach 24 h</label>
             <input type="number" id="auf-${esc(v.id)}" data-feld="views" min="0" inputmode="numeric" placeholder="–" value="${esc(s.views)}" ${bereit ? "" : "disabled"}></span>
         </div>
@@ -243,7 +279,8 @@ function zeichneIdeen(){
     <ol>${x.saetze.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
     <p class="unter"><strong>Schluss:</strong> ${esc(x.ende)}</p>
     <div class="knoepfe">${x.prompts.map((_,i) => `<button type="button" data-tu="prompt" data-nr="${i}">Prompt${x.prompts.length > 1 ? " Teil "+(i+1) : ""} kopieren</button>`).join("")}
-      <button type="button" class="zweit" data-tu="ideentext">Beschreibung kopieren</button></div>
+      <button type="button" class="zweit" data-tu="ideentext">TikTok-Text kopieren</button>
+      <button type="button" class="zweit" data-tu="ideeninsta">Instagram-Text kopieren</button></div>
   </article>`).join("");
 }
 
@@ -259,8 +296,9 @@ document.querySelector("main").addEventListener("click", async e => {
   const tu = k.dataset.tu, a = k.closest("article");
   if (a.dataset.idee){
     const x = ideen.find(i => i.id === a.dataset.idee);
-    return kopiere(k, tu === "prompt" ? x.prompts[+k.dataset.nr] : x.text);
+    return kopiere(k, tu === "prompt" ? x.prompts[+k.dataset.nr] : tu === "ideeninsta" ? x.text_instagram : x.text);
   }
+  if (a.dataset.profil) return tu === "sichern" ? sichere(k, "profilbild.jpg") : kopiere(k, $(tu).textContent);
   const v = videos.find(x => x.id === a.dataset.id);
   if (tu === "text") return kopiere(k, v.text);
   if (tu === "ansehen"){
@@ -270,15 +308,24 @@ document.querySelector("main").addEventListener("click", async e => {
     f.setAttribute("aria-label", v.titel);
     k.replaceWith(f); f.focus(); return;
   }
-  if (tu === "sichern"){
-    k.disabled = true; k.textContent = "Lädt …";
-    try {
-      const r = await fetch(v.datei); if (!r.ok) throw new Error(r.status);
-      await dl.save({filename:v.datei, data:await r.blob()}); k.textContent = "Gespeichert ✓";
-    } catch (err){ k.textContent = err && err.code === "declined" ? "Video speichern" : "Nimm „Video öffnen“"; }
-    k.disabled = false;
+  if (tu === "partner"){
+    const p = partner(v); location.hash = p.gruppe; tab(p.gruppe);
+    const ziel = document.querySelector(`article[data-id="${p.id}"]`);
+    const zu = ziel.closest("details"); if (zu) zu.open = true;
+    ziel.scrollIntoView({block:"start"}); return;
   }
+  if (tu === "sichern") return sichere(k, v.datei);
 });
+
+async function sichere(k, datei){
+  const alt = k.dataset.alt ||= k.textContent, was = alt.split(" ")[0]; // "Video" oder "Bild"
+  k.disabled = true; k.textContent = "Lädt …";
+  try {
+    const r = await fetch(datei); if (!r.ok) throw new Error(r.status);
+    await dl.save({filename:datei, data:await r.blob()}); k.textContent = "Gespeichert ✓";
+  } catch (err){ k.textContent = err && err.code === "declined" ? alt : `Nimm „${was} öffnen“`; }
+  k.disabled = false;
+}
 
 // Haken und Aufrufe dauerhaft speichern. Nur das geaenderte Feld, damit nichts ueberschrieben wird.
 document.querySelector("main").addEventListener("change", async e => {
@@ -299,6 +346,9 @@ function tab(name){
     $("tab-"+t).hidden = t !== name;
     document.querySelector(`[data-tab=${t}]`).setAttribute("aria-pressed", t === name);
   }
+  $("merke-ki").innerHTML = name === "instagram"
+    ? "<strong>Bei jedem Reel:</strong> Vor dem Teilen die KI-Kennzeichnung einschalten."
+    : "<strong>Bei jedem TikTok:</strong> Weitere Optionen → „KI-generierte Inhalte“ einschalten.";
 }
 const ausLink = () => tab(["instagram","ideen"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "tiktok");
 document.querySelector("nav").addEventListener("click", e => {
