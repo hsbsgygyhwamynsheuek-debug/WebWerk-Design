@@ -1,0 +1,69 @@
+{
+ "tag": "WAS WÄRE, WENN #4",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 96,
+ "pink": [
+  "strom",
+  "stunden",
+  "ampeln",
+  "kühlschrank",
+  "handynetz",
+  "notstrom",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn deine Stadt vierundzwanzig Stunden keinen Strom hätte?",
+   "typ": "zahl",
+   "h": "24 STUNDEN OHNE STROM?",
+   "gross": "0 V",
+   "m": "ruhig"
+  },
+  {
+   "text": "Nach ein paar Stunden wird es richtig ernst. Warum, zeig ich dir am Ende.",
+   "typ": "punkt",
+   "h": "NACH STUNDEN",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Ampeln fallen aus. Der Verkehr wird zum Chaos.",
+   "typ": "zweiwege",
+   "h": "1. AMPELN AUS",
+   "t1": "ROT?",
+   "t2": "GRÜN?"
+  },
+  {
+   "text": "Zweitens: Ein geschlossener Kühlschrank hält Essen nur etwa vier Stunden sicher kalt.",
+   "typ": "uhr",
+   "h": "2. KÜHLSCHRANK",
+   "liste": [
+    "1 STD",
+    "2 STD",
+    "4 STD"
+   ]
+  },
+  {
+   "text": "Drittens, und das ist das Ernste: Viele Handymasten haben nur für einige Stunden Notstrom. Dann ist auch das Handynetz weg.",
+   "typ": "handy",
+   "h": "3. KEIN NETZ",
+   "gross": "0",
+   "t1": "BALKEN",
+   "m": "peak"
+  },
+  {
+   "text": "Deshalb raten Behörden, ein paar Tage Vorrat an Wasser und Essen zu haben.",
+   "typ": "berg",
+   "h": "VORRAT ANLEGEN"
+  },
+  {
+   "text": "Was würdest du als Erstes tun? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN PLAN?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

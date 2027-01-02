@@ -1,0 +1,153 @@
+{
+ "titel": "Tim oder Jonas?",
+ "akzent": "#ffd23f",
+ "farben": {
+  "tim": "#ff5a4e",
+  "jonas": "#4ea8ff"
+ },
+ "hook": "Gleiches Taschengeld.<br>30 Jahre später:",
+ "cta": "Tim oder Jonas? Schreib es unten!",
+ "fuss": "7 % pro Jahr angenommen · nicht garantiert · keine Anlageberatung · Bilder & Stimmen mit KI erstellt",
+ "pink": [
+  "hundert",
+  "nichts",
+  "hundertsiebzehntausend",
+  "sechsunddreißigtausend",
+  "Zinseszins",
+  "Jonas",
+  "Indexfonds"
+ ],
+ "zeilen": [
+  {
+   "id": "1",
+   "wer": "tim",
+   "name": "TIM, 16",
+   "bild": 0,
+   "fokus": [
+    0.3,
+    0.55
+   ],
+   "zoom": 1.75,
+   "text": "Boah, hundert Euro Taschengeld! Die sind heute Abend weg.",
+   "ex": 0.7
+  },
+  {
+   "id": "2",
+   "wer": "jonas",
+   "name": "JONAS, 16",
+   "bild": 0,
+   "fokus": [
+    0.7,
+    0.55
+   ],
+   "zoom": 1.75,
+   "text": "Ich leg meine an. Jeden Monat. Und dann fass ich sie nicht mehr an.",
+   "ex": 0.5
+  },
+  {
+   "id": "3",
+   "wer": "tim",
+   "name": "TIM, 16",
+   "bild": 1,
+   "fokus": [
+    0.5,
+    0.4
+   ],
+   "zoom": 1.12,
+   "text": "Neue Schuhe, Essen, ein neues Spiel. Man lebt nur einmal!",
+   "ex": 0.75
+  },
+  {
+   "id": "4",
+   "wer": "jonas",
+   "name": "JONAS, 16",
+   "bild": 2,
+   "fokus": [
+    0.45,
+    0.45
+   ],
+   "zoom": 1.12,
+   "text": "Hundert Euro in einen Indexfonds. Jeden Monat. Dreißig Jahre lang.",
+   "ex": 0.5,
+   "klein": "z. B. ein ETF auf den Weltaktienmarkt"
+  },
+  {
+   "karte": "30 JAHRE SPÄTER",
+   "dauer": 1.5
+  },
+  {
+   "id": "5",
+   "wer": "tim",
+   "name": "TIM, 46",
+   "bild": 3,
+   "fokus": [
+    0.5,
+    0.35
+   ],
+   "zoom": 1.12,
+   "alt": true,
+   "zahl": {
+    "text": "0 €"
+   },
+   "text": "Dreißig Jahre. Und von dem ganzen Geld ist nichts mehr übrig.",
+   "ex": 0.45
+  },
+  {
+   "id": "6",
+   "wer": "jonas",
+   "name": "JONAS, 46",
+   "bild": 4,
+   "fokus": [
+    0.45,
+    0.4
+   ],
+   "zoom": 1.12,
+   "alt": true,
+   "zahl": {
+    "von": 0,
+    "bis": 116945,
+    "nach": " €",
+    "ab": "hundertsiebzehntausend"
+   },
+   "text": "Eingezahlt hab ich sechsunddreißigtausend Euro. Jetzt sind es rund hundertsiebzehntausend.",
+   "ex": 0.55,
+   "klein": "eingezahlt: 36.000 €"
+  },
+  {
+   "id": "7",
+   "wer": "jonas",
+   "name": "JONAS, 46",
+   "bild": 5,
+   "fokus": [
+    0.55,
+    0.6
+   ],
+   "zoom": 1.1,
+   "alt": true,
+   "zahl": {
+    "text": "+81.000 €"
+   },
+   "text": "Der Rest ist Zinseszins. Gerechnet mit sieben Prozent im Jahr. Garantiert ist das nicht.",
+   "ex": 0.45
+  },
+  {
+   "id": "8",
+   "wer": "tim",
+   "name": "TIM, 46",
+   "bild": 3,
+   "fokus": [
+    0.55,
+    0.3
+   ],
+   "zoom": 1.25,
+   "alt": true,
+   "text": "Und du? Bist du wie ich, oder wie Jonas?",
+   "ex": 0.6
+  }
+ ],
+ "tonhoehe": {
+  "tim": 1.05,
+  "jonas": 0.95
+ },
+ "tempo": 1.07
+}

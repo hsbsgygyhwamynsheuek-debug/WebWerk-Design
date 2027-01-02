@@ -1,0 +1,72 @@
+{
+ "tag": "WAS WÄRE, WENN #20",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 88,
+ "pink": [
+  "jahr",
+  "zwanzig",
+  "minuten",
+  "stunden",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du ein Jahr lang jeden Tag zwanzig Minuten Sport machst?",
+   "typ": "zahl",
+   "h": "20 MIN JEDEN TAG?",
+   "gross": "20",
+   "m": "ruhig"
+  },
+  {
+   "text": "Die Zahl am Ende zeigt, warum Kleinigkeiten so stark sind.",
+   "typ": "punkt",
+   "h": "DIE ZAHL",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Schon nach einigen Wochen fühlen sich die meisten fitter und wacher.",
+   "typ": "akku",
+   "h": "1. MEHR ENERGIE",
+   "von": 30,
+   "bis": 100
+  },
+  {
+   "text": "Zweitens: Bewegung hilft vielen Menschen gegen Stress.",
+   "typ": "graph",
+   "h": "2. WENIGER STRESS",
+   "zeige": "welle",
+   "t1": "STRESS",
+   "x1": "WOCHE 1",
+   "x2": "WOCHE 52"
+  },
+  {
+   "text": "Drittens: Zwanzig Minuten mal dreihundertfünfundsechzig Tage sind über hunderteinundzwanzig Stunden.",
+   "typ": "zahl",
+   "h": "3. IN EINEM JAHR",
+   "gross": "0",
+   "von": 0,
+   "bis": 121,
+   "nach": " STD",
+   "m": "peak"
+  },
+  {
+   "text": "Das sind mehr als fünf volle Tage Training, nur aus zwanzig Minuten.",
+   "typ": "graph",
+   "h": "KLEIN, ABER STARK",
+   "zeige": "treppe",
+   "t2": "DU",
+   "x1": "TAG 1",
+   "x2": "TAG 365"
+  },
+  {
+   "text": "Welchen Sport würdest du machen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN SPORT?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "titel": "ikea",
+ "tonart": "heroisch",
+ "bpm": 96,
+ "drop_stil": true,
+ "laut_db": -15,
+ "stumm_bass": 2.0,
+ "szenen": [
+  {
+   "typ": "berg",
+   "h": "MEHR WERT?",
+   "pill": "",
+   "dauer": 2.373,
+   "m": "ruhig"
+  },
+  {
+   "typ": "punkt",
+   "h": "DIE ANTWORT",
+   "pill": "AM ENDE",
+   "dauer": 3.945
+  },
+  {
+   "typ": "allein",
+   "h": "HARVARD",
+   "pill": "STUDIE",
+   "dauer": 1.804
+  },
+  {
+   "typ": "gruppe",
+   "h": "DER TEST",
+   "pill": "KISTEN BEWERTEN",
+   "dauer": 2.124,
+   "modus": "zaehlen"
+  },
+  {
+   "typ": "zweiwege",
+   "h": "FERTIG VS. SELBST",
+   "pill": "",
+   "dauer": 2.828,
+   "t1": "FERTIG",
+   "t2": "SELBST"
+  },
+  {
+   "typ": "zahl",
+   "h": "MEHR BEZAHLT",
+   "pill": "",
+   "dauer": 3.786,
+   "gross": "0",
+   "von": 0,
+   "bis": 63,
+   "nach": "%",
+   "m": "peak"
+  },
+  {
+   "typ": "spiegel",
+   "h": "GLEICHE KISTE",
+   "pill": "",
+   "dauer": 1.281
+  },
+  {
+   "typ": "zahl",
+   "h": "DER IKEA-EFFEKT",
+   "pill": "",
+   "dauer": 1.342,
+   "gross": "IKEA"
+  },
+  {
+   "typ": "ende",
+   "h": "DEIN EIGENES DING",
+   "pill": "",
+   "dauer": 3.873,
+   "m": "end"
+  },
+  {
+   "typ": "handy",
+   "h": "WAS BAUST DU?",
+   "pill": "",
+   "dauer": 3.245,
+   "gross": "?",
+   "t1": "KOMMENTARE"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "tag": "WAS WÄRE, WENN #41",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 90,
+ "pink": [
+  "stunde",
+  "früher",
+  "tage",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du ein Jahr lang jeden Tag eine Stunde früher aufstehst?",
+   "typ": "uhr",
+   "h": "1 STUNDE FRÜHER?",
+   "liste": [
+    "7 UHR",
+    "6:30",
+    "6 UHR"
+   ],
+   "m": "ruhig"
+  },
+  {
+   "text": "Die Zahl am Ende zeigt, wie viel Zeit du eigentlich hast.",
+   "typ": "punkt",
+   "h": "DIE ZAHL",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Morgens ist es ruhig. Keine Nachrichten, keine Ablenkung.",
+   "typ": "allein",
+   "h": "1. RUHE"
+  },
+  {
+   "text": "Zweitens: Wichtig ist, dass du dafür auch früher schlafen gehst. Sonst fehlt dir der Schlaf.",
+   "typ": "zweiwege",
+   "h": "2. FRÜHER INS BETT",
+   "t1": "SPÄT",
+   "t2": "FRÜH"
+  },
+  {
+   "text": "Drittens: Eine Stunde mal dreihundertfünfundsechzig sind dreihundertfünfundsechzig Stunden. Über fünfzehn ganze Tage.",
+   "typ": "zahl",
+   "h": "3. IN EINEM JAHR",
+   "gross": "0",
+   "von": 0,
+   "bis": 15,
+   "nach": " TAGE",
+   "m": "peak"
+  },
+  {
+   "text": "Fünfzehn Tage nur für dich und deine Ziele.",
+   "typ": "ende",
+   "h": "ZEIT FÜR DICH"
+  },
+  {
+   "text": "Was würdest du mit dieser Stunde machen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE STUNDE?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

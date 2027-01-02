@@ -1,0 +1,38 @@
+{
+ "_hinweis": "Geschrieben am 1.1.2027. NOCH NICHTS ERZEUGT - kostet Credits, wartet auf Richards und der Eltern Ja. Gebaut streng nach den gemessenen Regeln aus GELERNT 46 bis 52: Menschen im Pixar-Look (nicht Gemuese), erster Satz ist das ganze Problem, klarer Fiesling und ein Unschuldiger, ein Gegenstand traegt das Geheimnis, 140 Woerter je Minute, keine Pausen, Schleife zurueck auf Bild 1.",
+ "_warum_diese_geschichte": "k71 'Zwanzig Cent' ist das einzige Video, das je ausgebrochen ist (5.138 statt 600). Gemeinsam mit den viralen Vorbildern hat es: Menschen, eine Not, eine stille gute Tat, einen Gegenstand und eine Aufloesung, die rueckwaerts alles umdeutet. Genau das ist hier nachgebaut, aber dichter (140 statt 84 Woerter je Minute) und mit einem Fiesling, der sich am Ende entschuldigt.",
+ "k79-der-stuhl-bleibt-leer": {
+  "titel": "Der Stuhl bleibt leer",
+  "hook": "Er verteidigt|einen leeren Stuhl",
+  "frage": "Hättest du es|gemerkt?",
+  "modell": "muse_video_2_0, 2 x 15 s, 9:16",
+  "credits": "15 + 15 (Teil 2 erst, wenn Teil 1 geprueft ist)",
+  "tempo": "70 gesprochene Woerter in 30 s = 140 Woerter je Minute. Vorbilder liegen bei 127 bis 245.",
+  "schleife": "Das letzte Bild (leerer Stuhl voller Brötchen) schneidet hart auf Bild 1 zurueck, auf denselben Satz der Lehrerin.",
+  "saetze": [
+   "Lehrerin: Setz dich endlich woanders hin! Der Platz ist leer.",
+   "Junge: Nein. Der Platz ist besetzt.",
+   "Mitschüler: Da sitzt doch keiner! Der spinnt.",
+   "Mitschüler: Jeden Tag ein Brötchen. Jeden Tag.",
+   "Fiesling: Das ist peinlich. Hör endlich auf.",
+   "Lehrerin: Warum legst du da jeden Tag ein Brötchen hin?",
+   "Junge: Das ist für meinen Bruder. Er liegt seit Mai im Krankenhaus.",
+   "Kleiner Bruder: Hast du wieder eins mitgebracht?",
+   "Fiesling: Das da ist von mir. Entschuldigung."
+  ],
+  "teil1_prompt": "High-end Pixar-style 3D animation, cinematic warm morning light through tall classroom windows, shallow depth of field, faces very large in frame, subtle film grain. Already in motion on the very first frame. Five quick shots, every line follows right after the previous one, no pauses, no silence, soft piano underscore continues without a break. CHARACTERS, identical in every shot: MILO, a boy of eleven, thin, serious dark eyes, short black curls, a grey hoodie two sizes too big and a red backpack; FRAU RUHL, a teacher of fifty, grey bob, round glasses, olive cardigan; TOBI, a stocky boy of twelve, freckles, gelled blond hair, blue football shirt. ROOM AND POSITIONS, classroom, never change: Milo sits at a two-seat desk on the LEFT, the empty chair is directly beside him on the RIGHT, Frau Ruhl stands on the RIGHT in front of the desk, Tobi sits one row behind in the CENTER. STRICT EYELINES: Milo looks to frame RIGHT at Frau Ruhl, Frau Ruhl looks to frame LEFT at Milo, Tobi looks at Milo. In the corridor Milo stands LEFT, the other person RIGHT, face to face. Exactly one person speaks per shot, only the visible face speaks. Nobody swaps places, nothing appears or disappears. SHOT 1 (0-3s): classroom, Frau Ruhl leans over Milo's desk, already pointing at an empty chair beside him, sharp, says in German: \"Setz dich endlich woanders hin! Der Platz ist leer.\" SHOT 2 (3-6s): close-up of Milo, his hand flat on the empty chair's backrest, quiet and stubborn, says in German: \"Nein. Der Platz ist besetzt.\" SHOT 3 (6-9s): wide of the class laughing, Tobi stands up grinning and shouts in German: \"Da sitzt doch keiner! Der spinnt.\" SHOT 4 (9-12s): close-up of Milo's hands placing a brown bread roll carefully on the empty chair; off to the side a girl whispers in German: \"Jeden Tag ein Brötchen. Jeden Tag.\" SHOT 5 (12-15s): school corridor, grey lockers, Tobi snatches the bread roll and drops it into a bin, face large, says in German: \"Das ist peinlich. Hör endlich auf.\" Milo's eyes fill with tears. Hard cut. AUDIO: clear natural German child and adult voices with real emotion, classroom noise, no subtitles, no on-screen text, no logos, no brands.",
+  "teil2_prompt": "Same style, same characters, same voices as the reference video. High-end Pixar-style 3D animation, faces very large in frame, five quick shots, every line follows right after the previous one, no pauses, no silence, soft piano underscore continues without a break. ROOM AND POSITIONS, never change: in the corridor Milo stands LEFT, Frau Ruhl crouches RIGHT, face to face. In the hospital Luis is in bed on the RIGHT, the door is on the LEFT. In the classroom the empty chair is beside Milo's seat on the RIGHT, exactly as in the reference video. STRICT EYELINES: Milo looks to frame RIGHT, Frau Ruhl to frame LEFT, Luis to frame LEFT at the door. Exactly one person speaks per shot, only the visible face speaks. Nobody swaps places, nothing appears or disappears. SHOT 1 (0-3s): school corridor, Frau Ruhl crouches down to Milo, her sharpness gone, gently asks in German: \"Warum legst du da jeden Tag ein Brötchen hin?\" SHOT 2 (3-7s): close-up of Milo, tears on his cheeks, says in German: \"Das ist für meinen Bruder. Er liegt seit Mai im Krankenhaus.\" SHOT 3 (7-10s): bright hospital room, afternoon light, LUIS, a boy of seven with the same black curls and a blue pyjama, sits up in bed as the door opens, beaming, says in German: \"Hast du wieder eins mitgebracht?\" SHOT 4 (10-13s): next morning, the classroom from the door: on every single chair lies a bread roll, the class stands silent. Tobi, red-faced, looks at the floor and says quietly in German: \"Das da ist von mir. Entschuldigung.\" SHOT 5 (13-15s): slow push-in on the one empty chair, now piled with bread rolls, morning light. Hard cut to black on the last frame. AUDIO: clear natural German child and adult voices with real emotion, no subtitles, no on-screen text, no logos, no brands.",
+  "nach_dem_erzeugen": [
+   "Beide Teile mit straffen.py zusammensetzen, Satzanfaenge mit messen.py anfang messen, nicht der Spracherkennung glauben.",
+   "messen.py tempo: Stille muss unter 33 Prozent bleiben.",
+   "messen.py bild: Hook zwischen TikTok-Leiste und Augen, Woerter bei 66 Prozent, nie unter 78.",
+   "Schleife pruefen: letztes Bild muss auf Bild 1 passen.",
+   "Virality Predictor laufen lassen (kostet nichts), Hook-Wert mit k71 vergleichen."
+  ],
+  "wem_schickt_man_das": "Geschwistern: 'Das wuerde ich auch fuer dich machen.' (Pruefung aus GELERNT 54)"
+ },
+ "_zwei_weitere_ideen_nur_angerissen": {
+  "k80-das-pfand": "Ein Mann sammelt jeden Abend Flaschen vor dem Stadion. Ein Junge lacht ihn aus und wirft seine Flasche absichtlich daneben. Wochen spaeter steht derselbe Mann als Platzwart auf dem Trainingsplatz und haelt dem Jungen die Tuer auf. Erster Satz: 'Heb sie doch selber auf.'",
+  "k81-der-falsche-name": "Eine Lehrerin spricht den Namen eines neuen Schuelers jeden Tag falsch aus, die Klasse lacht mit. Am Elternabend stellt sich heraus, dass sie seinen Vater kannte. Erster Satz: 'Den Namen kann doch keiner aussprechen.'"
+ }
+}

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Posting-Zentrale</title>
+<meta name="claude:search" content="Posting-Zentrale für kurze Videos auf einer einzigen Seite: Tag für Tag steht da, welches Video um welche Uhrzeit auf TikTok und Instagram gepostet wird. Video ansehen und speichern, TikTok-Text oder Instagram-Text kopieren, als gepostet abhaken. Ein Redaktionsplan oder Content-Kalender.">
+<style>
+  :root{
+    color-scheme:light dark;
+    --bg:light-dark(#faf9f6,#111113); --karte:light-dark(#ffffff,#1b1b1f);
+    --linie:light-dark(#dcdad2,#34343b); --text:light-dark(#1a1a1b,#f2f2f0);
+    --still:light-dark(#5f5f66,#a8a8b0);
+    --tiktok:light-dark(#1a1a1b,#f2f2f0); --tiktok-text:light-dark(#ffffff,#1a1a1b);
+    --insta:#c1287a;
+  }
+  :root[data-theme=light]{color-scheme:light}
+  :root[data-theme=dark]{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
+    -webkit-text-size-adjust:100%;
+  }
+  .huelle{max-width:64rem; margin:0 auto; padding:24px 16px 64px}
+  @media (min-width:700px){ .huelle{padding:48px 32px 64px} }
+
+  h1{font-size:28px; line-height:1.15; margin:0 0 16px}
+  h2{font-size:20px; line-height:1.2; margin:0 0 16px}
+  h3{font-size:20px; line-height:1.2; margin:0}
+  header ol{margin:0; padding-left:24px; max-width:60ch}
+  header li{margin-bottom:4px}
+
+  /* Ein Tag = ein Abschnitt. Was nicht im Bild ist, wird erst beim Scrollen aufgebaut. */
+  .tag{margin-top:48px; content-visibility:auto; contain-intrinsic-size:auto 1600px}
+  .reihe{display:grid; gap:16px; align-items:start; grid-template-columns:repeat(auto-fill,minmax(min(100%,288px),1fr))}
+
+  .karte{background:var(--karte); border:1px solid var(--linie); border-radius:16px; padding:16px}
+  .uhr{font-size:28px; line-height:1.15; font-weight:700; font-variant-numeric:tabular-nums; margin:0 0 4px}
+  .wo{margin:4px 0 0; color:var(--still)}
+  .hinweis{margin:12px 0 0; padding-left:12px; border-left:4px solid var(--insta)}
+  video{display:block; width:100%; height:400px; object-fit:contain; background:#000; border-radius:12px; margin:16px 0}
+
+  button,.offen{
+    display:flex; align-items:center; justify-content:center; width:100%; min-height:48px;
+    font:inherit; font-weight:600; text-decoration:none; cursor:pointer;
+    border:1px solid transparent; border-radius:12px; padding:8px 16px; margin-bottom:8px;
+  }
+  button:active{transform:translateY(1px)}
+  button:disabled{cursor:progress}
+  .speichern,.offen{background:transparent; color:var(--text); border-color:var(--still)}
+  .tiktok{background:var(--tiktok); color:var(--tiktok-text)}
+  .instagram{background:var(--insta); color:#fff}
+  @media (hover:hover){ button:hover,.offen:hover{opacity:.85} }
+  :focus-visible{outline:3px solid var(--text); outline-offset:2px}
+
+  .kopiert{margin:8px 0 12px; padding:12px; background:var(--bg); border-radius:12px; white-space:pre-wrap; overflow-wrap:anywhere; -webkit-user-select:all; user-select:all}
+  .hak{display:inline-flex; align-items:center; gap:12px; min-height:48px; padding-right:16px; font-weight:600; cursor:pointer}
+  .hak input{width:24px; height:24px; margin:0; accent-color:var(--insta); cursor:inherit}
+  .hak:has(:disabled){color:var(--still); cursor:default}
+
+  /* Gepostet: nur noch eine schmale Zeile */
+  .fertig{display:flex; flex-wrap:wrap; align-items:center; gap:0 16px; padding:8px 16px}
+  .fertig .kopf{flex:1 1 160px}
+  .fertig .uhr{font-size:16px; font-weight:400; color:var(--still); margin:0}
+  .fertig h3{font-size:16px}
+  .fertig .hak{padding-right:0}
+  .fertig .wo,.fertig .hinweis,.fertig .mitte{display:none}
+
+  #meldung{position:sticky; top:8px; z-index:2; margin:16px 0 0; padding:12px 16px; background:var(--text); color:var(--bg); border-radius:12px}
+  footer{margin-top:48px; color:var(--still)}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="huelle">
+
+<header>
+  <h1>Posting-Zentrale</h1>
+  <ol>
+    <li>Video speichern.</li>
+    <li>Text für die App kopieren und dort einfügen.</li>
+    <li>In der App „KI-generiert“ einschalten. Bei TikTok steht das unter „Weitere Optionen“.</li>
+    <li>Zur Uhrzeit posten und hier abhaken.</li>
+  </ol>
+</header>
+
+<p id="meldung" role="status" hidden></p>
+<main id="plan"><p>Lädt …</p></main>
+
+<footer>Alle Videos sind mit KI erzeugt, alle Figuren sind erfunden.</footer>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let videos = [], bilder = {}, db = null, dl = null;
+const stand = {};                 // id -> {posted, ...} aus der Datenbank
+let schlange = Promise.resolve(); // immer nur ein Speichervorgang gleichzeitig
+let bereit = false;               // erst abhaken lassen, wenn der gespeicherte Stand da ist
+let gezeichnetAm = "";
+
+const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function tagName(t){
+  const [j,m,d] = t.split("-").map(Number), dt = new Date(j,m-1,d), morgen = new Date();
+  morgen.setDate(morgen.getDate()+1);
+  const lang = dt.toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long"});
+  return t === iso(new Date()) ? "Heute, "+lang : t === iso(morgen) ? "Morgen, "+lang : lang;
+}
+function melde(t){ $("meldung").textContent = t; $("meldung").hidden = !t; }
+
+function karte(v, vorbei){
+  const [,m,d] = v.datum.split("-").map(Number);
+  return `<article class="karte" data-id="${esc(v.id)}">
+    <div class="kopf">
+      <p class="uhr">${vorbei ? d+"."+m+". um " : ""}${esc(v.zeit)} Uhr</p>
+      <h3>${esc(v.titel)}</h3>
+      <p class="wo">${v.tiktok ? "TikTok und Instagram" : "Nur Instagram"}</p>
+      ${v.hinweis ? `<p class="hinweis">${esc(v.hinweis)}</p>` : ""}
+    </div>
+    <div class="mitte">
+      <video controls playsinline preload="none" src="${esc(v.datei)}" ${bilder[v.datei] ? `poster="${esc(bilder[v.datei])}"` : ""} aria-label="${esc(v.titel)}"></video>
+      <button type="button" class="speichern" data-tu="speichern" ${dl ? "" : "hidden"}>Video speichern</button>
+      <a class="offen" href="${esc(v.datei)}" ${dl ? "hidden" : ""}>Video öffnen</a>
+      ${v.tiktok ? `<button type="button" class="tiktok" data-tu="tiktok">TikTok-Text kopieren</button>` : ""}
+      <button type="button" class="instagram" data-tu="instagram">Instagram-Text kopieren</button>
+      <p class="kopiert" hidden></p>
+    </div>
+    <label class="hak"><input type="checkbox" disabled> Gepostet</label>
+  </article>`;
+}
+
+function zeichne(){
+  const heute = gezeichnetAm = iso(new Date()), tage = {}, alt = [];
+  videos.forEach(v => v.datum < heute ? alt.unshift(v) : (tage[v.datum] ||= []).push(v));
+  const block = (name, liste, vorbei) => `<section class="tag"><h2>${esc(name)}</h2><div class="reihe">${liste.map(v => karte(v, vorbei)).join("")}</div></section>`;
+  $("plan").innerHTML = Object.keys(tage).sort().map(t => block(tagName(t), tage[t])).join("")
+    + (alt.length ? block("Schon vorbei", alt, true) : "");
+  haken();
+}
+// Nur die Haken auffrischen, damit ein laufendes Video und ein kopierter Text stehen bleiben
+function haken(){
+  document.querySelectorAll("article").forEach(a => {
+    const ja = !!(stand[a.dataset.id]||{}).posted, k = a.querySelector("input");
+    a.classList.toggle("fertig", ja); k.checked = ja; k.disabled = !bereit;
+    if (ja) a.querySelector("video").pause();
+  });
+}
+
+async function kopiere(knopf, text){
+  const name = knopf.dataset.name ||= knopf.textContent, feld = knopf.closest("article").querySelector(".kopiert");
+  feld.textContent = text; feld.hidden = false;
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; }
+  catch { // Ausweg, falls die Zwischenablage gesperrt ist
+    const t = Object.assign(document.createElement("textarea"), {value:text, readOnly:true});
+    t.style.cssText = "position:fixed;top:0;opacity:0"; document.body.append(t); t.select();
+    try { ok = document.execCommand("copy"); } catch {}
+    t.remove();
+  }
+  knopf.textContent = ok ? "Kopiert ✓" : "Text unten antippen und kopieren";
+  setTimeout(() => { knopf.textContent = name; }, 2500);
+}
+
+async function speichere(knopf, datei){
+  const name = knopf.dataset.name ||= knopf.textContent;
+  knopf.disabled = true; knopf.textContent = "Lädt …";
+  try {
+    const r = await fetch(datei); if (!r.ok) throw new Error(r.status);
+    await dl.save({filename:datei, data:await r.blob()}); knopf.textContent = "Gespeichert ✓";
+  } catch (f){
+    knopf.textContent = name;
+    if (!f || f.code !== "declined") knopf.nextElementSibling.hidden = false; // „Video öffnen“ als Ausweg
+  }
+  knopf.disabled = false;
+}
+
+$("plan").addEventListener("click", e => {
+  const k = e.target.closest("[data-tu]"); if (!k) return;
+  const v = videos.find(x => x.id === k.closest("article").dataset.id);
+  k.dataset.tu === "speichern" ? speichere(k, v.datei) : kopiere(k, v[k.dataset.tu]);
+});
+// Startet ein Video, halten alle anderen an
+$("plan").addEventListener("play", e => {
+  document.querySelectorAll("video").forEach(o => { if (o !== e.target) o.pause(); });
+}, true);
+
+$("plan").addEventListener("change", async e => {
+  if (!db) return;
+  const a = e.target.closest("article"), id = a.dataset.id, vorher = stand[id];
+  stand[id] = {...vorher, posted:e.target.checked};
+  haken(); a.scrollIntoView({block:"nearest"});
+  const daten = {...stand[id], geaendert:new Date().toISOString()};
+  try { await (schlange = schlange.catch(() => {}).then(() => db.doc("status/"+id).set(daten))); melde(""); }
+  catch { if (vorher) stand[id] = vorher; else delete stand[id]; haken(); melde("Speichern hat nicht geklappt. Bitte gleich noch einmal versuchen."); }
+});
+
+// Seite blieb über Nacht offen: „Heute“ neu bestimmen
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && videos.length && gezeichnetAm !== iso(new Date())) zeichne();
+});
+
+(async () => {
+  const hol = async d => { const r = await fetch(d); if (!r.ok) throw new Error(d); return r.json(); };
+  try { videos = await hol("zentrale-videos.json"); }
+  catch { $("plan").textContent = "Die Liste lädt gerade nicht. Bitte die Seite neu öffnen."; return; }
+  zeichne();
+  hol("bilder.json").then(b => { bilder = b;
+    document.querySelectorAll("video").forEach(f => { const p = b[f.getAttribute("src")]; if (p) f.poster = p; }); }, () => {});
+  const cl = window.claude;
+  if (!cl || !cl.use){ melde("Abhaken geht nur, wenn du die Seite in Claude öffnest."); return; }
+  cl.use("downloads").then(x => { if (!x) return; dl = x;
+    document.querySelectorAll(".speichern").forEach(k => { k.hidden = false; k.nextElementSibling.hidden = true; }); }, () => {});
+  const warte = setTimeout(() => { if (!bereit) melde("Deine Haken laden noch. Ansehen und Kopieren geht schon."); }, 10000);
+  const weg = () => { clearTimeout(warte); melde("Deine Haken sind gerade nicht erreichbar. Ansehen und Kopieren geht trotzdem."); };
+  try { db = await cl.use("db"); } catch { db = null; }
+  if (!db) return weg();
+  db.collection("status").onSnapshot(s => {
+    clearTimeout(warte);
+    for (const k in stand) delete stand[k];
+    s.docs.forEach(d => { stand[d.id] = d.data(); });
+    if (!s.metadata.fromCache && !bereit){ bereit = true; melde(""); }
+    haken();
+  }, weg);
+})();
+}
+</script>
+</body>
+</html>

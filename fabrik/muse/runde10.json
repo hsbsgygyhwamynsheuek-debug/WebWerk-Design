@@ -1,0 +1,22 @@
+{
+ "_hinweis": "Fortsetzung von k71, auf Wunsch aus den Kommentaren. FERTIG am 30.12.: Szene 1 (9 Credits, 27.12.) und Szene 2 (9 Credits, 30.12., Richards Ja). Statt zwei weiterer Szenen eine dichte mit vier Einstellungen.",
+ "k76-zwanzig-cent-2": {
+  "titel": "Zwanzig Cent, Teil 2",
+  "hook": "Sie hatte nur 20 Cent",
+  "frage": "Hättest du ihm geholfen?",
+  "jobs": [
+   "1e958959-e024-494e-9752-b09529beb4fd",
+   "82b59ba3-8592-4a30-a6dd-ff5578280e05"
+  ],
+  "szenen": [
+   "Reicher Mann 'Du hast kein Geld!' (Start 1,25 s), Maedchen 'Ich hab nur zwanzig Cent.', Baeckerin geruehrt",
+   "Marke 'Am selben Abend': Er steht im Schneesturm in der Tuer 'Bitte, ich hab kein Geld.' / Baeckerin 'Sie schon wieder?' / Maedchen schiebt die Muenze hin 'Ich zahle fuer ihn.' / sein Gesicht, Traene 'Warum hilfst du mir?'"
+  ],
+  "schleife": "Sein weinendes Gesicht springt auf sein wuetendes 'Du hast kein Geld!' - wirkt wie seine Erinnerung",
+  "prompt_szene_2": "siehe Erkenntnis in GELERNT 50: neun Sekunden, vier Einstellungen, je ein kurzer Satz, Szene 1 als Videoreferenz",
+  "schnittplan": "fabrik/muse/dicht/k76.json",
+  "datei": "fabrik/fertig/970-k76-zwanzig-cent-2.mp4",
+  "wann": "Freitag, 1.1.2027, 18:30 Uhr (TikTok, allein an diesem Abend)",
+  "tiktok": "Er hat das Mädchen mit zwanzig Cent ausgelacht. Am selben Abend stand er selbst ohne Geld in der Tür. ❄️ Hättest du ihm geholfen? 👇 #geschichte #karma #bäckerei #kurzgeschichte #kianimation"
+ }
+}

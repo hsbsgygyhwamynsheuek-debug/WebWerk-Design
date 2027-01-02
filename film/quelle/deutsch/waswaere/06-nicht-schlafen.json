@@ -1,0 +1,70 @@
+{
+ "tag": "WAS WÄRE, WENN #6",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 90,
+ "pink": [
+  "schlaf",
+  "elf",
+  "tage",
+  "sekundenschlaf",
+  "rekord",
+  "kommentare",
+  "halluzinationen"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du eine Woche lang nicht schläfst?",
+   "typ": "uhr",
+   "h": "7 TAGE WACH?",
+   "liste": [
+    "TAG 1",
+    "TAG 3",
+    "TAG 7"
+   ],
+   "m": "ruhig"
+  },
+  {
+   "text": "Ein Schüler hat das wirklich gemacht. Wie lange er durchhielt, am Ende.",
+   "typ": "punkt",
+   "h": "DER REKORD",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Schon nach einer Nacht ohne Schlaf lässt deine Konzentration deutlich nach.",
+   "typ": "akku",
+   "h": "1. KONZENTRATION",
+   "von": 100,
+   "bis": 40
+  },
+  {
+   "text": "Zweitens: Dein Gehirn holt sich Sekundenschlaf. Du schläfst kurz ein, ohne es zu merken.",
+   "typ": "allein",
+   "h": "2. SEKUNDENSCHLAF"
+  },
+  {
+   "text": "Drittens: Nach mehreren Tagen kommen oft Halluzinationen und Gedächtnislücken.",
+   "typ": "spiegel",
+   "h": "3. HALLUZINATIONEN",
+   "m": "peak"
+  },
+  {
+   "text": "Der Schüler Randy Gardner blieb neunzehnhundertvierundsechzig elf Tage wach. Bitte nicht nachmachen.",
+   "typ": "zahl",
+   "h": "11 TAGE WACH",
+   "gross": "0",
+   "von": 0,
+   "bis": 11,
+   "nach": " TAGE"
+  },
+  {
+   "text": "Wie viele Stunden schläfst du? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE STUNDEN?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

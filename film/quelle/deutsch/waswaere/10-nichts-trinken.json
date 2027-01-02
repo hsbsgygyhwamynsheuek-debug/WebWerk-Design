@@ -1,0 +1,74 @@
+{
+ "tag": "WAS WÄRE, WENN #10",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 88,
+ "pink": [
+  "trinken",
+  "drei",
+  "tage",
+  "wasser",
+  "prozent",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du drei Tage lang nichts trinkst?",
+   "typ": "uhr",
+   "h": "3 TAGE OHNE WASSER?",
+   "liste": [
+    "TAG 1",
+    "TAG 2",
+    "TAG 3"
+   ],
+   "m": "ruhig"
+  },
+  {
+   "text": "Schon an Tag eins passiert etwas, das du unterschätzt. Dazu gleich.",
+   "typ": "punkt",
+   "h": "TAG 1",
+   "pill": "GLEICH"
+  },
+  {
+   "text": "Dein Körper besteht zu etwa sechzig Prozent aus Wasser.",
+   "typ": "zahl",
+   "h": "DEIN KÖRPER",
+   "gross": "0",
+   "von": 0,
+   "bis": 60,
+   "nach": "%"
+  },
+  {
+   "text": "Erstens: Schon bei wenig Wassermangel bekommst du Kopfschmerzen und kannst dich schlechter konzentrieren.",
+   "typ": "akku",
+   "h": "1. KOPF LEER",
+   "von": 100,
+   "bis": 60
+  },
+  {
+   "text": "Zweitens: Dein Herz muss schneller schlagen, weil dein Blut dicker wird.",
+   "typ": "graph",
+   "h": "2. HERZ RAST",
+   "zeige": "welle",
+   "t1": "PULS",
+   "x1": "TAG 1",
+   "x2": "TAG 2"
+  },
+  {
+   "text": "Drittens: Nach etwa drei Tagen wird es lebensgefährlich.",
+   "typ": "zahl",
+   "h": "3. LEBENSGEFAHR",
+   "gross": "3 TAGE",
+   "m": "peak"
+  },
+  {
+   "text": "Also: Trink genug. Wie viele Gläser schaffst du am Tag? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE GLÄSER?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

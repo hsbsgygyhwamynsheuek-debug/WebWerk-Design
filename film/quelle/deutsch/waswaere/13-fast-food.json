@@ -1,0 +1,71 @@
+{
+ "tag": "WAS WÄRE, WENN #13",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "moll",
+ "bpm": 94,
+ "pink": [
+  "monat",
+  "fast",
+  "food",
+  "kilo",
+  "kommentare",
+  "energie"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du einen Monat lang nur Fast Food isst?",
+   "typ": "zahl",
+   "h": "30 TAGE FAST FOOD?",
+   "m": "ruhig",
+   "gross": "30 TAGE"
+  },
+  {
+   "text": "Ein Mann hat das wirklich gemacht. Sein Ergebnis kommt am Ende.",
+   "typ": "punkt",
+   "h": "DAS EXPERIMENT",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Du würdest dich oft müde und schlapp fühlen.",
+   "typ": "akku",
+   "h": "1. MÜDE",
+   "von": 100,
+   "bis": 20
+  },
+  {
+   "text": "Zweitens: Deine Stimmung schwankt stärker, weil der Zucker hoch und runter geht.",
+   "typ": "graph",
+   "h": "2. ACHTERBAHN",
+   "zeige": "welle",
+   "t1": "ZUCKER",
+   "x1": "TAG 1",
+   "x2": "TAG 30"
+  },
+  {
+   "text": "Drittens: Für den Film Super Size Me nahm Morgan Spurlock so in einem Monat rund elf Kilo zu.",
+   "typ": "zahl",
+   "h": "3. ERGEBNIS",
+   "gross": "0",
+   "von": 0,
+   "bis": 11,
+   "nach": " KG",
+   "m": "peak"
+  },
+  {
+   "text": "Ab und zu ist okay. Jeden Tag eher nicht.",
+   "typ": "zweiwege",
+   "h": "AB UND ZU",
+   "t1": "JEDEN TAG",
+   "t2": "AB UND ZU"
+  },
+  {
+   "text": "Was ist dein Lieblingsessen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN FAVORIT?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

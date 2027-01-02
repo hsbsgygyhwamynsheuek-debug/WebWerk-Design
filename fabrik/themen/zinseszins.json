@@ -1,0 +1,57 @@
+{
+ "kopf": "GELD ERKLÄRT",
+ "ohne_kurse": true,
+ "saetze": [
+  {
+   "szene": "karte",
+   "text": "Hundert Euro im Monat. Nach dreißig Jahren hast du hundertsiebzehntausend Euro.",
+   "k": {
+    "oben": "100 € IM MONAT",
+    "zaehl": {
+     "von": 0,
+     "bis": 116945,
+     "nach": " €"
+    },
+    "unten": "nach 30 Jahren",
+    "farbe": "#2ee6a0"
+   },
+   "sprich": "Hundert Euro im Monat. Nach dreißig Jahren hast du hundertsiebzehntausend Euro."
+  },
+  {
+   "szene": "karte",
+   "text": "Eingezahlt hast du davon nur sechsunddreißigtausend.",
+   "k": {
+    "oben": "SELBST EINGEZAHLT",
+    "gross": "36.000 €"
+   },
+   "sprich": "Eingezahlt hast du davon nur sechsunddreißigtausend."
+  },
+  {
+   "szene": "karte",
+   "text": "Der Rest sind Zinsen auf deine Zinsen. Das nennt man Zinseszins.",
+   "k": {
+    "oben": "DER REST",
+    "gross": "+81.000 €",
+    "unten": "Zinseszins",
+    "farbe": "#2ee6a0"
+   },
+   "sprich": "Der Rest sind Zinsen auf deine Zinsen. Das nennt man Zinseszins."
+  },
+  {
+   "szene": "karte",
+   "text": "Gerechnet mit sieben Prozent im Jahr. Das ist ein Beispiel, keine Garantie.",
+   "k": {
+    "oben": "ANGENOMMEN",
+    "gross": "7 % / Jahr",
+    "unten": "nicht garantiert",
+    "farbe": "#ffd23f"
+   },
+   "sprich": "Gerechnet mit sieben Prozent im Jahr. Das ist ein Beispiel, keine Garantie."
+  },
+  {
+   "szene": "ende",
+   "text": "Folg mir, jeden Tag kommt ein neuer Börsen-Begriff.",
+   "sprich": "Folg mir, jeden Tag kommt ein neuer Börsen-Begriff."
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blankwerk Autopflege</title>
+<meta name="claude:search" content="Musterseite für eine Autopflege: Beim Scrollen wird ein verdrecktes blaues Auto eingeschäumt und sauber gespült. Dazu Preise nach Autogröße, Vorher-Nachher-Bilder, ein Otter als Maskottchen und ein Formular für Terminanfragen. Der Betrieb ist erfunden, die Seite zeigt Handwerksbetrieben, wie ihre Website aussehen könnte.">
+<meta name="description" content="Handwäsche, Innenreinigung und Lackpolitur mit festen Preisen. Musterseite von WebWerk Design.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+/* Farben kommen vom Motiv: Lackblau, Waschhalle, Schaum, Schwamm */
+:root{color-scheme:light;--halle:#07090c;--blau:#1450c8;--tief:#0c2f7a;--gelb:#ffd326;--schaum:#fff;--nebel:#e9eef7;--ink:#10151f;--leise:#4a5568;--linie:#c9d3e4;--rand:clamp(16px,4vw,48px);--ease:cubic-bezier(.32,.72,0,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--schaum);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-weight:800;font-stretch:112%;line-height:1.06;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,3.3vw,48px)}h2{font-size:clamp(30px,3.6vw,48px)}
+h3{font-size:20px;line-height:1.25;font-weight:700;margin:0}
+p{margin:0;text-wrap:pretty}a{color:inherit}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--gelb);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.in{max-width:1240px;margin:auto;padding-inline:var(--rand)}
+.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:0;border-radius:999px;background:var(--gelb);color:var(--ink);font:700 17px/1.2 Archivo,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .16s var(--ease),background .16s}
+.knopf:active{transform:scale(.97)}
+@media(hover:hover){.knopf:hover{background:#ffe065}}
+
+.muster{background:var(--gelb);font-size:14px;line-height:1.4;padding:8px var(--rand);text-align:center}
+.muster a{font-weight:700;display:inline-block;padding-block:4px}
+header{position:sticky;top:0;z-index:9;background:var(--halle);color:#fff}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.marke{font-weight:800;font-stretch:120%;font-size:20px;letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;min-height:44px}
+nav{display:flex;gap:4px;align-items:center}
+nav a{padding:12px;text-decoration:none;font-weight:600;font-size:16px}
+nav a.tel{white-space:nowrap}
+@media(hover:hover){nav a:hover{text-decoration:underline;text-underline-offset:6px}}
+@media(max-width:760px){nav a:not(.tel){display:none}}
+
+/* Wasch-Szene: 340vh hoch, die Buehne bleibt stehen, der Rest macht das Scrollen */
+#wasch{height:340vh;background:var(--halle);color:#fff}
+.buehne{position:sticky;top:64px;height:calc(100vh - 64px);height:calc(100svh - 64px);overflow:hidden;display:grid;grid-template-columns:minmax(0,38%) minmax(0,62%);align-items:center}
+.text{padding-left:max(var(--rand),calc((100vw - 1240px)/2 + var(--rand)));position:relative;z-index:3;display:grid;gap:24px;justify-items:start}
+.text p{font-size:18px;color:#d5dced;max-width:34ch}
+.stand{display:flex;gap:16px;padding:0;margin:0;list-style:none;font-weight:700;font-size:16px;color:#8d99b3}
+.stand li{padding-top:8px;border-top:3px solid #2b3448;min-width:84px;transition:color .25s,border-color .25s}
+.stand li.an{color:#fff;border-color:var(--gelb)}
+.bild{position:relative;aspect-ratio:4/3;width:min(100%,calc((100vh - 64px)*1.333));justify-self:center;align-self:center;max-width:none;
+ -webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 12%,#000 84%,transparent);-webkit-mask-composite:source-in;
+ mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent),linear-gradient(transparent,#000 12%,#000 84%,transparent);mask-composite:intersect}
+.bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#schaum,#sauber{clip-path:inset(0 100% 0 0);will-change:clip-path}
+.bild .strahl{inset:-4% auto -4% 0;width:46%;height:108%;object-fit:fill;opacity:0;will-change:transform}
+@media(max-width:860px){
+ .buehne{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-items:start}
+ .text{padding:32px var(--rand) 0;gap:16px}
+ .bild{width:min(114vw,calc((100svh - 390px)*1.4));align-self:center;justify-self:center}
+}
+@media(max-width:860px) and (max-height:560px){.text p{display:none}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}#wasch{height:auto}.buehne{position:static;height:auto;padding-block:32px}
+ #schaum,.strahl,.stand{display:none}#sauber{clip-path:inset(0 0 0 50%)!important}*{transition:none!important}}
+
+section.teil{padding-block:clamp(64px,9vw,112px)}
+.kopf{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end;margin-bottom:32px}
+/* Autogroesse */
+.groesse{display:flex;border:2px solid var(--ink);border-radius:999px;padding:4px;margin:0}
+.groesse legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.groesse label{position:relative;cursor:pointer}
+.groesse input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.groesse span{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;font-weight:700;font-size:16px;transition:background .18s,color .18s}
+.groesse input:checked+span{background:var(--ink);color:#fff}
+.groesse input:focus-visible+span{outline:3px solid var(--blau);outline-offset:2px}
+/* Preise als Tafel */
+.tafel{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.tafel li{display:grid;grid-template-columns:minmax(0,1fr) 130px 170px 140px;gap:24px;align-items:center;padding-block:24px;border-bottom:1px solid var(--linie)}
+.tafel p{color:var(--leise);margin-top:4px;max-width:52ch}
+.dauer{color:var(--leise)}
+.preis{font-weight:800;font-stretch:112%;font-size:clamp(30px,3.6vw,48px);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;text-align:right}
+.waehl{min-height:48px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:999px;font:700 16px Archivo,system-ui,sans-serif;padding:0 20px;cursor:pointer;transition:background .16s,color .16s,transform .16s var(--ease)}
+.waehl:active{transform:scale(.97)}
+@media(hover:hover){.waehl:hover{background:var(--ink);color:#fff}}
+@media(max-width:860px){.tafel li{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}.tafel .dauer{grid-row:2;align-self:center}.tafel .preis{grid-row:1;grid-column:2;align-self:start}.waehl{grid-row:2;grid-column:2}}
+@media(max-width:420px){.groesse{width:100%}.groesse label{flex:auto}.groesse span{justify-content:center;padding:0 8px}}
+
+#beweis{background:var(--nebel)}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,3vw,48px)}
+figure{margin:0}
+.halb{position:relative}
+.halb img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:16px}
+.schild{display:grid;grid-template-columns:1fr 1fr;font-weight:700;padding-top:12px}
+.schild span:last-child{color:var(--blau)}
+figcaption p{color:var(--leise);margin-top:4px;max-width:52ch}
+@media(max-width:700px){.paar{grid-template-columns:minmax(0,1fr)}}
+
+#otto{background:var(--blau);color:#fff;overflow:clip}
+#otto .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:32px;align-items:end}
+#otto .worte{padding-block:clamp(64px,9vw,112px);display:grid;gap:24px;justify-items:start;align-self:center}
+#otto p{font-size:18px;max-width:46ch}
+#otto img{width:min(100%,380px);justify-self:center;margin-top:48px;margin-bottom:-56px}
+@media(max-width:700px){#otto .in{grid-template-columns:minmax(0,1fr);gap:0}#otto .worte{padding-bottom:0}#otto img{width:250px;margin-top:32px;margin-bottom:-40px}}
+
+.zwei{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}
+@media(max-width:860px){.zwei{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:16px;margin-top:32px}
+form label{display:grid;gap:8px;font-weight:700}
+.neben{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:480px){.neben{grid-template-columns:minmax(0,1fr)}}
+input[type=text],input[type=tel],input[type=date],select{width:100%;min-height:52px;font:500 17px Archivo,system-ui,sans-serif;color:var(--ink);background:#fff;border:2px solid #7d8aa3;border-radius:12px;padding:0 12px}
+input:focus,select:focus{border-color:var(--blau)}
+form .knopf{justify-self:start;background:var(--blau);color:#fff}
+@media(hover:hover){form .knopf:hover{background:var(--tief)}}
+#antwort{background:var(--nebel);border-radius:16px;padding:24px;display:grid;gap:8px}
+#antwort[hidden]{display:none}
+.klein{color:var(--leise);font-size:16px}
+details{border-bottom:1px solid var(--linie)}
+.fragen{border-top:3px solid var(--ink);margin-top:32px}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:20px 40px 20px 0;list-style:none;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:8px;top:50%;width:10px;height:10px;border:solid var(--blau);border-width:0 3px 3px 0;transform:translateY(-70%) rotate(45deg);transition:transform .2s var(--ease)}
+details[open] summary::after{transform:translateY(-20%) rotate(225deg)}
+details p{padding-bottom:24px;color:var(--leise);max-width:58ch}
+#clip{background:var(--nebel)}
+#clip .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px clamp(32px,6vw,96px);align-items:center}
+#clip p{margin-top:16px;max-width:46ch;font-size:18px}
+#clip video{width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:var(--halle);display:block}
+@media(max-width:700px){#clip .in{grid-template-columns:minmax(0,1fr)}#clip video{max-width:340px;margin:auto}}
+footer{background:var(--halle);color:#d5dced;padding-block:64px}
+footer .zwei{align-items:start}
+footer h2{font-size:20px;letter-spacing:0;color:#fff;margin-bottom:8px}
+footer h2:not(:first-child){margin-top:32px}
+footer p{font-size:16px;max-width:62ch}
+footer p+p{margin-top:12px}
+</style>
+</head>
+<body>
+<p class="muster">Das ist eine Musterseite von <a href="#impressum">WebWerk Design</a>. Den Betrieb gibt es nicht, die Preise sind Beispiele.</p>
+<header><div class="in">
+ <a class="marke" href="#wasch">Blankwerk</a>
+ <nav aria-label="Hauptmenü"><a href="#preise">Preise</a><a href="#beweis">Ergebnisse</a><a href="#fragen">Fragen</a><a class="tel" href="#termin">Termin anfragen</a></nav>
+</div></header>
+
+<main>
+<section id="wasch" aria-label="Vom Dreck zum Glanz">
+ <div class="buehne">
+  <div class="text">
+   <h1>Handwäsche, bis sich die Lampen im Lack spiegeln</h1>
+   <p id="satz">Feldweg, Regen, drei Wochen Winter. Scrollen Sie, dann waschen wir.</p>
+   <ul class="stand" aria-hidden="true"><li class="an">Dreckig</li><li>Schaum</li><li>Sauber</li></ul>
+   <a class="knopf" href="#termin">Termin anfragen</a>
+  </div>
+  <div class="bild" role="img" aria-label="Ein blauer Kombi in der Waschhalle: erst voller Schlamm, dann eingeschäumt, dann glänzend sauber">
+   <img src="dreck.webp" alt="" width="1280" height="960" fetchpriority="high">
+   <img id="schaum" src="schaum.webp" alt="" width="1280" height="960">
+   <img id="sauber" src="sauber.webp" alt="" width="1280" height="960">
+   <img class="strahl" id="s1" src="band.webp" alt="" width="640" height="960">
+   <img class="strahl" id="s2" src="wasser.webp" alt="" width="640" height="960">
+  </div>
+ </div>
+</section>
+
+<section class="teil" id="preise"><div class="in">
+ <div class="kopf"><h2>Was kostet mein Auto?</h2>
+  <fieldset class="groesse"><legend>Autogröße</legend>
+   <label><input type="radio" name="g" id="g0" value="0"><span>Kleinwagen</span></label>
+   <label><input type="radio" name="g" id="g1" value="1" checked><span>Kombi</span></label>
+   <label><input type="radio" name="g" id="g2" value="2"><span>SUV, Bus</span></label>
+  </fieldset></div>
+ <ul class="tafel" id="tafel"></ul>
+</div></section>
+
+<section class="teil" id="beweis"><div class="in">
+ <div class="kopf"><h2>Links wie gebracht, rechts wie abgeholt</h2></div>
+ <div class="paar">
+  <figure><div class="halb"><img loading="lazy" src="felge.webp" width="1200" height="800" alt="Autofelge, links mit braunem Bremsstaub und Schlamm, rechts silbern glänzend"></div>
+   <div class="schild"><span>Vorher</span><span>Nachher</span></div>
+   <figcaption><p>Bremsstaub frisst sich in den Klarlack. Wir lösen ihn an und gehen mit dem Pinsel in jede Ecke.</p></figcaption></figure>
+  <figure><div class="halb"><img loading="lazy" src="sitz.webp" width="1200" height="800" alt="Autositz, links mit Krümeln und Kaffeefleck, rechts hell und sauber"></div>
+   <div class="schild"><span>Vorher</span><span>Nachher</span></div>
+   <figcaption><p>Kaffee, Krümel, Hundehaare. Erst saugen, dann mit Wasser ausspülen und absaugen.</p></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="otto"><div class="in">
+ <div class="worte"><h2>„An der Ostsee waren Sie im Juli. Der Sand ist immer noch da.“</h2>
+  <p>Otto prüft jeden Kofferraum. Er findet auch das Bonbon unter dem Kindersitz.</p>
+  <a class="knopf" href="#termin" data-w="1">Innenreinigung anfragen</a></div>
+ <img loading="lazy" src="otter.webp" width="712" height="1210" alt="Otto, ein Otter in oranger Latzhose mit blauer Kappe, hält einen gelben Schwamm und zeigt den Daumen nach oben">
+</div></section>
+
+<section class="teil"><div class="in zwei">
+ <div id="termin"><h2>Wann passt es Ihnen?</h2>
+  <form id="f">
+   <label>Leistung<select id="leistung"></select></label>
+   <div class="neben"><label>Autogröße<select id="auto"><option value="0">Kleinwagen</option><option value="1" selected>Kombi</option><option value="2">SUV, Bus</option></select></label>
+   <label>Wunschtag<input type="date" id="tag" required></label></div>
+   <div class="neben"><label>Name<input type="text" id="name" autocomplete="name" required></label>
+   <label>Telefon<input type="tel" id="tel" autocomplete="tel" required></label></div>
+   <button class="knopf" type="submit">Anfrage senden</button>
+   <div id="antwort" role="status" hidden></div>
+  </form></div>
+ <div id="fragen"><h2>Vorher gefragt</h2>
+  <div class="fragen">
+   <details open><summary>Muss ich beim Auto bleiben?</summary><p>Nein. Schlüssel abgeben, wir rufen an, wenn es fertig ist.</p></details>
+   <details><summary>Geht der Hundegeruch raus?</summary><p>Meistens ja. Sitzt er im Polster, reicht Saugen nicht, dann spülen wir die Sitze aus. Das sagen wir Ihnen vorher.</p></details>
+   <details><summary>Was ist mit Kratzern?</summary><p>Feine Waschkratzer poliert man weg. Was Sie mit dem Fingernagel spüren, muss zum Lackierer.</p></details>
+   <details><summary>Und wenn es regnet?</summary><p>Wir waschen in der Halle. Der Termin bleibt.</p></details>
+   <details><summary>Wie kann ich bezahlen?</summary><p>Bar oder mit Karte, wenn Sie das Auto abholen. Den Preis kennen Sie vorher.</p></details>
+  </div></div>
+</div></section>
+<section class="teil" id="clip"><div class="in">
+ <div><h2>Und so sieht die Werbung dazu aus</h2>
+  <p>Zehn Sekunden im Hochformat, für Instagram, TikTok oder den WhatsApp-Status. Der Clip gehört zur Musterseite und zeigt, was ich außer der Website noch mache.</p></div>
+ <video controls playsinline preload="none" poster="clip.webp" width="1080" height="1920" aria-label="Werbeclip: Ein verdrecktes Auto wird eingeschäumt, abgespült und glänzt"><source src="clip.mp4" type="video/mp4"></video>
+</div></section>
+</main>
+
+<footer><div class="in zwei">
+ <div id="impressum"><h2>Impressum</h2>
+  <p>Angaben gemäß § 5 DDG<br>Richard Baumgart<br>Illmitzer Dorfstraße 9<br>07751 Jena</p>
+  <p>Telefon: <a href="tel:+4915172678183">0151 72678183</a><br>E-Mail: <a href="mailto:richardbaumgart65@gmail.com">richardbaumgart65@gmail.com</a></p>
+  <p>Der Anbieter ist minderjährig. Verträge brauchen die Zustimmung der Erziehungsberechtigten.</p>
+  <h2>Musterbetrieb</h2>
+  <p>„Blankwerk“ ist erfunden. Leistungen, Preise und Abläufe zeigen nur, wie eine Website für eine Autopflege aussehen kann.</p></div>
+ <div id="datenschutz"><h2>Datenschutz</h2>
+  <p>Verantwortlich ist Richard Baumgart, Anschrift siehe Impressum.</p>
+  <p>Diese Seite setzt keine Cookies, zählt keine Besucher und lädt nichts von fremden Servern. Was Sie in das Formular eintragen, bleibt in Ihrem Browser und wird nicht verschickt.</p>
+  <p>Beim Aufruf verarbeitet der Hostinganbieter technisch nötige Daten wie die IP-Adresse (Art. 6 Abs. 1 lit. f DSGVO). Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Widerspruch und können sich bei einer Datenschutzbehörde beschweren.</p>
+  <h2>Bilder</h2>
+  <p>Alle Bilder auf dieser Seite sind mit künstlicher Intelligenz erzeugt (Hinweis nach Art. 50 der Verordnung (EU) 2024/1689). Auf einer echten Kundenseite stehen echte Fotos des Betriebs.</p></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+/* Leistungen: Name, Beschreibung, Dauer, Preise fuer Kleinwagen/Kombi/SUV */
+const L=[['Handwäsche','Vorwäsche mit Schaum, zwei Eimer, Felgen, Türrahmen, trocken gewischt.','1 Stunde',[29,35,42]],
+['Innenreinigung','Saugen, Scheiben, Armaturen, Sitze ausspülen, Kofferraum.','3 Stunden',[79,95,119]],
+['Innen und außen','Beides an einem Tag. Morgens bringen, nachmittags holen.','4 Stunden',[99,119,149]],
+['Lackpolitur','Feine Kratzer raus, danach Wachs für ungefähr ein halbes Jahr.','1 bis 2 Tage',[249,299,369]]];
+$('tafel').innerHTML=L.map((l,i)=>`<li><div><h3>${l[0]}</h3><p>${l[1]}</p></div><span class="dauer">${l[2]}</span><span class="preis" id="p${i}"></span><button class="waehl" data-w="${i}" aria-label="${l[0]} auswählen">Auswählen</button></li>`).join('');
+$('leistung').innerHTML=L.map((l,i)=>`<option value="${i}">${l[0]}</option>`).join('');
+const preise=g=>L.forEach((l,i)=>$('p'+i).textContent=l[3][g]+' €');
+preise(1);
+document.querySelectorAll('[name=g]').forEach(r=>r.addEventListener('change',()=>{preise(r.value);$('auto').value=r.value}));
+$('auto').addEventListener('change',e=>{$('g'+e.target.value).checked=true;preise(e.target.value)});
+document.querySelectorAll('[data-w]').forEach(b=>b.addEventListener('click',()=>{$('leistung').value=b.dataset.w;$('termin').scrollIntoView()}));
+const d=new Date();$('tag').min=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+$('f').addEventListener('submit',e=>{e.preventDefault();const l=L[$('leistung').value],a=$('antwort'),t=new Date($('tag').value+'T12:00');
+ const h=document.createElement('h3'),p=document.createElement('p');
+ h.textContent=`${l[0]} am ${t.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long'})}, ${l[3][$('auto').value]} €`;
+ p.textContent='Auf Ihrer eigenen Seite käme diese Anfrage jetzt bei Ihnen an. Hier wurde nichts verschickt, es ist die Musterseite.';
+ a.replaceChildren(h,p);a.hidden=false;a.scrollIntoView({block:'nearest'})});
+
+/* Wasch-Szene: Scrollweg 0..1. Erst zieht der Schaum durch, dann das Wasser. */
+const W=$('wasch'),S=[...document.querySelectorAll('.stand li')],satz=$('satz'),
+ T=['Feldweg, Regen, drei Wochen Winter. Scrollen Sie, dann waschen wir.','Der Schaum löst den Dreck, bevor ein Schwamm den Lack berührt.','Abgespült, getrocknet, fertig. So holen Sie ihn ab.'];
+let wo=-1,offen=false;
+const k=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a)));
+const wisch=(bild,strahl,t)=>{ /* t 0..1: Kante laeuft von links nach rechts, der Strahl deckt sie zu */
+ const x=-20+t*140;bild.style.clipPath=`inset(0 ${100-Math.min(100,Math.max(0,x))}% 0 0)`;
+ strahl.style.transform=`translateX(${(x-23)/46*100}%)`;strahl.style.opacity=t>0&&t<1?1:0};
+const male=()=>{offen=false;const r=W.getBoundingClientRect(),p=k(-r.top+64,0,r.height-innerHeight);
+ const a=k(p,.06,.44),b=k(p,.54,.92);wisch($('schaum'),$('s1'),a);wisch($('sauber'),$('s2'),b);
+ const n=b>.5?2:a>.5?1:0;if(n!==wo){wo=n;S.forEach((s,i)=>s.classList.toggle('an',i===n));satz.textContent=T[n]}};
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const los=()=>{if(!offen){offen=true;requestAnimationFrame(male)}};
+ addEventListener('scroll',los,{passive:true});addEventListener('resize',los);male()}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

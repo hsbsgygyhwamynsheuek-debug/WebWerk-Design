@@ -1,0 +1,66 @@
+{
+ "tag": "WAS WÄRE, WENN #34",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 96,
+ "pink": [
+  "social",
+  "media",
+  "stunden",
+  "tage",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du ein Jahr lang kein Social Media benutzt?",
+   "typ": "handy",
+   "h": "1 JAHR OHNE SOCIAL MEDIA?",
+   "gross": "0",
+   "t1": "APPS",
+   "m": "ruhig"
+  },
+  {
+   "text": "Die Zeit, die du zurückbekommst, ist riesig. Die Zahl kommt am Ende.",
+   "typ": "punkt",
+   "h": "DEINE ZEIT",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Weltweit verbringen Menschen im Schnitt über zwei Stunden pro Tag in sozialen Netzwerken.",
+   "typ": "zahl",
+   "h": "1. PRO TAG",
+   "gross": "2+ STD"
+  },
+  {
+   "text": "Zweitens: Viele berichten, dass sie sich ohne ständiges Vergleichen entspannter fühlen.",
+   "typ": "akku",
+   "h": "2. WENIGER STRESS",
+   "von": 30,
+   "bis": 90
+  },
+  {
+   "text": "Drittens: Zwei Stunden am Tag sind über siebenhundert Stunden im Jahr. Das sind rund dreißig ganze Tage.",
+   "typ": "zahl",
+   "h": "3. IM JAHR",
+   "gross": "0",
+   "von": 0,
+   "bis": 30,
+   "nach": " TAGE",
+   "m": "peak"
+  },
+  {
+   "text": "Was du mit einem ganzen Monat Lebenszeit machen könntest.",
+   "typ": "tuer",
+   "h": "1 MONAT LEBENSZEIT"
+  },
+  {
+   "text": "Wie viele Stunden sind es bei dir? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEINE ZEIT?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

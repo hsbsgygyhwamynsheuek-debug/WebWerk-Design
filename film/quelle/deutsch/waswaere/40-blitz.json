@@ -1,0 +1,68 @@
+{
+ "tag": "WAS WÄRE, WENN #40",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 88,
+ "pink": [
+  "blitz",
+  "grad",
+  "sekunden",
+  "kilometer",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn ein Blitz direkt neben dir einschlägt?",
+   "typ": "zahl",
+   "h": "BLITZ NEBEN DIR?",
+   "gross": "⚡",
+   "m": "ruhig"
+  },
+  {
+   "text": "Es gibt einen Trick, mit dem du merkst, wie nah ein Gewitter ist. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DER TRICK",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Ein Blitz kann rund dreißigtausend Grad heiß werden, heißer als die Oberfläche der Sonne.",
+   "typ": "zahl",
+   "h": "1. SO HEISS",
+   "gross": "30.000 °C"
+  },
+  {
+   "text": "Zweitens: Der Donner ist so laut, weil die Luft explosionsartig heiß wird.",
+   "typ": "graph",
+   "h": "2. DONNER",
+   "zeige": "welle",
+   "t1": "KNALL",
+   "x1": "0",
+   "x2": "1 S"
+  },
+  {
+   "text": "Drittens, der Trick: Zähl die Sekunden zwischen Blitz und Donner und teile durch drei. Das sind ungefähr die Kilometer.",
+   "typ": "uhr",
+   "h": "3. SEKUNDEN ÷ 3",
+   "liste": [
+    "1",
+    "2",
+    "3"
+   ],
+   "m": "peak"
+  },
+  {
+   "text": "Sobald du Donner hörst, such dir sofort Schutz in einem Gebäude oder Auto.",
+   "typ": "allein",
+   "h": "SCHUTZ SUCHEN"
+  },
+  {
+   "text": "Hast du schon mal einen Blitz ganz nah gesehen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "NAH DRAN?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

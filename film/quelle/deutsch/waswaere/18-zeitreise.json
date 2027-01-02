@@ -1,0 +1,63 @@
+{
+ "tag": "WAS WÄRE, WENN #18",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "heroisch",
+ "bpm": 94,
+ "pink": [
+  "zeitreise",
+  "zurück",
+  "fehler",
+  "heute",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du einen Tag in die Vergangenheit reisen könntest?",
+   "typ": "uhr",
+   "h": "1 TAG ZURÜCK?",
+   "liste": [
+    "HEUTE",
+    "GESTERN",
+    "?"
+   ],
+   "m": "ruhig"
+  },
+  {
+   "text": "Die meisten würden etwas ändern. Aber hier ist der Haken. Dazu am Ende.",
+   "typ": "punkt",
+   "h": "DER HAKEN",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Erstens: Du würdest vielleicht einen Fehler rückgängig machen.",
+   "typ": "spiegel",
+   "h": "1. FEHLER WEG"
+  },
+  {
+   "text": "Zweitens: Du würdest dich trauen, etwas zu sagen, das du verschwiegen hast.",
+   "typ": "gruppe",
+   "h": "2. DEN MUT",
+   "modus": "du"
+  },
+  {
+   "text": "Und drittens, der Haken: Genau das kannst du auch heute noch tun.",
+   "typ": "tuer",
+   "h": "3. HEUTE",
+   "m": "peak"
+  },
+  {
+   "text": "Du brauchst keine Zeitmaschine. Du brauchst nur den ersten Schritt.",
+   "typ": "ende",
+   "h": "DER ERSTE SCHRITT"
+  },
+  {
+   "text": "Was würdest du ändern? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "WAS ÄNDERN?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

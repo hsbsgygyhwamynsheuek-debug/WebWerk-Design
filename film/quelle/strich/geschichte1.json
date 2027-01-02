@@ -1,0 +1,109 @@
+{
+ "titel": "Der Lehrer glaubte ihm nicht…",
+ "ende": "Hattest du auch so einen Lehrer? 👇",
+ "beats": [
+  {
+   "wer": "lehrer",
+   "text": "Schon wieder zu spät! Was ist es diesmal?",
+   "shot": "klasse_weit",
+   "lehrer": "wut",
+   "ben": "traurig",
+   "pink": [
+    "spät"
+   ]
+  },
+  {
+   "wer": "ben",
+   "text": "Mein Opa liegt im Krankenhaus. Ich war heute Morgen bei ihm.",
+   "shot": "ben_nah",
+   "lehrer": "wut",
+   "ben": "traurig",
+   "pink": [
+    "krankenhaus"
+   ]
+  },
+  {
+   "wer": "lehrer",
+   "text": "Ach ja? Letzte Woche war es der Bus. Und davor dein Wecker.",
+   "shot": "lehrer_nah",
+   "lehrer": "spott",
+   "ben": "traurig",
+   "pink": [
+    "bus",
+    "wecker"
+   ]
+  },
+  {
+   "wer": "lehrer",
+   "text": "Setz dich. Das gibt einen Eintrag.",
+   "shot": "klasse_weit",
+   "lehrer": "wut",
+   "ben": "traurig",
+   "schlag": true,
+   "klasse": "lachen",
+   "pink": [
+    "eintrag"
+   ]
+  },
+  {
+   "wer": "",
+   "pause": 1.5,
+   "shot": "ben_sitzt",
+   "ben": "traurig",
+   "lehrer": "neutral"
+  },
+  {
+   "wer": "",
+   "pause": 2.6,
+   "shot": "klinik_tuer",
+   "lehrer": "ueberrascht",
+   "ben": "ruhig",
+   "opa": "froh",
+   "karte": "Am Nachmittag…"
+  },
+  {
+   "wer": "opa",
+   "text": "Der Junge kommt jeden Morgen um sechs. Er liest mir vor, damit ich keine Angst habe.",
+   "shot": "klinik_bett",
+   "lehrer": "traurig",
+   "ben": "ruhig",
+   "opa": "froh",
+   "pink": [
+    "sechs",
+    "angst"
+   ]
+  },
+  {
+   "wer": "",
+   "pause": 1.4,
+   "shot": "lehrer_klinik",
+   "lehrer": "traurig"
+  },
+  {
+   "wer": "",
+   "pause": 2.2,
+   "shot": "klasse_weit",
+   "lehrer": "neutral",
+   "ben": "traurig",
+   "karte": "Am nächsten Morgen…",
+   "ben_tuer": true
+  },
+  {
+   "wer": "lehrer",
+   "text": "Setz dich, Ben. Und grüß deinen Opa von mir.",
+   "shot": "lehrer_nah",
+   "lehrer": "sanft",
+   "ben": "traurig",
+   "pink": [
+    "opa"
+   ]
+  },
+  {
+   "wer": "",
+   "pause": 2.4,
+   "shot": "ben_nah",
+   "ben": "laecheln",
+   "lehrer": "sanft"
+  }
+ ]
+}

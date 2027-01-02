@@ -1,0 +1,278 @@
+{
+ "_info": "Runde 4 (Dezember 2026): neuer Pixar-Look, 10 s, Muse Video 2.0, 9:16, Referenzbild 289961da-7370-44ce-968e-d0d0594435ec. Fertigstellen: bash fabrik/muse/fertig.sh <roh.mp4> <name> \"<hook>\" \"<frage>\" [extra]. Hinweis: Der alte Arbeitsname der Paprika wurde hier durch 'Peppo' ersetzt (Grund: GELERNT 30). Neue Prompts beschreiben die Figuren nur.",
+ "videos": [
+  {
+   "roh": 101,
+   "name": "k01-lehrerzimmer",
+   "hook": "Das hätte er nie sehen dürfen",
+   "frage": "Hättest du es verraten?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white school security camera footage, high corner angle, slight fisheye, night. Frame 1 already in motion: 970, the potato boy with round black glasses and teal hoodie, is already tiptoeing into the dark teachers' room, flashlight beam sweeping. At second 2 the beam hits the principal, the tall carrot man with grey mustache, brown jacket and tie, sitting on the floor secretly eating from a huge box of confiscated chips, cheeks full. Both freeze. Both slowly turn their heads and stare directly into the security camera. Principal whispers in German: \"Du hast nichts gesehen.\" 970 whispers deadpan: \"Ich hab nichts gesehen.\" 970 sits down next to him and they both keep eating chips, crunching loudly. Rich sound effects: crunching, creaking floor, tense hum. 9:16 vertical, characters centered. All dialogue in German, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 102,
+   "name": "k02-unsichtbar",
+   "hook": "Dieser Trick klappt immer",
+   "frage": "Hat er es verdient?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, cinematic warm classroom light, shallow depth of field, characters exactly as in the reference image. Format: selfie vlog, handheld phone at arm's length. Frame 1 already talking: Peppo, the red bell pepper boy with black sunglasses and blue hoodie, grins into the phone camera and says fast in German: \"Leute, wenn man sich nicht bewegt, sieht einen der Lehrer nicht.\" He freezes like a statue. Behind him, the principal, the tall carrot man with grey mustache, brown jacket and tie, slowly rises into frame, his face very close behind Peppo's shoulder. Peppo whispers proudly without noticing: \"Komplett unsichtbar.\" The principal says calmly: \"Interessant.\" Peppo's eyes go wide behind his sunglasses, a single sweat drop rolls down, dramatic sting sound. Fast pacing, new camera angle every 2-3 seconds. 9:16 vertical, characters centered. All dialogue in German, short sentences, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 103,
+   "name": "k03-pudding",
+   "hook": "Sie hat es wirklich getan",
+   "frage": "Team 67 oder Team 970?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, busy school cafeteria, warm light, characters exactly as in the reference image. Frame 1: extreme slow-motion close-up of a wobbling chocolate pudding flying through the air, it splats right into the face of 970, the potato boy with round black glasses and teal hoodie, glasses knocked crooked, pudding dripping. Hard cut to normal speed: the whole cafeteria gasps and everyone turns to 67, the shy girl with purple bob, lilac cardigan and freckles, who is still holding the empty spoon, frozen, blushing. 67 says quietly in German: \"Er hat gesagt, Pudding ist kein Essen.\" 970 licks pudding off his face, deadpan: \"Ich nehm's zurück.\" Rich sound effects: whoosh, splat, crowd gasp. Fast cuts. 9:16 vertical, characters centered. All dialogue in German, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 104,
+   "name": "k04-pausenbrot",
+   "hook": "Wer hat ihr Pausenbrot gegessen?",
+   "frage": "Was soll 67 jetzt machen?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: reality-TV confession booth. Frame 1 already emotional: close-up of 67, the shy girl with purple bob, lilac cardigan and freckles, sitting alone in front of a dark curtain under a dramatic spotlight, tears in her eyes, whispering into the camera in German: \"Ich weiss, wer mein Pausenbrot gegessen hat.\" Fast dramatic zoom-in on her face with a loud \"dun dun DUNN\" sting. Hard cut to the school hallway: Peppo, the red bell pepper boy with black sunglasses and blue hoodie, crumbs all over his face, mouth full, says in German: \"Ich war's nicht.\" A whole sandwich slides out of his hoodie and falls to the floor. Dramatic freeze frame on his face. 9:16 vertical, characters centered. All dialogue in German, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 105,
+   "name": "k05-kuehlschrank",
+   "hook": "Öffne niemals diesen Kühlschrank",
+   "frage": "Verraten oder mitessen?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of a dark school cafeteria kitchen at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the potato boy with round black glasses and hoodie is already tiptoeing toward a big steel fridge. He yanks the fridge door open: bright light floods out and inside sits the shy girl with the purple bob and cardigan, squeezed between the shelves, eating chocolate pudding with a spoon, cheeks full. Both freeze. She whispers in German: \"Mach zu.\" She slowly pulls the door shut from the inside. The potato boy turns his head and stares straight into the security camera. Sound: fridge hum, creak, tiny spoon clink. 9:16 vertical, characters centered. German dialogue, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 106,
+   "name": "k06-direktor-tanzt",
+   "hook": "Der Direktor denkt, er ist allein",
+   "frage": "Würdest du mittanzen?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of an empty school gym at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, brown jacket and tie, is alone in the middle of the gym doing a wild, energetic dance with big arm moves and a spin, totally into it. Suddenly he notices the security camera, freezes mid-move and stares straight into the lens. Two seconds of silence. Then he shrugs, points at the camera and dances even harder, finishing with a dramatic pose. Sound: squeaking sneakers, his humming, echo of the gym. 9:16 vertical, character centered. No dialogue except a short German mumble: \"Na und.\" No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 107,
+   "name": "k07-mathetest",
+   "hook": "Er zeigt live seine Mathenote",
+   "frage": "Welche Note war es wirklich?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, cinematic warm classroom light, shallow depth of field, characters exactly as in the reference image. Format: selfie vlog, phone held at arm's length. Frame 1 already talking: the red bell pepper boy with black sunglasses and blue hoodie grins into the phone and says fast in German: \"Leute, ich zeig euch live meinen Mathetest. Wie immer eine Eins.\" He flips a test paper toward himself and reads it. His sunglasses slowly slide down his nose, revealing wide, horrified eyes. He whispers in German: \"Kamera aus.\" The phone tilts away and falls, the image spins to the ceiling. Dramatic sting sound. 9:16 vertical, character centered. German dialogue, short, clear lip-sync. No readable text on the paper, no on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 108,
+   "name": "k08-lauter",
+   "hook": "Sie ist die Leiseste der Klasse",
+   "frage": "Wer ist bei euch so?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: close-up of the shy girl with purple bob, lilac cardigan and freckles raising her hand and whispering an answer, barely audible. The principal, the tall carrot man with grey mustache, brown jacket and tie, leans in and says in German: \"Lauter, bitte.\" She takes a deep breath and shouts in German: \"ZWEIUNDVIERZIG!\" A huge comic shockwave blasts through the classroom: papers fly, the potato boy with round glasses tips over backwards with his chair, the principal's mustache and tie blow sideways. Silence. The principal, hair messed up, says calmly: \"Richtig.\" Fast cuts, new camera angle every 2 seconds. 9:16 vertical, characters centered. German dialogue, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 109,
+   "name": "k09-wichteln",
+   "hook": "Schenk das nie einer Kartoffel",
+   "frage": "Wer hat ihm das geschenkt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, cozy classroom Christmas party, fairy lights, warm light, characters exactly as in the reference image. Frame 1 already in motion: the potato boy with round black glasses and teal hoodie excitedly rips open a wrapped secret Santa present, paper flying. Inside is a big plain unbranded bag of potato chips. He freezes. Slow push-in on his face. He slowly turns to the camera and whispers in German, deadpan and shocked: \"Onkel Herbert?\" Behind him the red bell pepper boy with sunglasses and the shy girl with the purple bob cover their mouths. Dramatic \"dun dun\" sound, then silence. 9:16 vertical, characters centered. German dialogue, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 110,
+   "name": "k10-tag100",
+   "hook": "Tag 1 vs. Tag 100",
+   "frage": "Bei welchem Tag bist du?",
+   "extra": [
+    "--marke",
+    "TAG 1@2.5-3.96",
+    "--marke",
+    "TAG 100@3.96-7.5"
+   ],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Two scenes with a hard cut in the middle. Scene 1 (0-4 s), bright morning classroom: the potato boy with round black glasses and teal hoodie sits perfectly upright, neatly lined-up sharpened pencils, writing fast, eager, sparkling eyes, raising his hand. Hard cut. Scene 2 (4-10 s), the same desk in grey afternoon light: the potato boy lies face-down on the desk, glasses crooked, a pencil stuck in his hair, drool, snoring loudly, a tiny bird has built a nest on his head and chirps. He mumbles in German in his sleep: \"Noch fünf Minuten.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 111,
+   "name": "k11-zu-spaet",
+   "hook": "POV: Du kommst 1 Minute zu spät",
+   "frage": "Was machst du jetzt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. First-person point of view. Frame 1 already in motion: a classroom door creaks open. The whole class and the principal, the tall carrot man with grey mustache, brown jacket and tie, slowly turn their heads toward the camera at exactly the same time, eerily synchronized, completely silent, wide eyes. The shy girl with the purple bob blinks once. The red bell pepper boy with sunglasses slowly lowers his sunglasses. Long tense silence, a clock ticks loudly. The principal says quietly in German: \"Guten Morgen.\" The door slowly closes again from the point of view. 9:16 vertical. German dialogue, short, clear lip-sync. No on-screen text, no subtitles, no logos.",
+   "start": 0.5
+  },
+  {
+   "roh": 112,
+   "name": "k12-gedanken",
+   "hook": "Der Direktor kann Gedanken lesen",
+   "frage": "Was würde er bei dir sehen?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, brown jacket and tie, presses a glowing sci-fi mind-reading helmet onto the head of the potato boy with round black glasses. A big glowing thought bubble pops up above the potato boy: a giant wobbling chocolate pudding. The principal frowns sternly. Then a thought bubble pops up above the principal too, showing the exact same giant pudding. They look at each other. Long pause. They both nod slowly and seriously. The principal says in German: \"Mensa. Jetzt.\" Comic sound effects: zap, pop, boing. 9:16 vertical, characters centered. German dialogue, short, clear lip-sync. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 113,
+   "name": "k13-handyverbot",
+   "hook": "Handyverbot – aber nicht für ihn",
+   "frage": "Was hat er gespielt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of a dark teachers' room at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, brown jacket and tie, sits alone at a table next to a big box full of confiscated student phones, playing a game on one of the phones, face lit by the screen, tongue out, tapping wildly. He whispers in German: \"Nur noch ein Level.\" The phone suddenly blasts a loud victory fanfare. He freezes and slowly looks straight up into the security camera. Long silence. He slowly slides the phone back into the box and says quietly in German: \"Ich prüfe das nur.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos.",
+   "start": 0.4
+  },
+  {
+   "roh": 114,
+   "name": "k14-ki-hausaufgabe",
+   "hook": "Er hat vergessen, das zu löschen",
+   "frage": "Welche Note gibst du ihm?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, brown jacket and tie, holds up a homework sheet in front of the class and reads it aloud in German, slowly and sternly: \"Als KI-Sprachmodell kann ich leider...\" The whole class gasps and turns to stare at the potato boy with round black glasses, hair tuft and teal hoodie. He stares back completely deadpan, pushes up his glasses and says in German: \"Das ist mein Stil.\" Behind him the red bell pepper boy with black sunglasses and blue hoodie slowly facepalms. German dialogue, short, clear lip-sync. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 115,
+   "name": "k15-alle-ferien",
+   "hook": "Alle haben Ferien. Nur er nicht.",
+   "frage": "Was hat er angestellt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Frame 1 already in motion: the potato boy with round black glasses, hair tuft and teal hoodie sits completely alone in an empty classroom decorated for Christmas, snow falling outside. Through the window behind him the other students are happily sledding and throwing snowballs. He looks straight into the camera, deadpan, and says in German: \"In dieser Schule haben alle Ferien. Außer mir.\" Behind him the principal, the tall carrot man with grey mustache, brown jacket and tie, slowly rises into frame and drops a huge stack of worksheets on his desk with a thud, saying in German: \"Nachsitzen.\" The potato boy slowly closes his eyes. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 116,
+   "name": "k16-aura",
+   "hook": "So verliert man 1000 Aura",
+   "frage": "Wie viel Aura hat 970 jetzt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: the classroom door bursts open, wind blows, papers fly, and the red bell pepper boy with black sunglasses and blue hoodie walks in in dramatic slow motion, super cool. The students gasp in awe. The shy girl with the purple bob, lilac cardigan and freckles whispers in German: \"Aura.\" Then the potato boy with round black glasses and teal hoodie tries the exact same cool slow-motion entrance, confidently swings the door and bonks his head hard on the door frame, glasses crooked, cartoon stars. The girl says flatly in German: \"Minus tausend Aura.\" 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos.",
+   "start": 0.4
+  },
+  {
+   "roh": 117,
+   "name": "k17-squishy",
+   "hook": "Er wurde als Squishy beschlagnahmt",
+   "frage": "Wo bringt er ihn hin?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, brown jacket and tie, walks along the desks confiscating colorful squishy toys into a box. He reaches the potato boy with round black glasses and teal hoodie and squeezes his soft cheek like a squishy toy, squish, squish. The potato boy says flatly in German: \"Ich bin kein Squishy.\" The principal squeezes once more, nods seriously and says in German: \"Beschlagnahmt.\" He tucks the potato boy under his arm and walks away with him. The shy girl with the purple bob watches with her mouth open. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 118,
+   "name": "k18-tuerchen",
+   "hook": "24 Tage hat er gewartet",
+   "frage": "Verzeihen oder Rache?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, cozy living room at night with Christmas lights, characters exactly as in the reference image. Frame 1 already in motion: the potato boy with round black glasses and teal hoodie excitedly rips open the very last door of a big advent calendar. It is completely empty. He quickly opens the other doors one after another: all empty. He slowly turns around: the red bell pepper boy with black sunglasses and blue hoodie sits on the sofa behind him, his face covered in chocolate, surrounded by a pile of empty golden foil wrappers, chewing. He says in German with his mouth full: \"Frohe Weihnachten.\" 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 119,
+   "name": "k19-weihnachtsmann",
+   "hook": "Der Direktor als Weihnachtsmann",
+   "frage": "Was steht auf ihrem Zettel?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, school Christmas party in the gym with fairy lights, characters exactly as in the reference image. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, wears a Santa Claus costume with a fake white beard, sits on a big chair and reads wish letters from students with a stern face. He reads one aloud in German: \"Ferien bis Ostern.\" He slams a big red stamp on it and says in German: \"Abgelehnt.\" In the waiting line, the shy girl with the purple bob and lilac cardigan slowly hides her own letter behind her back. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 120,
+   "name": "k20-silvester",
+   "hook": "Schlechtester Zeitpunkt für Konfetti",
+   "frage": "Was passiert nach den Ferien?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, snowy schoolyard at night, fireworks in the sky, characters exactly as in the reference image. Frame 1 already in motion: the potato boy with round black glasses and teal hoodie proudly holds a big party popper confetti cannon and counts down in German: \"Drei, zwei, eins!\" He pulls the string and the confetti blasts straight into the face of the principal, the tall carrot man with grey mustache, brown jacket and tie, who has just stepped into frame. The principal stands there completely covered in colorful confetti, a party streamer hanging from his mustache. Silence. He says flatly in German: \"Frohes neues Jahr.\" 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 121,
+   "name": "k21-mein-jahr",
+   "hook": "Sein Jahr dauerte 3 Sekunden",
+   "frage": "Was ist dein Vorsatz?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, New Year's Eve on a snowy balcony, colorful fireworks, characters exactly as in the reference image. Frame 1 already in motion: the potato boy with round black glasses and teal hoodie raises a glass of orange juice toward the fireworks and says confidently in German: \"Das neue Jahr wird mein Jahr.\" At that exact moment a big pile of snow slides off the roof straight onto his head and buries him completely. Only his round glasses stick out of the snow pile. Next to him, the shy girl with the purple bob slowly sips her juice without looking. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 122,
+   "name": "k22-hundeblick",
+   "hook": "Gleicher Blick. Anderes Ergebnis.",
+   "frage": "Unfair oder verdient?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: the shy girl with the purple bob, lilac cardigan and freckles hands in her test and makes huge sparkling puppy eyes at the principal, the tall carrot man with grey mustache, brown jacket and tie. He melts, smiles and sticks a shiny golden star on her sheet. Right behind her, the potato boy with round black glasses and teal hoodie tries the exact same huge puppy eyes, trembling lip. The principal stares at him and says flatly in German: \"Nein.\" Then he sticks the golden star on his own jacket. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 123,
+   "name": "k23-eingesperrt",
+   "hook": "Du und dein Crush, eingesperrt",
+   "frage": "Was sagt sie jetzt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, empty classroom after school, evening light, characters exactly as in the reference image. Frame 1 already in motion: the classroom door clicks shut and locks. The potato boy with round black glasses and teal hoodie rattles the handle, then turns to the shy girl with the purple bob and lilac cardigan, pushes up his glasses and says in German with a hopeful little smile: \"Endlich allein.\" Slowly the principal, the tall carrot man with grey mustache, brown jacket and tie, rises up from behind the teacher's desk with reading glasses and a red pen and says in German: \"Ich bin auch noch hier.\" Both kids freeze. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 124,
+   "name": "k24-schlafrhythmus",
+   "hook": "Mein Schlafrhythmus in den Ferien",
+   "frage": "Wann schläfst du in den Ferien?",
+   "extra": [
+    "--marke",
+    "4 UHR NACHTS@2.5-4.95",
+    "--marke",
+    "12 UHR MITTAGS@4.95-7.5"
+   ],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Frame 1 already in motion: 4 a.m., a dark kid's bedroom lit only by a gaming screen: the potato boy with round black glasses, hair tuft and teal hoodie sits wide awake on his bed with a controller, eyes huge, hyperactive, bouncing, and shouts happily in German: \"Ich bin so wach!\" Hard cut to bright noon in the same bedroom: he lies as a lump under his blanket, a thin ray of sunlight falls through a gap in the curtains onto his face, he hisses like a cartoon vampire, shields his eyes and pulls the blanket over his head, mumbling in German: \"Zu hell.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos, no clocks."
+  },
+  {
+   "roh": 125,
+   "name": "k25-schneeball",
+   "hook": "Sie hat noch nie mitgespielt",
+   "frage": "Wer wird bei euch unterschätzt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, snowy schoolyard in daylight, characters exactly as in the reference image. Frame 1 already in motion: the red bell pepper boy with black sunglasses and blue hoodie and the potato boy with round black glasses and teal hoodie throw tiny, weak snowballs at each other and laugh. Behind them the shy girl with the purple bob, lilac cardigan and freckles quietly packs one snowball, winds up and throws it. It flies like a rocket past the boys and hits the big snowman next to them, which explodes into a cloud of powder snow and covers both boys completely. Silence. Both boys slowly turn to her, white as snowmen. She says shyly in German: \"Entschuldigung.\" 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 126,
+   "name": "k26-ferien-flur",
+   "hook": "Was der Direktor in den Ferien macht",
+   "frage": "Was machen Lehrer in den Ferien wirklich?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of an empty school hallway during the holidays, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the principal, the tall carrot man with grey mustache, brown jacket and tie, looks left and right, sees nobody, sits down on an office chair and rolls at full speed down the long empty hallway, arms spread wide, tie flying, shouting happily in German: \"Ferien!\" He spins in circles at the end of the hallway, stops, and slowly notices the security camera. He straightens his tie and says calmly in German: \"Inspektion.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 127,
+   "name": "k27-gehoert",
+   "hook": "Wenn du in der letzten Reihe flüsterst",
+   "frage": "Wie hören Lehrer das?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: in the very last row the potato boy with round black glasses, hair tuft and teal hoodie leans over to the red bell pepper boy with black sunglasses and blue hoodie and whispers extremely quietly behind his hand in German: \"Der Test wird leicht.\" Far away at the front, the principal, the tall carrot man with grey mustache, brown jacket and tie, keeps writing on the blackboard with his back to the class. Without turning around he says calmly in German: \"Jetzt nicht mehr.\" His chalk snaps in half. Both boys freeze in horror. 9:16 vertical, characters centered. No on-screen text, no writing on the board, no subtitles, no logos.",
+   "start": 0.6
+  },
+  {
+   "roh": 128,
+   "name": "k28-ich-warte",
+   "hook": "Der gefährlichste Satz der Schule",
+   "frage": "Welcher Lehrersatz macht dir Angst?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: a loud chaotic classroom, students chatting, paper planes flying. At the front the principal, the tall carrot man with grey mustache, brown jacket and tie, stands completely still with his arms crossed, staring. One by one the students notice him and go silent, until only the red bell pepper boy with black sunglasses and blue hoodie is still loudly telling a story with big gestures in German: \"Und dann hab ich zu ihm gesagt...\" He slowly notices the silence, turns around and sees the principal staring right at him. The principal says calmly in German: \"Ich warte.\" The pepper boy slowly sinks down in his chair. 9:16 vertical, characters centered. No on-screen text, no subtitles, no logos.",
+   "start": 0.5
+  },
+  {
+   "roh": 129,
+   "name": "k29-gruppenarbeit",
+   "hook": "Gruppenarbeit: Einer macht alles",
+   "frage": "Wer macht bei euch die ganze Arbeit?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: group work. The potato boy with round black glasses, hair tuft and teal hoodie works frantically on a big colorful poster with drawings, sweating, gluing and coloring, while the red bell pepper boy with black sunglasses and blue hoodie sleeps next to him with his feet on the table. The principal, the tall carrot man with grey mustache, brown jacket and tie, walks over. The pepper boy wakes up instantly, grabs the poster, holds it up proudly and says in German: \"Wir haben hart gearbeitet.\" The principal pats the pepper boy on the shoulder and says in German: \"Sehr gut.\" The potato boy slowly turns his head and stares straight into the camera. 9:16 vertical, characters centered. No letters on the poster, no on-screen text, no subtitles, no logos.",
+   "start": 0.5
+  },
+  {
+   "roh": 130,
+   "name": "k30-morgenroutine",
+   "hook": "Er will jetzt Influencer werden",
+   "frage": "Was ist dein Schritt eins?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, bright bathroom in the morning, characters exactly as in the reference image. Format: selfie vlog, the red bell pepper boy with black sunglasses and blue hoodie holds the phone himself and talks into the camera. Frame 1 already in motion: he says confidently in German: \"Morgenroutine eines Gewinners. Schritt eins: kalte Dusche.\" He turns on the shower, gets hit by ice-cold water, yelps, slips on the wet floor and drops out of frame with a loud cartoon crash. A second later only his hand with the phone rises back into frame, sunglasses crooked, hair dripping, and he says weakly in German: \"Schritt zwei: liegen bleiben.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos."
+  },
+  {
+   "roh": 131,
+   "name": "k31-noch-mal",
+   "hook": "Er dachte, keiner sieht es",
+   "frage": "Wie oft hat er geübt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, characters exactly as in the reference image. Format: grainy black-and-white security camera footage of an empty school hallway at night, high corner angle, slight fisheye, no timestamp. Frame 1 already in motion: the red bell pepper boy with black sunglasses and blue hoodie, all alone, practises a super cool entrance: he flings a classroom door open and does a slow-motion walk with a hair flip, but trips over his own feet and falls flat on the floor. He gets up, walks back, takes a deep breath and says to himself in German: \"Noch mal.\" He tries again and the door swings back and bonks him softly. He lies on the floor and says quietly in German: \"Noch mal.\" 9:16 vertical, character centered. No on-screen text, no subtitles, no logos.",
+   "hinweis": "Rohclip hatte bei 6,9-7,5 s Farbe statt Schwarz-Weiss. Vor dem Fertigstellen grau machen: ffmpeg -i 131.mp4 -vf hue=s=0 -c:a copy 131g.mp4"
+  },
+  {
+   "roh": 132,
+   "name": "k32-mannequin",
+   "hook": "Mannequin Challenge im Unterricht",
+   "frage": "Wer hätte als Erster gewackelt?",
+   "extra": [],
+   "prompt": "High-end Pixar-style 3D animation, warm classroom light, characters exactly as in the reference image. Frame 1 already in motion: the whole class is frozen completely still in the middle of action, a mannequin challenge: the red bell pepper boy with black sunglasses frozen mid-jump on a desk, the shy girl with the purple bob frozen in a paper-plane throwing pose, the potato boy with round black glasses frozen mid-sneeze with his eyes squeezed shut. The camera glides slowly through the frozen classroom. The door opens: the principal, the tall carrot man with grey mustache, brown jacket and tie, walks in, looks around confused, then also freezes in a dramatic pose. Silence. Then the potato boy sneezes loudly: \"Hatschi!\" Everyone slowly turns their head and stares at him. 9:16 vertical, characters centered. No music, no on-screen text, no subtitles, no logos."
+  }
+ ]
+}

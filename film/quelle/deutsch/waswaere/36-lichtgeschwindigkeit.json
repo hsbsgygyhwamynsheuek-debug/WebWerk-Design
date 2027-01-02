@@ -1,0 +1,66 @@
+{
+ "tag": "WAS WÄRE, WENN #36",
+ "akzent": "#ffd23f",
+ "tagfarbe": "#000",
+ "cta": "Folg für mehr „Was wäre, wenn“",
+ "tonart": "dunkel",
+ "bpm": 90,
+ "pink": [
+  "licht",
+  "sekunden",
+  "minuten",
+  "jahre",
+  "kommentare"
+ ],
+ "saetze": [
+  {
+   "text": "Was wäre, wenn du mit Lichtgeschwindigkeit reisen könntest?",
+   "typ": "zahl",
+   "h": "SO SCHNELL WIE LICHT?",
+   "gross": "⚡",
+   "m": "ruhig"
+  },
+  {
+   "text": "Selbst dann wäre eine Reise unfassbar lang. Welche, am Ende.",
+   "typ": "punkt",
+   "h": "DIE LÄNGSTE REISE",
+   "pill": "AM ENDE"
+  },
+  {
+   "text": "Licht schafft rund dreihunderttausend Kilometer pro Sekunde.",
+   "typ": "zahl",
+   "h": "PRO SEKUNDE",
+   "gross": "300.000 KM"
+  },
+  {
+   "text": "Erstens: Zum Mond bräuchtest du nur etwa eine Sekunde.",
+   "typ": "zahl",
+   "h": "1. MOND",
+   "gross": "≈ 1 S"
+  },
+  {
+   "text": "Zweitens: Zur Sonne etwa acht Minuten.",
+   "typ": "uhr",
+   "h": "2. SONNE",
+   "liste": [
+    "2 MIN",
+    "5 MIN",
+    "8 MIN"
+   ]
+  },
+  {
+   "text": "Drittens: Bis zum nächsten Stern nach der Sonne bräuchtest du trotzdem über vier Jahre.",
+   "typ": "zahl",
+   "h": "3. NÄCHSTER STERN",
+   "gross": "4,2 JAHRE",
+   "m": "peak"
+  },
+  {
+   "text": "Wohin würdest du reisen? Schreib es in die Kommentare.",
+   "typ": "zahl",
+   "h": "DEIN ZIEL?",
+   "gross": "?",
+   "m": "end"
+  }
+ ]
+}

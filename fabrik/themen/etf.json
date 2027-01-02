@@ -1,0 +1,66 @@
+{
+ "kopf": "GELD ERKLÄRT",
+ "ohne_kurse": true,
+ "saetze": [
+  {
+   "szene": "karte",
+   "text": "Mit einem einzigen Kauf an über tausend Firmen beteiligt. So geht das.",
+   "k": {
+    "oben": "EIN EINZIGER KAUF",
+    "zaehl": {
+     "von": 0,
+     "bis": 1000,
+     "nach": "+"
+    },
+    "unten": "Firmen",
+    "farbe": "#ffd23f"
+   },
+   "sprich": "Mit einem einzigen Kauf an über tausend Firmen beteiligt. So geht das."
+  },
+  {
+   "szene": "karte",
+   "text": "Das nennt man ETF, einen börsengehandelten Fonds.",
+   "k": {
+    "oben": "DAS NENNT MAN",
+    "gross": "ETF",
+    "farbe": "#ffd23f"
+   },
+   "sprich": "Das nennt man E T F, einen börsengehandelten Fonds."
+  },
+  {
+   "szene": "karte",
+   "text": "Ein ETF auf den MSCI World enthält Firmen aus dreiundzwanzig Industrieländern.",
+   "k": {
+    "oben": "BEISPIEL",
+    "gross": "MSCI WORLD",
+    "unten": "Firmen aus 23 Ländern"
+   },
+   "sprich": "Ein E T F auf den M S C I World enthält Firmen aus dreiundzwanzig Industrieländern."
+  },
+  {
+   "szene": "karte",
+   "text": "Geht eine Firma pleite, ist nicht gleich dein ganzes Geld weg.",
+   "k": {
+    "oben": "DER VORTEIL",
+    "gross": "STREUUNG",
+    "farbe": "#2ee6a0"
+   },
+   "sprich": "Geht eine Firma pleite, ist nicht gleich dein ganzes Geld weg."
+  },
+  {
+   "szene": "karte",
+   "text": "Aber auch ein ETF kann fallen. Garantiert ist nichts.",
+   "k": {
+    "oben": "ABER",
+    "gross": "KANN FALLEN",
+    "farbe": "#ff4d5e"
+   },
+   "sprich": "Aber auch ein E T F kann fallen. Garantiert ist nichts."
+  },
+  {
+   "szene": "ende",
+   "text": "Folg mir, jeden Tag kommt ein neuer Börsen-Begriff.",
+   "sprich": "Folg mir, jeden Tag kommt ein neuer Börsen-Begriff."
+  }
+ ]
+}
