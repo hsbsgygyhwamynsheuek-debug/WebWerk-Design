@@ -484,6 +484,7 @@ Tutorial, was neu oder genauer ist als in 52:
   behauptete. Beides ist behoben. Nach jedem Umbau vergleichen: Was lag vorher drin, was liegt jetzt drin? Und einmal abhaken und neu laden.
 - Videos und Texte stehen in `posten/zentrale-videos.json`, Drehbuecher in `posten/zentrale-drehbuecher.json`, die Seite in `posting-zentrale.html`.
 - Gepostet und Aufrufe stehen in der Datenbank der Zentrale, Sammlung `status`, Dokument = id des Videos. Vor jeder Planung dort nachsehen.
+- Vorschaubilder: `bilder.json` in der Zentrale (ein Standbild bei 1 s je Video, 360 px breit, als data-URI).
 - Platz: hoechstens 256 MiB je Version. Die Originale passen nicht alle hinein (327 MiB). Geschichten liegen deshalb im Original oder poliert,
   Gags in 1080x1920 mit x264 crf 27, preset slow (gemessen: SSIM rund 0,99). Nie die Aufloesung verkleinern (Lehre 53).
 - Der Vorrat zaehlt nur Geschichten gegen das Ziel von fuenf. Gags liefen bisher mit rund 200 bis 600 Aufrufen und fuellen nur den zweiten Platz am Tag.

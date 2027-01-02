@@ -179,7 +179,7 @@
 const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let videos = [], ideen = [], db = null, dl = null;
+let videos = [], ideen = [], bilder = {}, db = null, dl = null;
 const stand = {};            // id -> {posted, views} aus der Datenbank
 let schlange = Promise.resolve(); // immer nur ein Speichervorgang gleichzeitig
 let bereit = false;          // erst abhaken lassen, wenn der gespeicherte Stand da ist
@@ -200,7 +200,7 @@ function karte(v){
       <span class="zeit">${v.art === "gag" ? "Kurzer Gag" : "Geschichte"}</span></div>
     <div class="inhalt">
       <button type="button" class="film" data-tu="ansehen" aria-label="${esc(v.titel)} ansehen">
-        <img src="bilder/${esc(v.datei.replace(".mp4",".jpg"))}" alt="Standbild aus „${esc(v.titel)}“" loading="lazy" width="270" height="480"><span>Ansehen</span></button>
+        <img ${bilder[v.datei] ? `src="${esc(bilder[v.datei])}"` : ""} data-bild="${esc(v.datei)}" alt="" width="360" height="640"><span>Ansehen</span></button>
       <div class="rechts">
         <h3>${esc(v.titel)}</h3>
         <p class="text">${esc(v.text)}</p>
@@ -311,6 +311,7 @@ addEventListener("hashchange", ausLink); ausLink();
   try { [videos, ideen] = await Promise.all([hol("zentrale-videos.json"), hol("zentrale-drehbuecher.json")]); }
   catch { $("vorrat").textContent = "Die Liste lädt gerade nicht. Bitte die Seite neu öffnen."; return; }
   zeichne(); zeichneIdeen();
+  hol("bilder.json").then(b => { bilder = b; document.querySelectorAll("[data-bild]").forEach(i => { if (b[i.dataset.bild]) i.src = b[i.dataset.bild]; }); }, () => {});
   const cl = window.claude;
   if (!cl || !cl.use){ melde("Abhaken geht nur, wenn du die Seite in Claude öffnest."); return; }
   cl.use("downloads").then(x => { if (x){ dl = x; document.body.classList.add("sichern"); } }, () => {});
