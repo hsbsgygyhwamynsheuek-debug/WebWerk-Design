@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Posting-Zentrale</title>
-<meta name="claude:search" content="Posting-Zentrale fuer kurze Video-Geschichten: zeigt pro Tag, welches Video auf welcher Plattform um welche Uhrzeit hochgeladen wird, mit Vorschau zum Ansehen und dem Beschreibungstext zum Kopieren. Jeder Eintrag laesst sich als gepostet abhaken und die Aufrufe nach 24 Stunden eintragen. Eine Art Redaktionsplan oder Content-Kalender fuer TikTok und Instagram.">
+<meta name="claude:search" content="Posting-Zentrale für kurze Videos: zeigt Tag für Tag, welches fertige Video um welche Uhrzeit auf TikTok hochgeladen wird, dazu eine Liste für Instagram und fertige Drehbücher für die nächsten Videos. Video ansehen und speichern, Beschreibung kopieren, als gepostet abhaken, Aufrufe eintragen. Ein Redaktionsplan oder Content-Kalender.">
 <style>
   :root{
-    --bg:#111113; --karte:#1b1b1f; --linie:#2e2e34;
-    --text:#f2f2f0; --still:#a0a0a8; --akzent:#ffd23f; --akzent-text:#1a1a14;
+    color-scheme:light dark;
+    --bg:light-dark(#faf9f6,#111113); --karte:light-dark(#ffffff,#1b1b1f);
+    --linie:light-dark(#e3e1da,#2e2e34); --text:light-dark(#1a1a1b,#f2f2f0);
+    --still:light-dark(#5f5f66,#a0a0a8); --akzent:#ffd23f; --akzent-text:#1a1a14;
   }
-  @media (prefers-color-scheme: light){
-    :root{ --bg:#faf9f6; --karte:#ffffff; --linie:#e3e1da;
-           --text:#1a1a1b; --still:#5f5f66; }
-  }
+  :root[data-theme=light]{color-scheme:light}
+  :root[data-theme=dark]{color-scheme:dark}
   *{box-sizing:border-box}
   body{
     margin:0; background:var(--bg); color:var(--text);
@@ -44,10 +44,7 @@
   .merke p{margin:0; font-size:16px}
   .merke strong{color:var(--text)}
 
-  h2{
-    font-size:16px; text-transform:uppercase; letter-spacing:.08em;
-    color:var(--still); margin:48px 0 16px; font-weight:600;
-  }
+  h2{font-size:20px; line-height:1.2; margin:32px 0 16px}
 
   .karte{
     background:var(--karte); border:1px solid var(--linie);
@@ -115,6 +112,25 @@
   .hinweis strong{color:var(--text)}
   footer{margin-top:48px; color:var(--still); font-size:14px}
   footer p{margin:0 0 8px}
+
+  nav{display:flex; gap:8px; margin:24px 0 0}
+  nav button{flex:1; padding:12px 8px; background:var(--karte); color:var(--text); border-color:var(--linie)}
+  nav button[aria-pressed=true]{background:var(--akzent); color:var(--akzent-text); border-color:var(--akzent)}
+  .film{position:relative; flex:none; width:100%; max-width:180px; aspect-ratio:9/16; padding:0; border:0;
+    border-radius:12px; overflow:hidden; background:#000}
+  .film img{width:100%; height:100%; object-fit:cover; display:block}
+  .film span{position:absolute; left:50%; bottom:12px; transform:translateX(-50%); white-space:nowrap;
+    background:#000c; color:#fff; font-size:14px; padding:4px 12px; border-radius:999px}
+  .knoepfe{display:flex; flex-wrap:wrap; gap:8px}
+  .zweit,a.zweit{background:transparent; color:var(--text); border:1px solid var(--linie)}
+  a.zweit{display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border-radius:10px;
+    text-decoration:none; font-weight:600}
+  a.zweit:focus-visible{outline:3px solid var(--akzent); outline-offset:2px}
+  body:not(.sichern) [data-tu=sichern]{display:none}
+  ol{padding-left:24px; margin:0 0 16px} li{margin-bottom:4px}
+  details{margin-top:32px} summary{cursor:pointer; min-height:44px; font-weight:600}
+  #meldung{position:sticky; top:8px; z-index:2}
+  [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -123,178 +139,196 @@
 <header>
   <h1>Posting-Zentrale</h1>
   <p class="datum" id="heute-datum">&nbsp;</p>
-  <div class="vorrat" id="vorrat"><span>&nbsp;</span></div>
+  <div class="vorrat" id="vorrat"><span>Wird geladen …</span></div>
   <div class="merke">
-    <p><strong>Bei jedem Video:</strong> Weitere Optionen → „KI-generierte Inhalte" einschalten.
-    Immer die Datei von hier hochladen, nie einen Download mit Wasserzeichen.</p>
+    <p><strong>Bei jedem Video:</strong> Weitere Optionen → „KI-generierte Inhalte" einschalten.</p>
   </div>
+  <nav aria-label="Bereiche">
+    <button type="button" data-tab="tiktok">TikTok</button>
+    <button type="button" data-tab="instagram">Instagram</button>
+    <button type="button" data-tab="ideen">Drehbücher</button>
+  </nav>
 </header>
 
-<h2>TikTok</h2>
-<div id="tiktok"></div>
+<p class="hinweis" id="meldung" role="status" hidden></p>
 
-<h2>Instagram</h2>
-<div class="hinweis">
-  <p><strong>Wartet auf den Account.</strong> Die beiden Teile sind fertig geschnitten und die
-  Texte stehen unten. Hochgeladen wird erst, wenn der Instagram-Account mit deinen Eltern
-  angelegt ist – unter 16 ist er sonst privat und kein Fremder sieht das Reel.</p>
-  <p>Unter Teil 1 steht bewusst kein Hinweis auf Teil 2. Der kommt erst dazu, wenn Teil 2
-  wirklich oben ist.</p>
-</div>
-<div id="instagram"></div>
+<main>
+  <section id="tab-tiktok"></section>
+  <section id="tab-instagram" hidden>
+    <div class="hinweis">
+      <p><strong>Wartet auf den Account.</strong> Lege ihn mit deinen Eltern an. Unter 16 ist er sonst privat und kein Fremder sieht die Reels.</p>
+      <p>Dann der Reihe nach posten, eins pro Tag um 18:30 Uhr.</p>
+    </div>
+    <div id="reels"></div>
+  </section>
+  <section id="tab-ideen" hidden>
+    <div class="hinweis">
+      <p><strong>Noch nicht gedreht.</strong> Jedes Video kostet rund 30 Credits. Dazu bleiben immer 25 als Reserve.</p>
+    </div>
+    <div id="ideen"></div>
+  </section>
+</main>
 
 <footer>
-  <p>Abhaken und Aufrufe bleiben nur in diesem Browser gespeichert.</p>
-  <p>Alle Videos sind mit KI erzeugt, alle Figuren und Geschichten sind erfunden.</p>
+  <p>Alle Videos sind mit KI erzeugt, alle Figuren sind erfunden.</p>
 </footer>
-
 </div>
 
 <script>
-const VIDEOS = [
-  {
-    id:"k76", gruppe:"tiktok", datum:"2027-01-01", zeit:"18:30",
-    titel:"Zwanzig Cent, Teil 2",
-    datei:"970-k76-zwanzig-cent-2.mp4", laenge:"12,7 s",
-    hook:"Sie hatte nur 20 Cent", frage:"Hättest du ihm geholfen?",
-    text:"Er hat das Mädchen mit zwanzig Cent ausgelacht. Am selben Abend stand er selbst ohne Geld in der Tür. ❄️ Hättest du ihm geholfen? 👇 #geschichte #karma #bäckerei #kurzgeschichte #kianimation"
-  },
-  {
-    id:"k78", gruppe:"tiktok", datum:"2027-01-02", zeit:"18:30",
-    titel:"Team Oma oder Team Onkel?",
-    datei:"970-k78-team-oma-team-onkel.mp4", laenge:"14,1 s",
-    hook:"Einer hat Pech gehabt", frage:"Team Oma oder Team Onkel?",
-    text:"Einer musste zu Oma. Einer durfte zu Onkel Micha. 😂 Team Oma oder Team Onkel? 👇 #oma #ferien #brüder #lustig #kianimation"
-  },
-  {
-    id:"k67", gruppe:"tiktok", datum:"2027-01-03", zeit:"18:30",
-    titel:"Ärgere niemals die Neue",
-    datei:"970-k67-die-neue-kurz.mp4", laenge:"17 s",
-    hook:"Ärgere niemals die Neue", frage:"Hat er das verdient?",
-    text:"Sie nennen die Neue „Stinkezwiebel\" – bis einer merkt, warum man sie besser in Ruhe lässt. 🧅😭 Hat er das verdient? 👇 #schule #karma #neu #lustig #kianimation"
-  },
-  {
-    id:"k69", gruppe:"tiktok", datum:"2027-01-05", zeit:"18:30",
-    titel:"Er ist 80 und putzt noch",
-    datei:"970-k69-rente-kurz.mp4", laenge:"14 s",
-    hook:"Er ist 80 und putzt noch", frage:"Hättest du gespendet?",
-    text:"Er ist 80 und putzt immer noch die Schule. Dann sammeln seine Schüler heimlich Geld. 🥹 Hättest du gespendet? 👇 #hausmeister #schule #herz #danke #kianimation"
-  },
-  {
-    id:"k73", gruppe:"tiktok", datum:"2027-01-06", zeit:"18:30",
-    titel:"Wisch das weg",
-    datei:"970-k73-wisch-das-weg-kurz.mp4", laenge:"23 s",
-    hook:"Er weiß nicht, wer sie ist", frage:"Hat er das verdient?",
-    text:"„Wisch das weg. Dafür wirst du bezahlt.\" Am nächsten Morgen sitzt sie ihm im Bewerbungsgespräch gegenüber. 😳 Hat er das verdient? 👇 #karma #job #gerechtigkeit #kurzgeschichte #kianimation"
-  },
-  {
-    id:"k71t1", gruppe:"instagram", datum:"2027-01-02", zeit:"18:30",
-    titel:"Zwanzig Cent, Teil 1",
-    datei:"970-k71-zwanzig-cent-teil1.mp4", laenge:"12,1 s",
-    hook:"Er hatte nur 20 Cent", frage:"Was schenkt er ihr?",
-    text:"Er hatte nur zwanzig Cent. Sie gab ihm trotzdem das letzte Brötchen – „zahl, wenn du groß bist\". 🥹 Was schenkt er ihr? 👇 #geschichte #kurzgeschichte #bäckerei #herz #kianimation"
-  },
-  {
-    id:"k71t2", gruppe:"instagram", datum:"2027-01-03", zeit:"18:30",
-    titel:"Zwanzig Cent, Teil 2",
-    datei:"970-k71-zwanzig-cent-teil2.mp4", laenge:"10,5 s",
-    hook:"Darum kam er zurück", frage:"Wem würdest du so danken?",
-    text:"Fünfzehn Jahre später steht er wieder in ihrer Bäckerei. Diesmal hat er etwas dabei. 🥹🔑 Wem würdest du so danken? 👇 #geschichte #kurzgeschichte #bäckerei #danke #kianimation"
-  }
-];
-
+{
 const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let videos = [], ideen = [], db = null, dl = null;
+const stand = {};            // id -> {posted, views} aus der Datenbank
+let schlange = Promise.resolve(); // immer nur ein Speichervorgang gleichzeitig
+let bereit = false;          // erst abhaken lassen, wenn der gespeicherte Stand da ist
 
-function heuteIso(){
-  const d = new Date();
-  return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function tagName(t){
+  const [j,m,d] = t.split("-").map(Number), dt = new Date(j,m-1,d), morgen = new Date();
+  morgen.setDate(morgen.getDate()+1);
+  const lang = TAGE[dt.getDay()]+", "+d+"."+m+".";
+  return t === iso(new Date()) ? "Heute, "+d+"."+m+"." : t === iso(morgen) ? "Morgen, "+d+"."+m+"." : lang;
 }
-function lesbar(iso){
-  const [j,m,t] = iso.split("-").map(Number);
-  const d = new Date(j,m-1,t);
-  return TAGE[d.getDay()]+", "+t+"."+m+"."+j;
-}
-function abstandTage(iso){
-  const [j,m,t] = iso.split("-").map(Number);
-  const a = new Date(j,m-1,t), b = new Date(heuteIso().split("-")[0], heuteIso().split("-")[1]-1, heuteIso().split("-")[2]);
-  return Math.round((a-b)/86400000);
-}
+function melde(t){ $("meldung").textContent = t; $("meldung").hidden = !t; }
 
 function karte(v){
-  const diff = abstandTage(v.datum);
-  let markeText = lesbar(v.datum), heute = false;
-  if (diff === 0){ markeText = "Heute – "+lesbar(v.datum); heute = true; }
-  else if (diff === 1){ markeText = "Morgen – "+lesbar(v.datum); }
-  else if (diff < 0){ markeText = "Vorbei – "+lesbar(v.datum); }
-
-  const el = document.createElement("article");
-  el.className = "karte" + (heute ? " jetzt" : "");
-  el.innerHTML = `
-    <div class="kopf">
-      <span class="marke${heute ? " heute" : ""}">${markeText}</span>
-      <span class="zeit">${v.zeit} Uhr · ${v.laenge}</span>
-    </div>
+  const s = stand[v.id] || {}, wann = v.zeit ? v.zeit+" Uhr" : "Reel "+v.reihe;
+  return `<article class="karte${s.posted ? " erledigt" : ""}" data-id="${esc(v.id)}">
+    <div class="kopf"><span class="marke">${esc(wann)}</span>
+      <span class="zeit">${v.art === "gag" ? "Kurzer Gag" : "Geschichte"}</span></div>
     <div class="inhalt">
-      <video src="${v.datei}" controls playsinline preload="metadata"
-             aria-label="Vorschau: ${v.titel}"></video>
+      <button type="button" class="film" data-tu="ansehen" aria-label="${esc(v.titel)} ansehen">
+        <img src="bilder/${esc(v.datei.replace(".mp4",".jpg"))}" alt="Standbild aus „${esc(v.titel)}“" loading="lazy" width="270" height="480"><span>Ansehen</span></button>
       <div class="rechts">
-        <h3>${v.titel}</h3>
-        <p class="unter">Oben im Bild: „${v.hook}" · Am Ende: „${v.frage}"</p>
-        <p class="text" id="t-${v.id}">${v.text}</p>
-        <button type="button" data-kopiere="${v.id}">Text kopieren</button>
+        <h3>${esc(v.titel)}</h3>
+        <p class="text">${esc(v.text)}</p>
+        <div class="knoepfe">
+          <button type="button" data-tu="text">Text kopieren</button>
+          <button type="button" class="zweit" data-tu="sichern">Video speichern</button>
+          <a class="zweit" href="${esc(v.datei)}">Video öffnen</a>
+        </div>
         <div class="fuss">
-          <label class="hak"><input type="checkbox" id="ok-${v.id}"> Gepostet</label>
-          <span class="auf"><label for="auf-${v.id}">Aufrufe nach 24 h</label>
-            <input type="number" id="auf-${v.id}" min="0" inputmode="numeric" placeholder="–"></span>
+          <label class="hak"><input type="checkbox" id="ok-${esc(v.id)}" data-feld="posted" ${s.posted ? "checked" : ""} ${bereit ? "" : "disabled"}> Gepostet</label>
+          <span class="auf"><label for="auf-${esc(v.id)}">Aufrufe nach 24 h</label>
+            <input type="number" id="auf-${esc(v.id)}" data-feld="views" min="0" inputmode="numeric" placeholder="–" value="${esc(s.views)}" ${bereit ? "" : "disabled"}></span>
         </div>
       </div>
-    </div>`;
-  return el;
+    </div></article>`;
 }
 
 function zeichne(){
-  document.getElementById("heute-datum").textContent = lesbar(heuteIso());
-  for (const g of ["tiktok","instagram"]){
-    const ziel = document.getElementById(g);
-    ziel.innerHTML = "";
-    VIDEOS.filter(v => v.gruppe === g)
-          .sort((a,b) => a.datum.localeCompare(b.datum))
-          .forEach(v => ziel.appendChild(karte(v)));
+  $("heute-datum").textContent = TAGE[new Date().getDay()]+", "+new Date().toLocaleDateString("de-DE");
+  const heute = iso(new Date()), tt = videos.filter(v => v.gruppe === "tiktok");
+  const offen = tt.filter(v => !(stand[v.id]||{}).posted), fertig = tt.filter(v => (stand[v.id]||{}).posted);
+  const auf = !!document.querySelector("#tab-tiktok details[open]");
+  const tage = {};
+  offen.forEach(v => (tage[v.datum < heute ? "alt" : v.datum] ||= []).push(v));
+  const reihe = Object.keys(tage).sort((a,b) => a === "alt" ? -1 : b === "alt" ? 1 : a.localeCompare(b));
+  $("tab-tiktok").innerHTML = reihe.map(t =>
+      `<h2>${t === "alt" ? "Schon vorbei: gepostet? Dann abhaken" : esc(tagName(t))}</h2>` + tage[t].map(karte).join("")).join("")
+    + (fertig.length ? `<details${auf ? " open" : ""}><summary>Gepostet (${fertig.length})</summary>${fertig.map(karte).join("")}</details>` : "");
+  $("reels").innerHTML = videos.filter(v => v.gruppe === "instagram").map(karte).join("");
+  const g = offen.filter(v => v.art === "geschichte").length;
+  $("vorrat").classList.toggle("knapp", g < 5);
+  $("vorrat").innerHTML = `<span><b>${offen.length} Videos für TikTok bereit</b></span>
+    <span class="klein">${g} ${g === 1 ? "Geschichte" : "Geschichten"} und ${offen.length-g} kurze Gags.${g < 5 ? " Ziel sind 5 Geschichten, "+(5-g === 1 ? "es fehlt 1." : "es fehlen "+(5-g)+".") : ""}</span>`;
+}
+
+function zeichneIdeen(){
+  $("ideen").innerHTML = ideen.map(x => `<article class="karte" data-idee="${esc(x.id)}">
+    <h3>${esc(x.titel)}</h3>
+    <p class="unter">Oben im Bild: „${esc(x.hook)}“ · Am Ende: „${esc(x.frage)}“ · ${Number(x.credits)} Credits</p>
+    <ol>${x.saetze.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+    <p class="unter"><strong>Schluss:</strong> ${esc(x.ende)}</p>
+    <div class="knoepfe">${x.prompts.map((_,i) => `<button type="button" data-tu="prompt" data-nr="${i}">Prompt${x.prompts.length > 1 ? " Teil "+(i+1) : ""} kopieren</button>`).join("")}
+      <button type="button" class="zweit" data-tu="ideentext">Beschreibung kopieren</button></div>
+  </article>`).join("");
+}
+
+async function kopiere(knopf, text){
+  const alt = knopf.dataset.alt ||= knopf.textContent;
+  try { await navigator.clipboard.writeText(text); knopf.textContent = "Kopiert ✓"; }
+  catch { knopf.textContent = "Bitte von Hand markieren"; }
+  setTimeout(() => { knopf.textContent = alt; }, 2000);
+}
+
+document.querySelector("main").addEventListener("click", async e => {
+  const k = e.target.closest("[data-tu]"); if (!k) return;
+  const tu = k.dataset.tu, a = k.closest("article");
+  if (a.dataset.idee){
+    const x = ideen.find(i => i.id === a.dataset.idee);
+    return kopiere(k, tu === "prompt" ? x.prompts[+k.dataset.nr] : x.text);
   }
-  document.querySelectorAll("[data-kopiere]").forEach(b => {
-    b.addEventListener("click", async () => {
-      const v = VIDEOS.find(x => x.id === b.dataset.kopiere);
-      try { await navigator.clipboard.writeText(v.text); b.textContent = "Kopiert ✓"; }
-      catch { b.textContent = "Bitte von Hand markieren"; }
-      setTimeout(() => { b.textContent = "Text kopieren"; }, 2000);
-    });
-  });
-  document.querySelectorAll("input[type=checkbox]").forEach(c => {
-    c.addEventListener("change", () => {
-      c.closest(".karte").classList.toggle("erledigt", c.checked);
-      vorrat();
-    });
-  });
-  vorrat();
-}
+  const v = videos.find(x => x.id === a.dataset.id);
+  if (tu === "text") return kopiere(k, v.text);
+  if (tu === "ansehen"){
+    document.querySelectorAll("video").forEach(o => o.pause());
+    const f = document.createElement("video");
+    Object.assign(f, {src:v.datei, controls:true, playsInline:true, autoplay:true});
+    f.setAttribute("aria-label", v.titel);
+    k.replaceWith(f); f.focus(); return;
+  }
+  if (tu === "sichern"){
+    k.disabled = true; k.textContent = "Lädt …";
+    try {
+      const r = await fetch(v.datei); if (!r.ok) throw new Error(r.status);
+      await dl.save({filename:v.datei, data:await r.blob()}); k.textContent = "Gespeichert ✓";
+    } catch (err){ k.textContent = err && err.code === "declined" ? "Video speichern" : "Nimm „Video öffnen“"; }
+    k.disabled = false;
+  }
+});
 
-function vorrat(){
-  const offen = VIDEOS.filter(v => {
-    const h = document.getElementById("ok-"+v.id);
-    return !(h && h.checked);
-  }).length;
-  const el = document.getElementById("vorrat");
-  const knapp = offen < 5;
-  el.classList.toggle("knapp", knapp);
-  el.innerHTML = knapp
-    ? `<span><b>Vorrat: ${offen} von 5</b></span>
-       <span class="klein">Es fehlen ${5-offen}. Sag mir Bescheid, dann fülle ich nach.</span>`
-    : `<span><b>Vorrat: ${offen} Videos bereit</b></span>
-       <span class="klein">Mindestens 5 sind das Ziel.</span>`;
+// Haken und Aufrufe dauerhaft speichern. Nur das geaenderte Feld, damit nichts ueberschrieben wird.
+document.querySelector("main").addEventListener("change", async e => {
+  const el = e.target, feld = el.dataset.feld; if (!feld || !db) return;
+  const id = el.closest("article").dataset.id, vorher = stand[id];
+  const wert = feld === "posted" ? el.checked : (el.value === "" ? null : Math.max(0, Math.round(+el.value)));
+  stand[id] = {...vorher, [feld]:wert};
+  if (feld === "posted") zeichne();
+  const daten = {...stand[id], geaendert:new Date().toISOString()};
+  try {
+    await (schlange = schlange.catch(() => {}).then(() => db.doc("status/"+id).set(daten)));
+    melde("");
+  } catch { if (vorher) stand[id] = vorher; else delete stand[id]; zeichne(); melde("Speichern hat nicht geklappt. Bitte gleich noch einmal versuchen."); }
+});
+
+function tab(name){
+  for (const t of ["tiktok","instagram","ideen"]){
+    $("tab-"+t).hidden = t !== name;
+    document.querySelector(`[data-tab=${t}]`).setAttribute("aria-pressed", t === name);
+  }
 }
-zeichne();
+const ausLink = () => tab(["instagram","ideen"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "tiktok");
+document.querySelector("nav").addEventListener("click", e => {
+  const t = e.target.dataset.tab; if (t){ location.hash = t; tab(t); }
+});
+addEventListener("hashchange", ausLink); ausLink();
+
+(async () => {
+  const hol = async d => { const r = await fetch(d); if (!r.ok) throw new Error(d); return r.json(); };
+  try { [videos, ideen] = await Promise.all([hol("zentrale-videos.json"), hol("zentrale-drehbuecher.json")]); }
+  catch { $("vorrat").textContent = "Die Liste lädt gerade nicht. Bitte die Seite neu öffnen."; return; }
+  zeichne(); zeichneIdeen();
+  const cl = window.claude;
+  if (!cl || !cl.use){ melde("Abhaken geht nur, wenn du die Seite in Claude öffnest."); return; }
+  cl.use("downloads").then(x => { if (x){ dl = x; document.body.classList.add("sichern"); } }, () => {});
+  const warte = setTimeout(() => { if (!bereit) melde("Deine Haken laden noch. Ansehen und Kopieren geht schon."); }, 10000);
+  try { db = await cl.use("db"); } catch { db = null; }
+  if (!db){ clearTimeout(warte); melde("Deine Haken sind gerade nicht erreichbar. Ansehen und Kopieren geht trotzdem."); return; }
+  db.collection("status").onSnapshot(s => {
+    clearTimeout(warte);
+    const neu = Object.fromEntries(s.docs.map(d => [d.id, d.data()]));
+    const gleich = bereit && videos.every(v => !!(neu[v.id]||{}).posted === !!(stand[v.id]||{}).posted
+      && ((neu[v.id]||{}).views ?? null) === ((stand[v.id]||{}).views ?? null));
+    for (const k in stand) delete stand[k];
+    Object.assign(stand, neu);
+    if (!s.metadata.fromCache){ bereit = true; melde(""); }
+    if (!gleich) zeichne();
+  }, () => { clearTimeout(warte); melde("Deine Haken sind gerade nicht erreichbar. Ansehen und Kopieren geht trotzdem."); });
+})();
+}
 </script>
-
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

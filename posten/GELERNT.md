@@ -478,3 +478,13 @@ Tutorial, was neu oder genauer ist als in 52:
 - Neuer Account wird erst "aufgewaermt": mehrmals aehnliche Serien ansehen und liken.
 - Seine Zahlen: Teil 1 83.238 Aufrufe, 32,7 % uebersprungen, 42 neue Follower. Viele Aufrufe bringen also wenig Follower.
 - Vorsicht: Das Video ist als Werbung fuer Higgsfield gekennzeichnet. "30 s unter 1 Euro" ist seine Angabe, bei uns sind es 30 Credits.
+
+## 55. Die Zentrale hat wieder alle Videos, und Haken bleiben gespeichert (2.1.2027)
+- Beim Neubau am 1.1. fehlten 56 kurze Gags und sechs Instagram-Reels, und die Haken wurden gar nicht gespeichert, obwohl die Seite das
+  behauptete. Beides ist behoben. Nach jedem Umbau vergleichen: Was lag vorher drin, was liegt jetzt drin? Und einmal abhaken und neu laden.
+- Videos und Texte stehen in `posten/zentrale-videos.json`, Drehbuecher in `posten/zentrale-drehbuecher.json`, die Seite in `posting-zentrale.html`.
+- Gepostet und Aufrufe stehen in der Datenbank der Zentrale, Sammlung `status`, Dokument = id des Videos. Vor jeder Planung dort nachsehen.
+- Platz: hoechstens 256 MiB je Version. Die Originale passen nicht alle hinein (327 MiB). Geschichten liegen deshalb im Original oder poliert,
+  Gags in 1080x1920 mit x264 crf 27, preset slow (gemessen: SSIM rund 0,99). Nie die Aufloesung verkleinern (Lehre 53).
+- Der Vorrat zaehlt nur Geschichten gegen das Ziel von fuenf. Gags liefen bisher mit rund 200 bis 600 Aufrufen und fuellen nur den zweiten Platz am Tag.
+- Neue Drehbuecher nach dem Muster aus 54: `fabrik/muse/runde14.json` (k80, k82, k83). Noch nichts erzeugt.

@@ -1,0 +1,67 @@
+{
+ "_hinweis": "Geschrieben am 2.1.2027 nach dem Muster aus GELERNT 54. NOCH NICHTS ERZEUGT: je 30 Credits, nur mit Richards und der Eltern Ja, und 25 Credits bleiben immer uebrig. Alle Figuren sind frei erfunden.",
+ "k82-der-beste": {
+  "titel": "Der Beste der Welt",
+  "hook": "Nur er merkt es nicht",
+  "frage": "Was ist passiert?",
+  "credits": 30,
+  "wem_schickt_man_das": "Dem Freund, der sich beim Fussball fuer den Besten haelt.",
+  "saetze": [
+   "Rico: Ich bin der Beste der Welt. Fragt alle!",
+   "Trainer: Rico, du sitzt heute draußen.",
+   "Rico: Er schont mich fürs Finale.",
+   "Fans: Bleib sitzen! Bleib sitzen!",
+   "Rico: Hört ihr? Sie lieben mich!",
+   "Kind: Ein Autogramm, bitte!",
+   "Kind: Nicht du. Der Torwart.",
+   "Trainer: Keiner mehr da. Rico, rein!",
+   "Rico: TOR! ... Warum jubelt denn keiner?"
+  ],
+  "ende": "Schnitt, bevor man sieht, in welches Tor er getroffen hat. Springt zurück auf: Ich bin der Beste der Welt.",
+  "tiktok": "Er hält sich für den Besten der Welt. Nur er merkt es nicht. ⚽😂 Was ist da gerade passiert? 👇 #fußball #lustig #freunde #geschichte #kianimation",
+  "prompt": "STYLE: high-end Pixar-style 3D animation, cinematic light, shallow depth of field, faces very large in frame, 9:16 vertical, already in motion on the very first frame. Every line follows right after the previous one, no pauses, no silence, one music bed runs through without a break. Fast, warm comedy. ROOM AND POSITIONS: a sunny football stadium. The substitutes' bench is on the LEFT, the pitch on the RIGHT, the stand behind the bench. CHARACTERS, identical in every shot: RICO, a fictional vain footballer of twenty-five, round face, big nose, huge curly ginger hair with a golden headband, plain turquoise shirt, golden boots; the COACH, sixty, bald, grey moustache, dark blue tracksuit, whistle; PIA, a girl of eight, two brown plaits, yellow raincoat, holding a pen and a ball. STRICT EYELINES: Rico looks to frame RIGHT, the coach and Pia look to frame LEFT at Rico. SHOTS: (0-4s) Rico struts out of the tunnel, throws his hair back, extreme close-up, says in German: \"Ich bin der Beste der Welt. Fragt alle!\" (4-6s) close-up of the coach, tired: \"Rico, du sitzt heute draußen.\" (6-8s) Rico on the bench, winks: \"Er schont mich fürs Finale.\" (8-11s) the crowd in the stand chants: \"Bleib sitzen! Bleib sitzen!\" (11-13s) Rico, touched, hand on his heart: \"Hört ihr? Sie lieben mich!\" (13-15s) Pia holds out the pen: \"Ein Autogramm, bitte!\" (15-17s) Rico reaches for the pen, Pia pulls it back: \"Nicht du. Der Torwart.\" (17-20s) the coach, desperate, hands on his head: \"Keiner mehr da. Rico, rein!\" (20-25s) Rico sprints across the pitch in slow motion and shoots with all his strength, the net bulges, we do not see which goal it is. (25-28s) Rico slides on his knees towards the camera, arms wide, shouting: \"TOR!\" The whole stadium behind him is frozen and silent. (28-30s) extreme close-up, his grin slowly fades: \"Warum jubelt denn keiner?\" Hard cut, we never see the answer. Exactly one person speaks per shot, only the visible face speaks. Nobody swaps places, nothing appears or disappears. All characters are entirely fictional and resemble no real person. AUDIO: clear natural German voices with real emotion. No subtitles, no on-screen text, no readable numbers, no logos, no brands."
+ },
+ "k83-die-oma-am-brett": {
+  "titel": "Sie will auch mal",
+  "hook": "Er hätte Nein sagen sollen",
+  "frage": "Wer ist sie?",
+  "credits": 30,
+  "wem_schickt_man_das": "Jedem, der beim Spielen immer angibt - und jedem, dessen Oma heimlich besser ist.",
+  "saetze": [
+   "Leo: Ich schlage jeden. Sogar mit verbundenen Augen!",
+   "Oma: Darf ich auch mal, Junge?",
+   "Leo: Oma, das ist kein Mensch ärgere Dich nicht.",
+   "Oma: Ach. Ich versuch es mal.",
+   "Oma: Schach.",
+   "Leo: Anfängerglück!",
+   "Oma: Schach.",
+   "Leo: Das ... das geht doch gar nicht!",
+   "Junge: Leo? Dreh dich mal um.",
+   "Oma: Schach ..."
+  ],
+  "ende": "Schnitt mitten im Wort, bevor Leo das alte Foto an der Wand sieht. Springt zurück auf: Ich schlage jeden.",
+  "tiktok": "Er schlägt jeden. Dann will Oma auch mal. ♟️👵 Was hängt da an der Wand? 👇 #schach #oma #karma #lustig #kianimation",
+  "prompt": "STYLE: high-end Pixar-style 3D animation, cinematic light, shallow depth of field, faces very large in frame, 9:16 vertical, already in motion on the very first frame. Every line follows right after the previous one, no pauses, no silence, one music bed runs through without a break. Witty comedy with rising tension. ROOM AND POSITIONS, never change: a cosy old chess cafe in winter. One table with a wooden chess board in the centre. Leo sits LEFT, Grandma Hilde sits RIGHT. A small crowd stands behind the table. On the wall behind Leo hangs one old framed photo, out of focus. CHARACTERS, identical in every shot: LEO, a fictional show-off chess streamer of thirty, long thin face, blond bun, small round green glasses, purple hoodie, headset around his neck; GRANDMA HILDE, a fictional tiny woman of eighty, white bun, big kind blue eyes, red knitted cardigan, knitting in her lap; BEN, a boy of ten, black hair, orange jumper, standing behind the table. STRICT EYELINES: Leo looks to frame RIGHT, Grandma Hilde to frame LEFT, Ben looks past Leo at the wall. SHOTS: (0-4s) Leo slams a chess piece down, leans into the camera, says in German: \"Ich schlage jeden. Sogar mit verbundenen Augen!\" (4-6s) close-up of Grandma Hilde, shy smile: \"Darf ich auch mal, Junge?\" (6-10s) Leo laughs: \"Oma, das ist kein Mensch ärgere Dich nicht.\" (10-12s) Grandma Hilde keeps knitting: \"Ach. Ich versuch es mal.\" (12-14s) she moves one piece without looking up: \"Schach.\" (14-16s) Leo, forced grin: \"Anfängerglück!\" (16-18s) Grandma Hilde moves again, still knitting: \"Schach.\" (18-22s) extreme close-up of Leo, sweat on his forehead: \"Das ... das geht doch gar nicht!\" (22-26s) Ben stares at the wall, eyes huge, whispers: \"Leo? Dreh dich mal um.\" (26-28s) Leo starts to turn his head towards the blurred photo. (28-30s) extreme close-up of Grandma Hilde, she looks up for the first time, calm smile, lifts a piece: \"Schach ...\" Hard cut before the photo becomes sharp. Exactly one person speaks per shot, only the visible face speaks. Nobody swaps places, nothing appears or disappears. All characters are entirely fictional and resemble no real person. AUDIO: clear natural German voices with real emotion. No subtitles, no on-screen text, no readable numbers, no logos, no brands."
+ },
+ "k80-das-pfand": {
+  "titel": "Heb sie doch selber auf",
+  "hook": "Er lacht den Falschen aus",
+  "frage": "Hätte er ihm die Tür aufgemacht?",
+  "credits": 30,
+  "wem_schickt_man_das": "Leuten, die finden, dass man jeden mit Respekt behandelt.",
+  "saetze": [
+   "Nico: Heb sie doch selber auf!",
+   "Kurt: Mach ich. Danke, Junge.",
+   "Freund: Warum bedankt der sich?",
+   "Nico: Weil er arm ist.",
+   "Kurt: Noch zehn. Dann reicht es.",
+   "Nico: Mama, morgen ist mein Probetraining!",
+   "Nico: Zu? Nein! Bitte nicht!",
+   "Kurt: Na, Junge? Brauchst du Hilfe?",
+   "Nico: Sie? Sie haben den Schlüssel?"
+  ],
+  "ende": "Schnitt, während Kurt den Schlüssel hebt. Man sieht nicht, ob er aufschließt. Springt zurück auf: Heb sie doch selber auf!",
+  "tiktok": "Er wirft ihm die Flasche vor die Füße. Am nächsten Tag braucht er ihn. 🗝️ Hättest du ihm aufgemacht? 👇 #respekt #karma #fußball #geschichte #kianimation",
+  "prompt": "STYLE: high-end Pixar-style 3D animation, cinematic light, shallow depth of field, faces very large in frame, 9:16 vertical, already in motion on the very first frame. Every line follows right after the previous one, no pauses, no silence, one music bed runs through without a break. Emotional short story with quiet piano. ROOM AND POSITIONS: in front of a small football ground. Nico always stands LEFT, Kurt always RIGHT, a green metal gate behind them. CHARACTERS, identical in every shot: NICO, a fictional boy of thirteen, short brown hair, freckles, red training jacket; his friend EMIL, glasses, green cap; KURT, a fictional man of seventy, white beard, kind grey eyes, brown flat cap, worn blue coat, a big bag of empty bottles. STRICT EYELINES: Nico looks to frame RIGHT, Kurt to frame LEFT. SHOTS: (0-3s) evening, Nico drops an empty plastic bottle at Kurt's feet, laughing, says in German: \"Heb sie doch selber auf!\" (3-6s) close-up of Kurt, calm and friendly, bending down: \"Mach ich. Danke, Junge.\" (6-8s) Emil, puzzled: \"Warum bedankt der sich?\" (8-10s) Nico shrugs: \"Weil er arm ist.\" (10-14s) Kurt alone in a small workshop, an old pair of children's football boots on the table, he counts coins: \"Noch zehn. Dann reicht es.\" (14-17s) Nico at home, beaming, kit bag in his hand: \"Mama, morgen ist mein Probetraining!\" (17-21s) next morning, pouring rain, Nico shakes the locked green gate, desperate: \"Zu? Nein! Bitte nicht!\" (21-24s) Kurt steps up under an umbrella, now in a groundskeeper's jacket: \"Na, Junge? Brauchst du Hilfe?\" (24-28s) extreme close-up of Nico, rain on his face, ashamed: \"Sie? Sie haben den Schlüssel?\" (28-30s) extreme close-up of Kurt's hand slowly lifting a big key. Hard cut before it reaches the lock. Exactly one person speaks per shot, only the visible face speaks. Nobody swaps places, nothing appears or disappears. All characters are entirely fictional and resemble no real person. AUDIO: clear natural German voices with real emotion. No subtitles, no on-screen text, no readable numbers, no logos, no brands."
+ }
+}
