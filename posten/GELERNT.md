@@ -509,3 +509,12 @@ Tutorial, was neu oder genauer ist als in 52:
   `tiktok: null` heisst: dort schon gepostet, nur noch Instagram. Seite und Liste immer zusammen hochladen.
 - Drehbuecher, Profilbild und Aufrufe-Feld sind aus der Seite raus und liegen im Repo (`posten/zentrale-drehbuecher.json`, `posten/profilbild.jpg`).
 - Die Gags haben jetzt auch einen Instagram-Text, weil das Video fuer beide Apps gleich sein soll. Das ersetzt "keine Gemuese-Gags" aus Lehre 52.
+
+## 58. Higgsfield-Galerie geprueft: nichts ist geloescht (2.1.2027)
+- Eine geloeschte Claude-Sitzung loescht keine Videos. In der Galerie liegen alle 190 fertigen Videos, die fertigen Schnitte zusaetzlich in
+  `fabrik/fertig/`. Welche Szene zu welcher Datei gehoert und was schon gepostet ist, steht in `fabrik/muse/galerie.json`.
+- 52 Kartoffel-Videos im alten Look (m13 bis m50, h51 bis h60, p61, p62, p63, p65) sind laut Liste nie gepostet. Kein Ersatz fuer neue
+  Geschichten: andere Figuren als heute, und Gags liefen bisher mit rund 200 bis 600 Aufrufen. Hoechstens Reserve ab Februar.
+- p63 "Und der Dritte?" nicht posten: Der Pfirsich wird golden, aber die Kartoffel kommt leuchtend durch die Tuer, und die Paprika traegt
+  Schuhe mit Nike-Logo. Vor dem Posten alter Videos immer den Bildbogen auf Markenlogos und Logik pruefen.
+- Plus laeuft am 19.1.2027 aus (Lehre 45). Was Higgsfield danach mit der Galerie macht, ist ungeklaert, also vorher alles Wichtige sichern.
